@@ -1,0 +1,758 @@
+{
+  "date": "2026-11-29",
+  "evaluated_at": "2026-11-30T04:07:57.255325+09:00",
+  "predicted_count": 100,
+  "matched_count": 80,
+  "actual_unit_count": 708,
+  "store_avg_diff": 126.6,
+  "store_positive_rate": 35.3,
+  "top_5": {
+    "predicted_count": 5,
+    "matched_count": 5,
+    "avg_diff": 1888.2,
+    "positive_rate": 60.0,
+    "total_diff": 9441
+  },
+  "top_10": {
+    "predicted_count": 10,
+    "matched_count": 9,
+    "avg_diff": 85.8,
+    "positive_rate": 44.4,
+    "total_diff": 772
+  },
+  "top_20": {
+    "predicted_count": 20,
+    "matched_count": 18,
+    "avg_diff": 777.9,
+    "positive_rate": 50.0,
+    "total_diff": 14003
+  },
+  "matches": [
+    {
+      "rank": 1,
+      "unit": 699,
+      "machine": "モンスターハンターライズ",
+      "prediction_score": 75.0,
+      "actual_diff": 8187,
+      "actual_games": 7928,
+      "positive": true
+    },
+    {
+      "rank": 2,
+      "unit": 600,
+      "machine": "ソードアート・オンラインⅡ",
+      "prediction_score": 72.8,
+      "actual_diff": 1221,
+      "actual_games": 8588,
+      "positive": true
+    },
+    {
+      "rank": 3,
+      "unit": 807,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 71.5,
+      "actual_diff": 2335,
+      "actual_games": 7148,
+      "positive": true
+    },
+    {
+      "rank": 4,
+      "unit": 709,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "prediction_score": 69.1,
+      "actual_diff": -1714,
+      "actual_games": 4878,
+      "positive": false
+    },
+    {
+      "rank": 5,
+      "unit": 605,
+      "machine": "ソードアート・オンラインⅡ",
+      "prediction_score": 69.0,
+      "actual_diff": -588,
+      "actual_games": 6861,
+      "positive": false
+    },
+    {
+      "rank": 6,
+      "unit": 830,
+      "machine": "東京喰種",
+      "prediction_score": 69.0,
+      "actual_diff": -1154,
+      "actual_games": 5077,
+      "positive": false
+    },
+    {
+      "rank": 7,
+      "unit": 571,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "prediction_score": 67.6,
+      "actual_diff": -4091,
+      "actual_games": 4659,
+      "positive": false
+    },
+    {
+      "rank": 8,
+      "unit": 823,
+      "machine": "東京喰種",
+      "prediction_score": 67.5,
+      "actual_diff": -5662,
+      "actual_games": 4901,
+      "positive": false
+    },
+    {
+      "rank": 9,
+      "unit": 822,
+      "machine": "東京喰種",
+      "prediction_score": 67.3,
+      "actual_diff": 2238,
+      "actual_games": 8040,
+      "positive": true
+    },
+    {
+      "rank": 11,
+      "unit": 722,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "prediction_score": 66.7,
+      "actual_diff": 3584,
+      "actual_games": 4851,
+      "positive": true
+    },
+    {
+      "rank": 13,
+      "unit": 816,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 66.0,
+      "actual_diff": -265,
+      "actual_games": 7440,
+      "positive": false
+    },
+    {
+      "rank": 14,
+      "unit": 692,
+      "machine": "モンスターハンターライズ",
+      "prediction_score": 65.4,
+      "actual_diff": -201,
+      "actual_games": 3949,
+      "positive": false
+    },
+    {
+      "rank": 15,
+      "unit": 565,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "prediction_score": 65.2,
+      "actual_diff": 974,
+      "actual_games": 6409,
+      "positive": true
+    },
+    {
+      "rank": 16,
+      "unit": 826,
+      "machine": "東京喰種",
+      "prediction_score": 65.0,
+      "actual_diff": 4207,
+      "actual_games": 7482,
+      "positive": true
+    },
+    {
+      "rank": 17,
+      "unit": 573,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "prediction_score": 64.9,
+      "actual_diff": 9425,
+      "actual_games": 7426,
+      "positive": true
+    },
+    {
+      "rank": 18,
+      "unit": 831,
+      "machine": "東京喰種",
+      "prediction_score": 64.7,
+      "actual_diff": -3547,
+      "actual_games": 5673,
+      "positive": false
+    },
+    {
+      "rank": 19,
+      "unit": 838,
+      "machine": "東京喰種",
+      "prediction_score": 64.6,
+      "actual_diff": -1304,
+      "actual_games": 4566,
+      "positive": false
+    },
+    {
+      "rank": 20,
+      "unit": 865,
+      "machine": "Vivy ‐Fluorite Eye's Song‐",
+      "prediction_score": 64.6,
+      "actual_diff": 358,
+      "actual_games": 4466,
+      "positive": true
+    },
+    {
+      "rank": 21,
+      "unit": 586,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "prediction_score": 64.6,
+      "actual_diff": -3551,
+      "actual_games": 3640,
+      "positive": false
+    },
+    {
+      "rank": 22,
+      "unit": 635,
+      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "prediction_score": 63.7,
+      "actual_diff": -1735,
+      "actual_games": 4459,
+      "positive": false
+    },
+    {
+      "rank": 24,
+      "unit": 936,
+      "machine": "ネオアイムジャグラーEX",
+      "prediction_score": 63.5,
+      "actual_diff": -601,
+      "actual_games": 6330,
+      "positive": false
+    },
+    {
+      "rank": 25,
+      "unit": 829,
+      "machine": "東京喰種",
+      "prediction_score": 63.4,
+      "actual_diff": -3404,
+      "actual_games": 6308,
+      "positive": false
+    },
+    {
+      "rank": 26,
+      "unit": 1002,
+      "machine": "マイジャグラーV",
+      "prediction_score": 63.3,
+      "actual_diff": -1826,
+      "actual_games": 3938,
+      "positive": false
+    },
+    {
+      "rank": 27,
+      "unit": 899,
+      "machine": "マイジャグラーV",
+      "prediction_score": 63.2,
+      "actual_diff": -866,
+      "actual_games": 6580,
+      "positive": false
+    },
+    {
+      "rank": 28,
+      "unit": 811,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 62.8,
+      "actual_diff": -2,
+      "actual_games": 6678,
+      "positive": false
+    },
+    {
+      "rank": 29,
+      "unit": 1087,
+      "machine": "東京喰種",
+      "prediction_score": 62.6,
+      "actual_diff": 9158,
+      "actual_games": 8694,
+      "positive": true
+    },
+    {
+      "rank": 30,
+      "unit": 596,
+      "machine": "ソードアート・オンラインⅡ",
+      "prediction_score": 62.6,
+      "actual_diff": -1543,
+      "actual_games": 8408,
+      "positive": false
+    },
+    {
+      "rank": 31,
+      "unit": 918,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 62.5,
+      "actual_diff": 880,
+      "actual_games": 8527,
+      "positive": true
+    },
+    {
+      "rank": 34,
+      "unit": 911,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 62.1,
+      "actual_diff": -406,
+      "actual_games": 7129,
+      "positive": false
+    },
+    {
+      "rank": 35,
+      "unit": 1018,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "prediction_score": 61.9,
+      "actual_diff": 931,
+      "actual_games": 5245,
+      "positive": true
+    },
+    {
+      "rank": 36,
+      "unit": 833,
+      "machine": "東京喰種",
+      "prediction_score": 61.9,
+      "actual_diff": 7010,
+      "actual_games": 7011,
+      "positive": true
+    },
+    {
+      "rank": 37,
+      "unit": 839,
+      "machine": "東京喰種",
+      "prediction_score": 61.9,
+      "actual_diff": -3357,
+      "actual_games": 5311,
+      "positive": false
+    },
+    {
+      "rank": 38,
+      "unit": 871,
+      "machine": "ゴーゴージャグラー3",
+      "prediction_score": 61.8,
+      "actual_diff": -551,
+      "actual_games": 6604,
+      "positive": false
+    },
+    {
+      "rank": 41,
+      "unit": 737,
+      "machine": "獣王",
+      "prediction_score": 61.5,
+      "actual_diff": -829,
+      "actual_games": 9140,
+      "positive": false
+    },
+    {
+      "rank": 42,
+      "unit": 623,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "prediction_score": 61.5,
+      "actual_diff": 1213,
+      "actual_games": 8342,
+      "positive": true
+    },
+    {
+      "rank": 43,
+      "unit": 575,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "prediction_score": 61.4,
+      "actual_diff": 331,
+      "actual_games": 5993,
+      "positive": true
+    },
+    {
+      "rank": 44,
+      "unit": 1001,
+      "machine": "マイジャグラーV",
+      "prediction_score": 61.3,
+      "actual_diff": 1048,
+      "actual_games": 7013,
+      "positive": true
+    },
+    {
+      "rank": 45,
+      "unit": 1037,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "prediction_score": 61.3,
+      "actual_diff": -3323,
+      "actual_games": 4787,
+      "positive": false
+    },
+    {
+      "rank": 46,
+      "unit": 700,
+      "machine": "モンスターハンターライズ",
+      "prediction_score": 61.0,
+      "actual_diff": -3119,
+      "actual_games": 4879,
+      "positive": false
+    },
+    {
+      "rank": 47,
+      "unit": 888,
+      "machine": "マイジャグラーV",
+      "prediction_score": 60.7,
+      "actual_diff": 946,
+      "actual_games": 7973,
+      "positive": true
+    },
+    {
+      "rank": 48,
+      "unit": 695,
+      "machine": "モンスターハンターライズ",
+      "prediction_score": 60.7,
+      "actual_diff": -1223,
+      "actual_games": 2802,
+      "positive": false
+    },
+    {
+      "rank": 49,
+      "unit": 705,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "prediction_score": 60.6,
+      "actual_diff": -3936,
+      "actual_games": 7034,
+      "positive": false
+    },
+    {
+      "rank": 50,
+      "unit": 1065,
+      "machine": "ゴッドイーター リザレクション",
+      "prediction_score": 60.5,
+      "actual_diff": -3889,
+      "actual_games": 5164,
+      "positive": false
+    },
+    {
+      "rank": 51,
+      "unit": 941,
+      "machine": "ゴーゴージャグラー3",
+      "prediction_score": 60.4,
+      "actual_diff": -1744,
+      "actual_games": 2460,
+      "positive": false
+    },
+    {
+      "rank": 52,
+      "unit": 739,
+      "machine": "獣王",
+      "prediction_score": 60.3,
+      "actual_diff": 931,
+      "actual_games": 7948,
+      "positive": true
+    },
+    {
+      "rank": 53,
+      "unit": 1102,
+      "machine": "ラグナドール",
+      "prediction_score": 60.3,
+      "actual_diff": 3981,
+      "actual_games": 5471,
+      "positive": true
+    },
+    {
+      "rank": 54,
+      "unit": 606,
+      "machine": "ソードアート・オンラインⅡ",
+      "prediction_score": 60.1,
+      "actual_diff": 11569,
+      "actual_games": 7390,
+      "positive": true
+    },
+    {
+      "rank": 55,
+      "unit": 990,
+      "machine": "ファンキージャグラー2",
+      "prediction_score": 60.1,
+      "actual_diff": -854,
+      "actual_games": 4090,
+      "positive": false
+    },
+    {
+      "rank": 56,
+      "unit": 704,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "prediction_score": 60.1,
+      "actual_diff": 3936,
+      "actual_games": 6593,
+      "positive": true
+    },
+    {
+      "rank": 57,
+      "unit": 910,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 60.1,
+      "actual_diff": 118,
+      "actual_games": 6803,
+      "positive": true
+    },
+    {
+      "rank": 58,
+      "unit": 854,
+      "machine": "戦国コレクション6",
+      "prediction_score": 60.0,
+      "actual_diff": 1313,
+      "actual_games": 5729,
+      "positive": true
+    },
+    {
+      "rank": 59,
+      "unit": 939,
+      "machine": "ゴーゴージャグラー3",
+      "prediction_score": 60.0,
+      "actual_diff": -1140,
+      "actual_games": 6251,
+      "positive": false
+    },
+    {
+      "rank": 60,
+      "unit": 835,
+      "machine": "東京喰種",
+      "prediction_score": 59.9,
+      "actual_diff": 5773,
+      "actual_games": 6530,
+      "positive": true
+    },
+    {
+      "rank": 61,
+      "unit": 916,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 59.9,
+      "actual_diff": -2015,
+      "actual_games": 5382,
+      "positive": false
+    },
+    {
+      "rank": 62,
+      "unit": 1010,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "prediction_score": 59.8,
+      "actual_diff": -133,
+      "actual_games": 2036,
+      "positive": false
+    },
+    {
+      "rank": 63,
+      "unit": 771,
+      "machine": "リコリス・リコイル",
+      "prediction_score": 59.8,
+      "actual_diff": -595,
+      "actual_games": 6099,
+      "positive": false
+    },
+    {
+      "rank": 65,
+      "unit": 656,
+      "machine": "真打 吉宗",
+      "prediction_score": 59.7,
+      "actual_diff": 1754,
+      "actual_games": 9425,
+      "positive": true
+    },
+    {
+      "rank": 66,
+      "unit": 744,
+      "machine": "リコリス・リコイル",
+      "prediction_score": 59.7,
+      "actual_diff": -1809,
+      "actual_games": 7192,
+      "positive": false
+    },
+    {
+      "rank": 67,
+      "unit": 895,
+      "machine": "マイジャグラーV",
+      "prediction_score": 59.7,
+      "actual_diff": -379,
+      "actual_games": 6794,
+      "positive": false
+    },
+    {
+      "rank": 68,
+      "unit": 673,
+      "machine": "モンキーターンV",
+      "prediction_score": 59.6,
+      "actual_diff": -122,
+      "actual_games": 4616,
+      "positive": false
+    },
+    {
+      "rank": 70,
+      "unit": 628,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "prediction_score": 59.6,
+      "actual_diff": -1591,
+      "actual_games": 6292,
+      "positive": false
+    },
+    {
+      "rank": 71,
+      "unit": 1076,
+      "machine": "東京喰種",
+      "prediction_score": 59.5,
+      "actual_diff": -373,
+      "actual_games": 8258,
+      "positive": false
+    },
+    {
+      "rank": 72,
+      "unit": 973,
+      "machine": "ネオアイムジャグラーEX",
+      "prediction_score": 59.5,
+      "actual_diff": -380,
+      "actual_games": 6154,
+      "positive": false
+    },
+    {
+      "rank": 74,
+      "unit": 658,
+      "machine": "真打 吉宗",
+      "prediction_score": 59.4,
+      "actual_diff": -4993,
+      "actual_games": 5795,
+      "positive": false
+    },
+    {
+      "rank": 75,
+      "unit": 753,
+      "machine": "リコリス・リコイル",
+      "prediction_score": 59.4,
+      "actual_diff": -297,
+      "actual_games": 1676,
+      "positive": false
+    },
+    {
+      "rank": 79,
+      "unit": 1000,
+      "machine": "マイジャグラーV",
+      "prediction_score": 59.1,
+      "actual_diff": 1706,
+      "actual_games": 7517,
+      "positive": true
+    },
+    {
+      "rank": 80,
+      "unit": 982,
+      "machine": "ファンキージャグラー2",
+      "prediction_score": 59.1,
+      "actual_diff": -430,
+      "actual_games": 5026,
+      "positive": false
+    },
+    {
+      "rank": 82,
+      "unit": 820,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 59.1,
+      "actual_diff": -1294,
+      "actual_games": 7684,
+      "positive": false
+    },
+    {
+      "rank": 83,
+      "unit": 1050,
+      "machine": "A‐SLOT+ ディスクアップ ULTRAREMIX",
+      "prediction_score": 59.0,
+      "actual_diff": -71,
+      "actual_games": 7159,
+      "positive": false
+    },
+    {
+      "rank": 84,
+      "unit": 997,
+      "machine": "マイジャグラーV",
+      "prediction_score": 59.0,
+      "actual_diff": 33,
+      "actual_games": 7218,
+      "positive": true
+    },
+    {
+      "rank": 86,
+      "unit": 735,
+      "machine": "獣王",
+      "prediction_score": 59.0,
+      "actual_diff": 1245,
+      "actual_games": 5912,
+      "positive": true
+    },
+    {
+      "rank": 88,
+      "unit": 876,
+      "machine": "ゴーゴージャグラー3",
+      "prediction_score": 58.9,
+      "actual_diff": 1312,
+      "actual_games": 7403,
+      "positive": true
+    },
+    {
+      "rank": 89,
+      "unit": 906,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 58.9,
+      "actual_diff": 1928,
+      "actual_games": 8606,
+      "positive": true
+    },
+    {
+      "rank": 90,
+      "unit": 792,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "prediction_score": 58.8,
+      "actual_diff": 4048,
+      "actual_games": 6766,
+      "positive": true
+    },
+    {
+      "rank": 91,
+      "unit": 1077,
+      "machine": "東京喰種",
+      "prediction_score": 58.7,
+      "actual_diff": -4459,
+      "actual_games": 5244,
+      "positive": false
+    },
+    {
+      "rank": 92,
+      "unit": 893,
+      "machine": "マイジャグラーV",
+      "prediction_score": 58.7,
+      "actual_diff": -1347,
+      "actual_games": 3946,
+      "positive": false
+    },
+    {
+      "rank": 93,
+      "unit": 897,
+      "machine": "マイジャグラーV",
+      "prediction_score": 58.7,
+      "actual_diff": 664,
+      "actual_games": 7519,
+      "positive": true
+    },
+    {
+      "rank": 94,
+      "unit": 840,
+      "machine": "東京喰種",
+      "prediction_score": 58.5,
+      "actual_diff": 313,
+      "actual_games": 6248,
+      "positive": true
+    },
+    {
+      "rank": 99,
+      "unit": 917,
+      "machine": "マイジャグラーVI",
+      "prediction_score": 58.0,
+      "actual_diff": -749,
+      "actual_games": 6455,
+      "positive": false
+    },
+    {
+      "rank": 100,
+      "unit": 597,
+      "machine": "ソードアート・オンラインⅡ",
+      "prediction_score": 58.0,
+      "actual_diff": -3180,
+      "actual_games": 6888,
+      "positive": false
+    }
+  ],
+  "notes": [
+    "プラス差枚を好成績として集計",
+    "予測スコアは設定投入確率ではありません",
+    "実際の差枚は高設定を証明しません",
+    "照合できなかった台は成績集計から除外"
+  ]
+}
