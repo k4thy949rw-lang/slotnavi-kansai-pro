@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T02:07:41.489229+09:00",
+  "updated_at": "2026-12-05T08:57:29.277447+09:00",
   "store": "HYPER ARROW美原店",
   "history_days": 180,
   "future_days": 90,
-  "event_count": 35,
+  "event_count": 37,
   "confirmed_count": 0,
-  "unverified_count": 35,
+  "unverified_count": 37,
   "upcoming_events": [
     {
       "date": "2026-12-06",
@@ -18,6 +18,22 @@
     {
       "date": "2026-12-07",
       "name": "スロパチ来店取材 紫",
+      "type": "取材",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "ヨシノブ来店★ジャンバリ炎",
+      "type": "来店",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "超花鳥風月取材 月",
       "type": "取材",
       "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
       "status": "unverified",
@@ -115168,6 +115184,42 @@
         {
           "date": "2026-12-07",
           "name": "スロパチ来店取材 紫",
+          "type": "取材",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": 2,
+      "calendar_tags": [],
+      "events": [
+        {
+          "date": "2026-12-09",
+          "name": "ヨシノブ来店★ジャンバリ炎",
+          "type": "来店",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": 3,
+      "calendar_tags": [
+        "0のつく日"
+      ],
+      "events": [
+        {
+          "date": "2026-12-10",
+          "name": "超花鳥風月取材 月",
           "type": "取材",
           "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
           "status": "unverified",
