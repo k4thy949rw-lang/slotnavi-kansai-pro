@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07T11:07:22.693866+09:00",
+  "updated_at": "2026-12-07T20:44:09.821473+09:00",
   "store": "HYPER ARROW美原店",
   "history_days": 180,
   "future_days": 90,
-  "event_count": 38,
+  "event_count": 39,
   "confirmed_count": 0,
-  "unverified_count": 38,
+  "unverified_count": 39,
   "upcoming_events": [
     {
       "date": "2026-12-07",
@@ -34,6 +34,14 @@
     {
       "date": "2026-12-13",
       "name": "りおねる来店★関西大戦★",
+      "type": "来店",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "ぺかるTVたなちゅう来店",
       "type": "来店",
       "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
       "status": "unverified",
@@ -115237,6 +115245,23 @@
         {
           "date": "2026-12-13",
           "name": "りおねる来店★関西大戦★",
+          "type": "来店",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": 0,
+      "calendar_tags": [],
+      "events": [
+        {
+          "date": "2026-12-14",
+          "name": "ぺかるTVたなちゅう来店",
           "type": "来店",
           "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
           "status": "unverified",
