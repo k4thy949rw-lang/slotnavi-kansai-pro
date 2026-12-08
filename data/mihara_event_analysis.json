@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T20:21:39.363730+09:00",
+  "updated_at": "2026-12-09T07:29:10.591019+09:00",
   "store": "HYPER ARROW美原店",
   "history_days": 180,
   "future_days": 90,
-  "event_count": 39,
+  "event_count": 40,
   "confirmed_count": 0,
-  "unverified_count": 39,
+  "unverified_count": 40,
   "upcoming_events": [
     {
       "date": "2026-12-09",
@@ -35,6 +35,14 @@
       "date": "2026-12-14",
       "name": "ぺかるTVたなちゅう来店",
       "type": "来店",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "ジャンバリ潜入来店取材 雷",
+      "type": "取材",
       "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
       "status": "unverified",
       "origin": "automatic"
@@ -115255,6 +115263,23 @@
           "date": "2026-12-14",
           "name": "ぺかるTVたなちゅう来店",
           "type": "来店",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": 2,
+      "calendar_tags": [],
+      "events": [
+        {
+          "date": "2026-12-16",
+          "name": "ジャンバリ潜入来店取材 雷",
+          "type": "取材",
           "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
           "status": "unverified",
           "origin": "automatic"
