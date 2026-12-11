@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T12:46:48.486621+09:00",
+  "updated_at": "2026-12-12T05:11:13.763693+09:00",
   "store": "HYPER ARROW美原店",
   "history_days": 180,
   "future_days": 90,
-  "event_count": 41,
+  "event_count": 42,
   "confirmed_count": 0,
-  "unverified_count": 41,
+  "unverified_count": 42,
   "upcoming_events": [
     {
       "date": "2026-12-13",
@@ -34,6 +34,14 @@
     {
       "date": "2026-12-17",
       "name": "スロパチ来店取材 紫",
+      "type": "取材",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "超花鳥風月取材 月",
       "type": "取材",
       "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
       "status": "unverified",
@@ -115288,6 +115296,23 @@
         {
           "date": "2026-12-17",
           "name": "スロパチ来店取材 紫",
+          "type": "取材",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": 5,
+      "calendar_tags": [],
+      "events": [
+        {
+          "date": "2026-12-19",
+          "name": "超花鳥風月取材 月",
           "type": "取材",
           "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
           "status": "unverified",
