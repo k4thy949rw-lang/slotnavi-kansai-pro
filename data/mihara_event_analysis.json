@@ -1,20 +1,12 @@
 {
-  "updated_at": "2026-12-13T11:15:31.997442+09:00",
+  "updated_at": "2026-12-14T01:09:18.425096+09:00",
   "store": "HYPER ARROW美原店",
   "history_days": 180,
   "future_days": 90,
-  "event_count": 43,
+  "event_count": 44,
   "confirmed_count": 0,
-  "unverified_count": 43,
+  "unverified_count": 44,
   "upcoming_events": [
-    {
-      "date": "2026-12-13",
-      "name": "りおねる来店★関西大戦★",
-      "type": "来店",
-      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
-      "status": "unverified",
-      "origin": "automatic"
-    },
     {
       "date": "2026-12-14",
       "name": "ぺかるTVたなちゅう来店",
@@ -50,6 +42,14 @@
     {
       "date": "2026-12-20",
       "name": "超エクソシスト取材",
+      "type": "取材",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "スロパチ来店取材 橙",
       "type": "取材",
       "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
       "status": "unverified",
@@ -115340,6 +115340,25 @@
         {
           "date": "2026-12-20",
           "name": "超エクソシスト取材",
+          "type": "取材",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": 0,
+      "calendar_tags": [
+        "1のつく日"
+      ],
+      "events": [
+        {
+          "date": "2026-12-21",
+          "name": "スロパチ来店取材 橙",
           "type": "取材",
           "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
           "status": "unverified",
