@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T23:54:24.092681+09:00",
+  "updated_at": "2026-12-19T04:39:27.525938+09:00",
   "store": "HYPER ARROW美原店",
   "history_days": 180,
   "future_days": 90,
-  "event_count": 47,
+  "event_count": 48,
   "confirmed_count": 0,
-  "unverified_count": 47,
+  "unverified_count": 48,
   "upcoming_events": [
     {
       "date": "2026-12-19",
@@ -50,6 +50,14 @@
     {
       "date": "2026-12-25",
       "name": "スロパチステーションよしき来店",
+      "type": "来店",
+      "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+      "status": "unverified",
+      "origin": "automatic"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "ドンぱぱーの来店",
       "type": "来店",
       "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
       "status": "unverified",
@@ -115412,6 +115420,23 @@
         {
           "date": "2026-12-25",
           "name": "スロパチステーションよしき来店",
+          "type": "来店",
+          "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
+          "status": "unverified",
+          "origin": "automatic"
+        }
+      ],
+      "actual": null,
+      "machines": []
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": 5,
+      "calendar_tags": [],
+      "events": [
+        {
+          "date": "2026-12-26",
+          "name": "ドンぱぱーの来店",
           "type": "来店",
           "source": "https://www.p-world.co.jp/hall/interviews/prefs/osaka?city_cd=27007",
           "status": "unverified",
