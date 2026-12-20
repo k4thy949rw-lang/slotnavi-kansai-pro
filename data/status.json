@@ -1,9 +1,19 @@
 {
-  "checked_at": "2026-12-20T19:27:33.585954+09:00",
+  "checked_at": "2026-12-21T00:47:57.561013+09:00",
   "store": "HYPER ARROW美原店",
-  "status": "no_data",
-  "discovered_articles": 0,
+  "status": "partial",
+  "discovered_articles": 558,
   "saved_dates": [],
-  "skipped_dates": [],
+  "skipped_dates": [
+    "2026-11-29",
+    "2026-11-28",
+    "2026-11-27",
+    "2026-11-26",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-22",
+    "2026-11-21"
+  ],
   "errors": []
 }
