@@ -1,4968 +1,4968 @@
 {
-  "updated_at": "2026-12-21T17:43:43.223077+09:00",
+  "updated_at": "2026-12-22T03:15:32.187119+09:00",
   "store": "HYPER ARROW美原店",
   "analysis_days": 30,
   "minimum_days": 3,
   "ranked_units": 551,
   "ranking": [
     {
-      "unit": 825,
+      "unit": 835,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 2924,
-      "avg_games": 6100,
-      "win_rate": 77.8,
-      "score": 93.3
-    },
-    {
-      "unit": 906,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 1010,
-      "avg_games": 6757,
-      "win_rate": 77.8,
-      "score": 93.3
-    },
-    {
-      "unit": 699,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 3450,
-      "avg_games": 5997,
-      "win_rate": 77.8,
-      "score": 93.3
-    },
-    {
-      "unit": 722,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": 3616,
-      "avg_games": 5624,
-      "win_rate": 77.8,
-      "score": 92.1
-    },
-    {
-      "unit": 861,
-      "machine": "魔法少女にあこがれて",
-      "days": 9,
-      "avg_diff": 2184,
-      "avg_games": 5447,
-      "win_rate": 77.8,
-      "score": 91.5
-    },
-    {
-      "unit": 833,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 3014,
-      "avg_games": 5987,
-      "win_rate": 66.7,
-      "score": 90.0
+      "days": 8,
+      "avg_diff": 1251,
+      "avg_games": 6850,
+      "win_rate": 75.0,
+      "score": 92.5
     },
     {
       "unit": 1082,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1055,
-      "avg_games": 6180,
-      "win_rate": 66.7,
-      "score": 90.0
-    },
-    {
-      "unit": 807,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 1313,
-      "avg_games": 6480,
-      "win_rate": 66.7,
-      "score": 90.0
-    },
-    {
-      "unit": 905,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 1043,
-      "avg_games": 6044,
-      "win_rate": 66.7,
-      "score": 90.0
-    },
-    {
-      "unit": 604,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 1443,
-      "avg_games": 6757,
-      "win_rate": 66.7,
-      "score": 90.0
+      "days": 8,
+      "avg_diff": 1457,
+      "avg_games": 6422,
+      "win_rate": 75.0,
+      "score": 92.5
     },
     {
       "unit": 606,
       "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 4106,
-      "avg_games": 6589,
-      "win_rate": 66.7,
-      "score": 90.0
+      "days": 8,
+      "avg_diff": 4931,
+      "avg_games": 6947,
+      "win_rate": 75.0,
+      "score": 92.5
+    },
+    {
+      "unit": 699,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 3814,
+      "avg_games": 6011,
+      "win_rate": 75.0,
+      "score": 92.5
+    },
+    {
+      "unit": 825,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 2658,
+      "avg_games": 5892,
+      "win_rate": 75.0,
+      "score": 92.1
     },
     {
       "unit": 1018,
       "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1429,
-      "avg_games": 5514,
-      "win_rate": 66.7,
-      "score": 88.4
+      "days": 8,
+      "avg_diff": 2007,
+      "avg_games": 5728,
+      "win_rate": 75.0,
+      "score": 91.6
     },
     {
-      "unit": 638,
-      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-      "days": 9,
-      "avg_diff": 1748,
-      "avg_games": 5413,
-      "win_rate": 66.7,
-      "score": 88.0
-    },
-    {
-      "unit": 1068,
-      "machine": "ゴッドイーター リザレクション",
-      "days": 9,
-      "avg_diff": 1851,
-      "avg_games": 4201,
-      "win_rate": 77.8,
-      "score": 87.3
-    },
-    {
-      "unit": 821,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1081,
-      "avg_games": 6307,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 837,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1020,
-      "avg_games": 6304,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 1080,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1071,
-      "avg_games": 6448,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 1088,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1244,
-      "avg_games": 6394,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 1090,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 2034,
-      "avg_games": 6180,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 596,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 1488,
-      "avg_games": 6989,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 600,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 1837,
-      "avg_games": 6524,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 653,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 2490,
-      "avg_games": 6305,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 656,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 2016,
-      "avg_games": 6780,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 660,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 1212,
-      "avg_games": 6348,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 738,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": 1696,
-      "avg_games": 6488,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 791,
-      "machine": "聖闘士星矢 黄金十二宮",
-      "days": 9,
-      "avg_diff": 2688,
-      "avg_games": 7064,
-      "win_rate": 55.6,
-      "score": 86.7
-    },
-    {
-      "unit": 1020,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1393,
-      "avg_games": 5983,
-      "win_rate": 55.6,
-      "score": 86.6
-    },
-    {
-      "unit": 822,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1063,
-      "avg_games": 5912,
-      "win_rate": 55.6,
-      "score": 86.4
-    },
-    {
-      "unit": 657,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 1470,
-      "avg_games": 5889,
-      "win_rate": 55.6,
-      "score": 86.3
-    },
-    {
-      "unit": 726,
+      "unit": 722,
       "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": 2459,
-      "avg_games": 4889,
-      "win_rate": 66.7,
-      "score": 86.3
+      "days": 8,
+      "avg_diff": 3724,
+      "avg_games": 5725,
+      "win_rate": 75.0,
+      "score": 91.6
     },
     {
-      "unit": 831,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1146,
-      "avg_games": 5839,
-      "win_rate": 55.6,
-      "score": 86.1
-    },
-    {
-      "unit": 590,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 1238,
-      "avg_games": 5819,
-      "win_rate": 55.6,
-      "score": 86.1
-    },
-    {
-      "unit": 1045,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1367,
-      "avg_games": 5792,
-      "win_rate": 55.6,
-      "score": 86.0
-    },
-    {
-      "unit": 1021,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1766,
-      "avg_games": 5766,
-      "win_rate": 55.6,
-      "score": 85.9
-    },
-    {
-      "unit": 1103,
-      "machine": "ラグナドール",
-      "days": 9,
-      "avg_diff": 1009,
-      "avg_games": 4654,
-      "win_rate": 66.7,
-      "score": 85.5
-    },
-    {
-      "unit": 747,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 1307,
-      "avg_games": 4569,
-      "win_rate": 66.7,
-      "score": 85.2
-    },
-    {
-      "unit": 743,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 2257,
-      "avg_games": 4534,
-      "win_rate": 66.7,
-      "score": 85.1
-    },
-    {
-      "unit": 1041,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1177,
-      "avg_games": 5476,
-      "win_rate": 55.6,
-      "score": 84.9
-    },
-    {
-      "unit": 1064,
-      "machine": "ワールドダイスター",
-      "days": 9,
-      "avg_diff": 1896,
-      "avg_games": 4428,
-      "win_rate": 66.7,
-      "score": 84.8
-    },
-    {
-      "unit": 692,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 1661,
-      "avg_games": 5384,
-      "win_rate": 55.6,
-      "score": 84.6
-    },
-    {
-      "unit": 847,
-      "machine": "シャーマンキング",
-      "days": 9,
-      "avg_diff": 1166,
-      "avg_games": 5362,
-      "win_rate": 55.6,
-      "score": 84.5
-    },
-    {
-      "unit": 565,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 1142,
-      "avg_games": 5258,
-      "win_rate": 55.6,
-      "score": 84.2
-    },
-    {
-      "unit": 628,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 894,
-      "avg_games": 5642,
-      "win_rate": 66.7,
-      "score": 83.5
-    },
-    {
-      "unit": 1102,
-      "machine": "ラグナドール",
-      "days": 9,
-      "avg_diff": 1336,
-      "avg_games": 5045,
-      "win_rate": 55.6,
-      "score": 83.5
-    },
-    {
-      "unit": 826,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1054,
-      "avg_games": 6278,
-      "win_rate": 44.4,
-      "score": 83.3
-    },
-    {
-      "unit": 838,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1988,
-      "avg_games": 6565,
-      "win_rate": 44.4,
-      "score": 83.3
-    },
-    {
-      "unit": 1073,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 1486,
-      "avg_games": 6390,
-      "win_rate": 44.4,
-      "score": 83.3
-    },
-    {
-      "unit": 607,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 1171,
-      "avg_games": 6735,
-      "win_rate": 44.4,
-      "score": 83.3
-    },
-    {
-      "unit": 704,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": 2873,
-      "avg_games": 6193,
-      "win_rate": 44.4,
-      "score": 83.3
-    },
-    {
-      "unit": 705,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": 1338,
-      "avg_games": 6731,
-      "win_rate": 44.4,
-      "score": 83.3
-    },
-    {
-      "unit": 736,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": 1404,
-      "avg_games": 5871,
-      "win_rate": 44.4,
-      "score": 82.9
-    },
-    {
-      "unit": 1025,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 2640,
-      "avg_games": 4848,
-      "win_rate": 55.6,
-      "score": 82.8
-    },
-    {
-      "unit": 1038,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1122,
-      "avg_games": 5707,
-      "win_rate": 44.4,
-      "score": 82.4
-    },
-    {
-      "unit": 735,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": 1084,
-      "avg_games": 5718,
-      "win_rate": 44.4,
-      "score": 82.4
-    },
-    {
-      "unit": 1065,
-      "machine": "ゴッドイーター リザレクション",
-      "days": 9,
-      "avg_diff": 1749,
-      "avg_games": 4557,
-      "win_rate": 55.6,
-      "score": 81.9
-    },
-    {
-      "unit": 1011,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 2174,
-      "avg_games": 4552,
-      "win_rate": 55.6,
-      "score": 81.8
-    },
-    {
-      "unit": 1044,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 2132,
-      "avg_games": 4271,
-      "win_rate": 55.6,
-      "score": 80.9
-    },
-    {
-      "unit": 1032,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 945,
-      "avg_games": 6061,
-      "win_rate": 44.4,
-      "score": 80.6
-    },
-    {
-      "unit": 1099,
-      "machine": "無職転生 ～異世界行ったら本気だす～",
-      "days": 9,
-      "avg_diff": 1714,
-      "avg_games": 5022,
-      "win_rate": 44.4,
-      "score": 80.1
-    },
-    {
-      "unit": 1037,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1556,
-      "avg_games": 6122,
-      "win_rate": 33.3,
-      "score": 80.0
-    },
-    {
-      "unit": 835,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 796,
-      "avg_games": 6542,
-      "win_rate": 66.7,
-      "score": 79.8
-    },
-    {
-      "unit": 1070,
-      "machine": "とんでもスキルで異世界放浪メシ",
-      "days": 9,
-      "avg_diff": 1392,
-      "avg_games": 3897,
-      "win_rate": 55.6,
-      "score": 79.7
-    },
-    {
-      "unit": 852,
-      "machine": "モグモグ風林火山 大海戦の巻",
-      "days": 9,
-      "avg_diff": 1324,
-      "avg_games": 3861,
-      "win_rate": 55.6,
-      "score": 79.5
-    },
-    {
-      "unit": 1087,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 924,
-      "avg_games": 5687,
-      "win_rate": 44.4,
-      "score": 78.5
-    },
-    {
-      "unit": 608,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 904,
-      "avg_games": 6986,
-      "win_rate": 44.4,
-      "score": 78.5
-    },
-    {
-      "unit": 684,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 1232,
-      "avg_games": 4416,
-      "win_rate": 44.4,
-      "score": 78.1
-    },
-    {
-      "unit": 1010,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 2052,
-      "avg_games": 4405,
-      "win_rate": 44.4,
-      "score": 78.0
-    },
-    {
-      "unit": 563,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 1070,
-      "avg_games": 4402,
-      "win_rate": 44.4,
-      "score": 78.0
-    },
-    {
-      "unit": 860,
-      "machine": "やじきた道中記参る！",
-      "days": 9,
-      "avg_diff": 1977,
-      "avg_games": 4390,
-      "win_rate": 44.4,
-      "score": 78.0
-    },
-    {
-      "unit": 625,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 1030,
-      "avg_games": 5356,
-      "win_rate": 33.3,
-      "score": 77.9
-    },
-    {
-      "unit": 1108,
-      "machine": "とある魔術の禁書目録2",
-      "days": 9,
-      "avg_diff": 1394,
-      "avg_games": 4379,
-      "win_rate": 44.4,
-      "score": 77.9
-    },
-    {
-      "unit": 771,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 1080,
-      "avg_games": 4348,
-      "win_rate": 44.4,
-      "score": 77.8
+      "unit": 861,
+      "machine": "魔法少女にあこがれて",
+      "days": 8,
+      "avg_diff": 2445,
+      "avg_games": 5589,
+      "win_rate": 75.0,
+      "score": 91.1
     },
     {
       "unit": 1008,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 688,
-      "avg_games": 6697,
-      "win_rate": 77.8,
-      "score": 77.8
+      "days": 8,
+      "avg_diff": 872,
+      "avg_games": 7287,
+      "win_rate": 87.5,
+      "score": 89.8
     },
     {
-      "unit": 1034,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1367,
-      "avg_games": 5268,
-      "win_rate": 33.3,
-      "score": 77.6
-    },
-    {
-      "unit": 816,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 751,
-      "avg_games": 7463,
-      "win_rate": 66.7,
-      "score": 77.5
-    },
-    {
-      "unit": 672,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 1241,
-      "avg_games": 4216,
-      "win_rate": 44.4,
-      "score": 77.4
-    },
-    {
-      "unit": 612,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 892,
-      "avg_games": 4807,
-      "win_rate": 55.6,
-      "score": 77.3
-    },
-    {
-      "unit": 1003,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 744,
-      "avg_games": 5991,
-      "win_rate": 66.7,
-      "score": 77.2
-    },
-    {
-      "unit": 1013,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 1964,
-      "avg_games": 4123,
-      "win_rate": 44.4,
-      "score": 77.1
-    },
-    {
-      "unit": 909,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 737,
-      "avg_games": 7182,
-      "win_rate": 66.7,
-      "score": 76.9
-    },
-    {
-      "unit": 650,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 1143,
-      "avg_games": 2965,
-      "win_rate": 55.6,
-      "score": 76.6
-    },
-    {
-      "unit": 641,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 1020,
-      "avg_games": 3955,
-      "win_rate": 44.4,
-      "score": 76.5
-    },
-    {
-      "unit": 663,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": 1551,
-      "avg_games": 3906,
-      "win_rate": 44.4,
-      "score": 76.4
-    },
-    {
-      "unit": 686,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 1639,
-      "avg_games": 4650,
-      "win_rate": 33.3,
-      "score": 75.5
-    },
-    {
-      "unit": 698,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 1146,
-      "avg_games": 4637,
-      "win_rate": 33.3,
-      "score": 75.5
-    },
-    {
-      "unit": 792,
-      "machine": "聖闘士星矢 黄金十二宮",
-      "days": 9,
-      "avg_diff": 642,
-      "avg_games": 6921,
-      "win_rate": 77.8,
-      "score": 75.4
-    },
-    {
-      "unit": 804,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 752,
-      "avg_games": 6376,
-      "win_rate": 55.6,
-      "score": 74.3
-    },
-    {
-      "unit": 674,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 764,
-      "avg_games": 3782,
-      "win_rate": 77.8,
-      "score": 74.1
-    },
-    {
-      "unit": 664,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": 979,
-      "avg_games": 4513,
-      "win_rate": 33.3,
-      "score": 74.0
-    },
-    {
-      "unit": 997,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 611,
-      "avg_games": 6739,
-      "win_rate": 77.8,
-      "score": 73.9
-    },
-    {
-      "unit": 573,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 823,
-      "avg_games": 4789,
-      "win_rate": 55.6,
-      "score": 73.8
-    },
-    {
-      "unit": 697,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 825,
-      "avg_games": 4575,
-      "win_rate": 55.6,
-      "score": 73.2
-    },
-    {
-      "unit": 991,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 716,
-      "avg_games": 4858,
-      "win_rate": 66.7,
-      "score": 72.0
-    },
-    {
-      "unit": 631,
-      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-      "days": 9,
-      "avg_diff": 846,
-      "avg_games": 4913,
-      "win_rate": 44.4,
-      "score": 72.0
-    },
-    {
-      "unit": 620,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 829,
-      "avg_games": 5125,
-      "win_rate": 44.4,
-      "score": 71.8
-    },
-    {
-      "unit": 848,
-      "machine": "シャーマンキング",
-      "days": 9,
-      "avg_diff": 734,
-      "avg_games": 5301,
-      "win_rate": 55.6,
-      "score": 71.0
-    },
-    {
-      "unit": 939,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 607,
-      "avg_games": 6281,
-      "win_rate": 66.7,
-      "score": 70.3
-    },
-    {
-      "unit": 586,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 733,
-      "avg_games": 4973,
-      "win_rate": 55.6,
-      "score": 69.9
-    },
-    {
-      "unit": 834,
+      "unit": 837,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 725,
-      "avg_games": 5084,
-      "win_rate": 55.6,
-      "score": 69.8
-    },
-    {
-      "unit": 870,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 716,
-      "avg_games": 6023,
-      "win_rate": 44.4,
-      "score": 69.1
-    },
-    {
-      "unit": 827,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 671,
-      "avg_games": 5610,
-      "win_rate": 55.6,
-      "score": 68.9
-    },
-    {
-      "unit": 677,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 746,
-      "avg_games": 4401,
-      "win_rate": 55.6,
-      "score": 68.7
-    },
-    {
-      "unit": 675,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 782,
-      "avg_games": 3852,
-      "win_rate": 55.6,
-      "score": 68.6
-    },
-    {
-      "unit": 615,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 716,
-      "avg_games": 5749,
-      "win_rate": 44.4,
-      "score": 68.3
-    },
-    {
-      "unit": 962,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 697,
-      "avg_games": 6481,
-      "win_rate": 44.4,
-      "score": 68.2
-    },
-    {
-      "unit": 784,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": 738,
-      "avg_games": 5230,
-      "win_rate": 44.4,
-      "score": 67.7
-    },
-    {
-      "unit": 776,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 676,
-      "avg_games": 4066,
-      "win_rate": 66.7,
-      "score": 67.4
+      "days": 8,
+      "avg_diff": 1584,
+      "avg_games": 6428,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
       "unit": 840,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 611,
-      "avg_games": 6292,
-      "win_rate": 55.6,
-      "score": 67.2
+      "days": 8,
+      "avg_diff": 1198,
+      "avg_games": 6132,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 569,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 822,
-      "avg_games": 4699,
-      "win_rate": 33.3,
-      "score": 66.8
+      "unit": 1088,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 1695,
+      "avg_games": 6210,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 875,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 643,
-      "avg_games": 5291,
-      "win_rate": 55.6,
-      "score": 66.5
+      "unit": 804,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 1040,
+      "avg_games": 6719,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 679,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 884,
-      "avg_games": 3629,
-      "win_rate": 33.3,
-      "score": 66.3
+      "unit": 1020,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1929,
+      "avg_games": 6184,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 999,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 615,
-      "avg_games": 5595,
-      "win_rate": 55.6,
-      "score": 66.1
+      "unit": 600,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 2324,
+      "avg_games": 6604,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 733,
+      "unit": 604,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 1274,
+      "avg_games": 6617,
+      "win_rate": 62.5,
+      "score": 88.8
+    },
+    {
+      "unit": 653,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": 3136,
+      "avg_games": 6079,
+      "win_rate": 62.5,
+      "score": 88.8
+    },
+    {
+      "unit": 656,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": 2841,
+      "avg_games": 6883,
+      "win_rate": 62.5,
+      "score": 88.8
+    },
+    {
+      "unit": 660,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": 1812,
+      "avg_games": 6578,
+      "win_rate": 62.5,
+      "score": 88.8
+    },
+    {
+      "unit": 738,
       "machine": "獣王",
-      "days": 9,
-      "avg_diff": 726,
-      "avg_games": 5895,
-      "win_rate": 33.3,
-      "score": 65.9
+      "days": 8,
+      "avg_diff": 2017,
+      "avg_games": 6555,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 621,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 694,
-      "avg_games": 5266,
-      "win_rate": 44.4,
-      "score": 65.6
+      "unit": 791,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "days": 8,
+      "avg_diff": 3198,
+      "avg_games": 7008,
+      "win_rate": 62.5,
+      "score": 88.8
     },
     {
-      "unit": 709,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": 570,
-      "avg_games": 5958,
-      "win_rate": 55.6,
-      "score": 65.0
+      "unit": 747,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 1571,
+      "avg_games": 4673,
+      "win_rate": 75.0,
+      "score": 88.1
     },
     {
-      "unit": 977,
+      "unit": 833,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 2770,
+      "avg_games": 5772,
+      "win_rate": 62.5,
+      "score": 88.0
+    },
+    {
+      "unit": 657,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": 1733,
+      "avg_games": 5746,
+      "win_rate": 62.5,
+      "score": 87.9
+    },
+    {
+      "unit": 1068,
+      "machine": "ゴッドイーター リザレクション",
+      "days": 8,
+      "avg_diff": 1978,
+      "avg_games": 4628,
+      "win_rate": 75.0,
+      "score": 87.9
+    },
+    {
+      "unit": 1102,
+      "machine": "ラグナドール",
+      "days": 8,
+      "avg_diff": 1688,
+      "avg_games": 5514,
+      "win_rate": 62.5,
+      "score": 87.1
+    },
+    {
+      "unit": 847,
+      "machine": "シャーマンキング",
+      "days": 8,
+      "avg_diff": 1600,
+      "avg_games": 5510,
+      "win_rate": 62.5,
+      "score": 87.1
+    },
+    {
+      "unit": 638,
+      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "days": 8,
+      "avg_diff": 1523,
+      "avg_games": 5482,
+      "win_rate": 62.5,
+      "score": 87.0
+    },
+    {
+      "unit": 1041,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1613,
+      "avg_games": 5458,
+      "win_rate": 62.5,
+      "score": 86.9
+    },
+    {
+      "unit": 848,
+      "machine": "シャーマンキング",
+      "days": 8,
+      "avg_diff": 1182,
+      "avg_games": 5224,
+      "win_rate": 62.5,
+      "score": 86.2
+    },
+    {
+      "unit": 726,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": 1861,
+      "avg_games": 5000,
+      "win_rate": 62.5,
+      "score": 85.4
+    },
+    {
+      "unit": 1011,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 2664,
+      "avg_games": 4910,
+      "win_rate": 62.5,
+      "score": 85.1
+    },
+    {
+      "unit": 991,
       "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 661,
-      "avg_games": 5569,
-      "win_rate": 44.4,
-      "score": 64.9
+      "days": 8,
+      "avg_diff": 895,
+      "avg_games": 5327,
+      "win_rate": 75.0,
+      "score": 85.0
+    },
+    {
+      "unit": 596,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 1406,
+      "avg_games": 6946,
+      "win_rate": 50.0,
+      "score": 85.0
     },
     {
       "unit": 602,
       "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 621,
-      "avg_games": 6525,
-      "win_rate": 44.4,
-      "score": 64.4
+      "days": 8,
+      "avg_diff": 1130,
+      "avg_games": 6802,
+      "win_rate": 50.0,
+      "score": 85.0
     },
     {
-      "unit": 589,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 749,
-      "avg_games": 5061,
-      "win_rate": 33.3,
-      "score": 64.3
+      "unit": 607,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 1613,
+      "avg_games": 6849,
+      "win_rate": 50.0,
+      "score": 85.0
     },
     {
-      "unit": 673,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 782,
-      "avg_games": 4553,
-      "win_rate": 33.3,
-      "score": 64.3
-    },
-    {
-      "unit": 759,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 695,
-      "avg_games": 4755,
-      "win_rate": 44.4,
-      "score": 63.9
+      "unit": 608,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 1439,
+      "avg_games": 7065,
+      "win_rate": 50.0,
+      "score": 85.0
     },
     {
       "unit": 610,
       "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 601,
-      "avg_games": 7293,
-      "win_rate": 44.4,
-      "score": 63.4
+      "days": 8,
+      "avg_diff": 1379,
+      "avg_games": 7388,
+      "win_rate": 50.0,
+      "score": 85.0
     },
     {
-      "unit": 597,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 653,
-      "avg_games": 6374,
-      "win_rate": 33.3,
-      "score": 62.7
-    },
-    {
-      "unit": 889,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 515,
-      "avg_games": 6434,
-      "win_rate": 55.6,
-      "score": 62.4
-    },
-    {
-      "unit": 783,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": 630,
-      "avg_games": 5032,
-      "win_rate": 44.4,
-      "score": 61.6
-    },
-    {
-      "unit": 668,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": 808,
-      "avg_games": 3312,
-      "win_rate": 33.3,
-      "score": 61.4
-    },
-    {
-      "unit": 678,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 612,
-      "avg_games": 4043,
-      "win_rate": 55.6,
-      "score": 60.7
-    },
-    {
-      "unit": 876,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 516,
-      "avg_games": 5464,
-      "win_rate": 55.6,
-      "score": 60.7
-    },
-    {
-      "unit": 900,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 412,
-      "avg_games": 6562,
-      "win_rate": 66.7,
-      "score": 60.6
-    },
-    {
-      "unit": 960,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 473,
-      "avg_games": 6085,
-      "win_rate": 55.6,
-      "score": 60.3
-    },
-    {
-      "unit": 950,
-      "machine": "ハッピージャグラーVⅢ",
-      "days": 9,
-      "avg_diff": 420,
-      "avg_games": 5758,
-      "win_rate": 66.7,
-      "score": 60.2
-    },
-    {
-      "unit": 859,
-      "machine": "やじきた道中記参る！",
-      "days": 9,
-      "avg_diff": 567,
-      "avg_games": 5540,
-      "win_rate": 44.4,
-      "score": 60.2
-    },
-    {
-      "unit": 707,
+      "unit": 704,
       "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": 587,
-      "avg_games": 7075,
-      "win_rate": 33.3,
-      "score": 59.3
+      "days": 8,
+      "avg_diff": 3672,
+      "avg_games": 6215,
+      "win_rate": 50.0,
+      "score": 85.0
     },
     {
-      "unit": 746,
+      "unit": 705,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": 1794,
+      "avg_games": 6588,
+      "win_rate": 50.0,
+      "score": 85.0
+    },
+    {
+      "unit": 1090,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 1708,
+      "avg_games": 5974,
+      "win_rate": 50.0,
+      "score": 84.9
+    },
+    {
+      "unit": 1045,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1441,
+      "avg_games": 5744,
+      "win_rate": 50.0,
+      "score": 84.1
+    },
+    {
+      "unit": 573,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 1070,
+      "avg_games": 4551,
+      "win_rate": 62.5,
+      "score": 83.9
+    },
+    {
+      "unit": 776,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 609,
-      "avg_games": 4629,
-      "win_rate": 44.4,
-      "score": 59.2
+      "days": 8,
+      "avg_diff": 963,
+      "avg_games": 3917,
+      "win_rate": 75.0,
+      "score": 83.7
+    },
+    {
+      "unit": 674,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 868,
+      "avg_games": 4148,
+      "win_rate": 87.5,
+      "score": 83.5
+    },
+    {
+      "unit": 1103,
+      "machine": "ラグナドール",
+      "days": 8,
+      "avg_diff": 971,
+      "avg_games": 4855,
+      "win_rate": 62.5,
+      "score": 83.5
+    },
+    {
+      "unit": 1021,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1066,
+      "avg_games": 5491,
+      "win_rate": 50.0,
+      "score": 83.3
     },
     {
       "unit": 635,
       "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-      "days": 9,
-      "avg_diff": 539,
-      "avg_games": 5571,
-      "win_rate": 44.4,
-      "score": 58.9
+      "days": 8,
+      "avg_diff": 1163,
+      "avg_games": 5488,
+      "win_rate": 50.0,
+      "score": 83.3
     },
     {
-      "unit": 741,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 387,
-      "avg_games": 5703,
-      "win_rate": 66.7,
-      "score": 58.4
-    },
-    {
-      "unit": 1022,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 614,
-      "avg_games": 5289,
-      "win_rate": 33.3,
-      "score": 58.3
-    },
-    {
-      "unit": 985,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 503,
-      "avg_games": 5828,
-      "win_rate": 44.4,
-      "score": 57.9
-    },
-    {
-      "unit": 972,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 438,
-      "avg_games": 5737,
-      "win_rate": 55.6,
-      "score": 57.7
-    },
-    {
-      "unit": 756,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 560,
-      "avg_games": 5380,
-      "win_rate": 33.3,
-      "score": 55.9
-    },
-    {
-      "unit": 651,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 336,
-      "avg_games": 5732,
-      "win_rate": 66.7,
-      "score": 55.9
-    },
-    {
-      "unit": 886,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 448,
-      "avg_games": 6105,
-      "win_rate": 44.4,
-      "score": 55.8
-    },
-    {
-      "unit": 1061,
-      "machine": "ハナビ",
-      "days": 9,
-      "avg_diff": 435,
-      "avg_games": 5159,
-      "win_rate": 55.6,
-      "score": 55.6
-    },
-    {
-      "unit": 1042,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 455,
-      "avg_games": 4701,
-      "win_rate": 55.6,
-      "score": 55.1
-    },
-    {
-      "unit": 624,
+      "unit": 621,
       "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 487,
-      "avg_games": 5205,
-      "win_rate": 44.4,
-      "score": 55.0
+      "days": 8,
+      "avg_diff": 996,
+      "avg_games": 5507,
+      "win_rate": 50.0,
+      "score": 83.1
     },
     {
-      "unit": 858,
+      "unit": 852,
+      "machine": "モグモグ風林火山 大海戦の巻",
+      "days": 8,
+      "avg_diff": 1493,
+      "avg_games": 4220,
+      "win_rate": 62.5,
+      "score": 82.8
+    },
+    {
+      "unit": 1070,
+      "machine": "とんでもスキルで異世界放浪メシ",
+      "days": 8,
+      "avg_diff": 1740,
+      "avg_games": 4095,
+      "win_rate": 62.5,
+      "score": 82.4
+    },
+    {
+      "unit": 743,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 1332,
+      "avg_games": 4040,
+      "win_rate": 62.5,
+      "score": 82.2
+    },
+    {
+      "unit": 1099,
+      "machine": "無職転生 ～異世界行ったら本気だす～",
+      "days": 8,
+      "avg_diff": 2055,
+      "avg_games": 5045,
+      "win_rate": 50.0,
+      "score": 81.8
+    },
+    {
+      "unit": 962,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 929,
+      "avg_games": 6875,
+      "win_rate": 50.0,
+      "score": 81.4
+    },
+    {
+      "unit": 1025,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1968,
+      "avg_games": 4895,
+      "win_rate": 50.0,
+      "score": 81.3
+    },
+    {
+      "unit": 838,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 1455,
+      "avg_games": 6534,
+      "win_rate": 37.5,
+      "score": 81.2
+    },
+    {
+      "unit": 1037,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1963,
+      "avg_games": 6356,
+      "win_rate": 37.5,
+      "score": 81.2
+    },
+    {
+      "unit": 733,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": 1243,
+      "avg_games": 6133,
+      "win_rate": 37.5,
+      "score": 81.2
+    },
+    {
+      "unit": 736,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": 1483,
+      "avg_games": 6096,
+      "win_rate": 37.5,
+      "score": 81.2
+    },
+    {
+      "unit": 860,
       "machine": "やじきた道中記参る！",
-      "days": 9,
-      "avg_diff": 608,
-      "avg_games": 5234,
-      "win_rate": 22.2,
-      "score": 54.5
+      "days": 8,
+      "avg_diff": 2362,
+      "avg_games": 4797,
+      "win_rate": 50.0,
+      "score": 81.0
     },
     {
-      "unit": 911,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 288,
-      "avg_games": 6999,
-      "win_rate": 66.7,
-      "score": 54.4
+      "unit": 675,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 972,
+      "avg_games": 4030,
+      "win_rate": 62.5,
+      "score": 80.8
     },
     {
-      "unit": 1006,
+      "unit": 999,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 345,
-      "avg_games": 6231,
-      "win_rate": 55.6,
-      "score": 53.9
+      "days": 8,
+      "avg_diff": 839,
+      "avg_games": 6010,
+      "win_rate": 62.5,
+      "score": 80.7
     },
     {
-      "unit": 1091,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 477,
-      "avg_games": 6301,
-      "win_rate": 33.3,
-      "score": 53.8
+      "unit": 563,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 1422,
+      "avg_games": 4699,
+      "win_rate": 50.0,
+      "score": 80.7
     },
     {
-      "unit": 1067,
+      "unit": 684,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 1561,
+      "avg_games": 4672,
+      "win_rate": 50.0,
+      "score": 80.6
+    },
+    {
+      "unit": 1065,
       "machine": "ゴッドイーター リザレクション",
-      "days": 9,
-      "avg_diff": 511,
-      "avg_games": 4329,
-      "win_rate": 44.4,
-      "score": 53.3
+      "days": 8,
+      "avg_diff": 1222,
+      "avg_games": 4623,
+      "win_rate": 50.0,
+      "score": 80.4
     },
     {
-      "unit": 599,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": 460,
-      "avg_games": 6933,
-      "win_rate": 33.3,
-      "score": 53.0
-    },
-    {
-      "unit": 693,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 385,
-      "avg_games": 3999,
-      "win_rate": 66.7,
-      "score": 52.6
-    },
-    {
-      "unit": 1105,
-      "machine": "ラグナドール",
-      "days": 9,
-      "avg_diff": 357,
-      "avg_games": 4424,
-      "win_rate": 66.7,
-      "score": 52.6
-    },
-    {
-      "unit": 823,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 389,
-      "avg_games": 5831,
-      "win_rate": 44.4,
-      "score": 52.2
-    },
-    {
-      "unit": 965,
+      "unit": 977,
       "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 272,
-      "avg_games": 5561,
-      "win_rate": 66.7,
-      "score": 52.1
+      "days": 8,
+      "avg_diff": 905,
+      "avg_games": 6100,
+      "win_rate": 50.0,
+      "score": 80.3
     },
     {
-      "unit": 986,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 376,
-      "avg_games": 6143,
-      "win_rate": 44.4,
-      "score": 52.1
+      "unit": 1108,
+      "machine": "とある魔術の禁書目録2",
+      "days": 8,
+      "avg_diff": 1849,
+      "avg_games": 4527,
+      "win_rate": 50.0,
+      "score": 80.1
     },
     {
-      "unit": 760,
+      "unit": 707,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": 974,
+      "avg_games": 6846,
+      "win_rate": 37.5,
+      "score": 79.9
+    },
+    {
+      "unit": 759,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 432,
-      "avg_games": 4092,
-      "win_rate": 55.6,
-      "score": 51.9
+      "days": 8,
+      "avg_diff": 1012,
+      "avg_games": 4425,
+      "win_rate": 50.0,
+      "score": 79.7
     },
     {
-      "unit": 929,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 371,
-      "avg_games": 6829,
-      "win_rate": 44.4,
-      "score": 51.9
+      "unit": 1038,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1180,
+      "avg_games": 5540,
+      "win_rate": 37.5,
+      "score": 79.7
     },
     {
-      "unit": 779,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 466,
-      "avg_games": 4318,
-      "win_rate": 44.4,
-      "score": 51.0
+      "unit": 1034,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1772,
+      "avg_games": 5440,
+      "win_rate": 37.5,
+      "score": 79.4
     },
     {
-      "unit": 655,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 334,
-      "avg_games": 6007,
-      "win_rate": 44.4,
-      "score": 50.1
+      "unit": 1013,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 2227,
+      "avg_games": 4235,
+      "win_rate": 50.0,
+      "score": 79.1
     },
     {
-      "unit": 891,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 259,
-      "avg_games": 6925,
-      "win_rate": 55.6,
-      "score": 49.6
-    },
-    {
-      "unit": 936,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 277,
-      "avg_games": 5654,
-      "win_rate": 55.6,
-      "score": 49.4
-    },
-    {
-      "unit": 934,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 236,
-      "avg_games": 6299,
-      "win_rate": 55.6,
-      "score": 48.5
-    },
-    {
-      "unit": 949,
-      "machine": "ハッピージャグラーVⅢ",
-      "days": 9,
-      "avg_diff": 232,
-      "avg_games": 6183,
-      "win_rate": 55.6,
-      "score": 48.3
+      "unit": 870,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": 881,
+      "avg_games": 6550,
+      "win_rate": 50.0,
+      "score": 79.1
     },
     {
       "unit": 824,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 333,
-      "avg_games": 5414,
-      "win_rate": 44.4,
-      "score": 48.0
+      "days": 8,
+      "avg_diff": 906,
+      "avg_games": 5617,
+      "win_rate": 50.0,
+      "score": 79.0
     },
     {
-      "unit": 773,
+      "unit": 741,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 297,
-      "avg_games": 5919,
-      "win_rate": 44.4,
-      "score": 47.9
+      "days": 8,
+      "avg_diff": 740,
+      "avg_games": 5727,
+      "win_rate": 75.0,
+      "score": 78.6
     },
     {
-      "unit": 654,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": 292,
-      "avg_games": 6208,
-      "win_rate": 44.4,
-      "score": 47.9
-    },
-    {
-      "unit": 1054,
-      "machine": "バーサスリヴァイズ",
-      "days": 9,
-      "avg_diff": 395,
-      "avg_games": 4440,
-      "win_rate": 44.4,
-      "score": 47.9
-    },
-    {
-      "unit": 568,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 364,
-      "avg_games": 4867,
-      "win_rate": 44.4,
-      "score": 47.7
-    },
-    {
-      "unit": 868,
-      "machine": "喰霊‐零‐Re",
-      "days": 9,
-      "avg_diff": 386,
-      "avg_games": 4483,
-      "win_rate": 44.4,
-      "score": 47.6
-    },
-    {
-      "unit": 1012,
+      "unit": 1044,
       "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 390,
-      "avg_games": 4369,
-      "win_rate": 44.4,
-      "score": 47.4
+      "days": 8,
+      "avg_diff": 1616,
+      "avg_games": 4042,
+      "win_rate": 50.0,
+      "score": 78.5
+    },
+    {
+      "unit": 625,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 1351,
+      "avg_games": 5078,
+      "win_rate": 37.5,
+      "score": 78.2
+    },
+    {
+      "unit": 1003,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 789,
+      "avg_games": 5974,
+      "win_rate": 62.5,
+      "score": 78.1
+    },
+    {
+      "unit": 686,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 1867,
+      "avg_games": 5067,
+      "win_rate": 37.5,
+      "score": 78.1
+    },
+    {
+      "unit": 650,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 1580,
+      "avg_games": 2764,
+      "win_rate": 62.5,
+      "score": 78.0
+    },
+    {
+      "unit": 939,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": 702,
+      "avg_games": 6643,
+      "win_rate": 75.0,
+      "score": 77.6
+    },
+    {
+      "unit": 698,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 1343,
+      "avg_games": 4716,
+      "win_rate": 37.5,
+      "score": 77.0
+    },
+    {
+      "unit": 569,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 989,
+      "avg_games": 4830,
+      "win_rate": 37.5,
+      "score": 76.8
+    },
+    {
+      "unit": 1073,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 893,
+      "avg_games": 6272,
+      "win_rate": 37.5,
+      "score": 75.9
+    },
+    {
+      "unit": 756,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 914,
+      "avg_games": 5684,
+      "win_rate": 37.5,
+      "score": 75.9
+    },
+    {
+      "unit": 664,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": 1379,
+      "avg_games": 4287,
+      "win_rate": 37.5,
+      "score": 75.5
+    },
+    {
+      "unit": 1010,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 1855,
+      "avg_games": 3990,
+      "win_rate": 37.5,
+      "score": 74.6
+    },
+    {
+      "unit": 679,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 1062,
+      "avg_games": 4005,
+      "win_rate": 37.5,
+      "score": 74.6
+    },
+    {
+      "unit": 816,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 712,
+      "avg_games": 7595,
+      "win_rate": 62.5,
+      "score": 74.4
+    },
+    {
+      "unit": 641,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 1125,
+      "avg_games": 3839,
+      "win_rate": 37.5,
+      "score": 74.0
+    },
+    {
+      "unit": 672,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 1100,
+      "avg_games": 3837,
+      "win_rate": 37.5,
+      "score": 74.0
+    },
+    {
+      "unit": 663,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": 1387,
+      "avg_games": 3721,
+      "win_rate": 37.5,
+      "score": 73.7
+    },
+    {
+      "unit": 909,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 695,
+      "avg_games": 6969,
+      "win_rate": 62.5,
+      "score": 73.5
+    },
+    {
+      "unit": 692,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 831,
+      "avg_games": 4985,
+      "win_rate": 50.0,
+      "score": 73.1
+    },
+    {
+      "unit": 783,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": 826,
+      "avg_games": 5045,
+      "win_rate": 50.0,
+      "score": 73.1
+    },
+    {
+      "unit": 807,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 682,
+      "avg_games": 6299,
+      "win_rate": 62.5,
+      "score": 72.9
+    },
+    {
+      "unit": 599,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 830,
+      "avg_games": 6906,
+      "win_rate": 37.5,
+      "score": 72.8
+    },
+    {
+      "unit": 760,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 784,
+      "avg_games": 4238,
+      "win_rate": 62.5,
+      "score": 72.1
+    },
+    {
+      "unit": 876,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": 659,
+      "avg_games": 5875,
+      "win_rate": 62.5,
+      "score": 71.3
     },
     {
       "unit": 1019,
       "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 395,
-      "avg_games": 5287,
-      "win_rate": 33.3,
-      "score": 47.4
+      "days": 8,
+      "avg_diff": 845,
+      "avg_games": 5295,
+      "win_rate": 37.5,
+      "score": 71.2
     },
     {
-      "unit": 575,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 375,
-      "avg_games": 4525,
-      "win_rate": 44.4,
-      "score": 47.2
-    },
-    {
-      "unit": 753,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 345,
-      "avg_games": 3970,
-      "win_rate": 55.6,
-      "score": 47.1
-    },
-    {
-      "unit": 980,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 225,
-      "avg_games": 5771,
-      "win_rate": 55.6,
-      "score": 47.1
-    },
-    {
-      "unit": 895,
+      "unit": 900,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 206,
-      "avg_games": 6736,
-      "win_rate": 55.6,
-      "score": 47.0
+      "days": 8,
+      "avg_diff": 569,
+      "avg_games": 6539,
+      "win_rate": 75.0,
+      "score": 71.0
     },
     {
-      "unit": 571,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 313,
-      "avg_games": 5327,
-      "win_rate": 44.4,
-      "score": 46.7
+      "unit": 905,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 662,
+      "avg_games": 5714,
+      "win_rate": 62.5,
+      "score": 70.9
     },
     {
-      "unit": 763,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 444,
-      "avg_games": 4119,
-      "win_rate": 33.3,
-      "score": 46.0
+      "unit": 1022,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 834,
+      "avg_games": 5310,
+      "win_rate": 37.5,
+      "score": 70.7
     },
     {
-      "unit": 850,
-      "machine": "モグモグ風林火山 大海戦の巻",
-      "days": 9,
-      "avg_diff": 390,
-      "avg_games": 3957,
-      "win_rate": 44.4,
-      "score": 46.0
+      "unit": 906,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 548,
+      "avg_games": 6587,
+      "win_rate": 75.0,
+      "score": 69.9
+    },
+    {
+      "unit": 620,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 834,
+      "avg_games": 4898,
+      "win_rate": 37.5,
+      "score": 69.3
+    },
+    {
+      "unit": 677,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 776,
+      "avg_games": 4587,
+      "win_rate": 50.0,
+      "score": 69.1
+    },
+    {
+      "unit": 858,
+      "machine": "やじきた道中記参る！",
+      "days": 8,
+      "avg_diff": 841,
+      "avg_games": 5772,
+      "win_rate": 25.0,
+      "score": 68.8
+    },
+    {
+      "unit": 792,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "days": 8,
+      "avg_diff": 516,
+      "avg_games": 6925,
+      "win_rate": 75.0,
+      "score": 68.3
+    },
+    {
+      "unit": 875,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": 712,
+      "avg_games": 5232,
+      "win_rate": 50.0,
+      "score": 68.1
+    },
+    {
+      "unit": 668,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": 913,
+      "avg_games": 3261,
+      "win_rate": 37.5,
+      "score": 67.8
+    },
+    {
+      "unit": 612,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 736,
+      "avg_games": 4358,
+      "win_rate": 50.0,
+      "score": 66.3
+    },
+    {
+      "unit": 735,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": 703,
+      "avg_games": 5465,
+      "win_rate": 37.5,
+      "score": 64.6
+    },
+    {
+      "unit": 997,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 424,
+      "avg_games": 6666,
+      "win_rate": 75.0,
+      "score": 63.7
+    },
+    {
+      "unit": 985,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 589,
+      "avg_games": 5737,
+      "win_rate": 50.0,
+      "score": 63.6
     },
     {
       "unit": 830,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 446,
-      "avg_games": 5042,
-      "win_rate": 22.2,
-      "score": 45.8
-    },
-    {
-      "unit": 849,
-      "machine": "シャーマンキング",
-      "days": 9,
-      "avg_diff": 341,
-      "avg_games": 4595,
-      "win_rate": 44.4,
-      "score": 45.7
-    },
-    {
-      "unit": 920,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 241,
-      "avg_games": 7248,
-      "win_rate": 44.4,
-      "score": 45.4
-    },
-    {
-      "unit": 899,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 252,
-      "avg_games": 5829,
-      "win_rate": 44.4,
-      "score": 45.3
-    },
-    {
-      "unit": 820,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 170,
-      "avg_games": 7416,
-      "win_rate": 55.6,
-      "score": 45.2
-    },
-    {
-      "unit": 958,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 292,
-      "avg_games": 6067,
-      "win_rate": 33.3,
-      "score": 44.6
-    },
-    {
-      "unit": 725,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": 277,
-      "avg_games": 5181,
-      "win_rate": 44.4,
-      "score": 44.5
-    },
-    {
-      "unit": 1031,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 405,
-      "avg_games": 5199,
-      "win_rate": 22.2,
-      "score": 44.2
-    },
-    {
-      "unit": 841,
-      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
-      "days": 9,
-      "avg_diff": 479,
-      "avg_games": 3074,
-      "win_rate": 33.3,
-      "score": 44.2
-    },
-    {
-      "unit": 933,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 144,
-      "avg_games": 6019,
-      "win_rate": 55.6,
-      "score": 43.9
-    },
-    {
-      "unit": 761,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 377,
-      "avg_games": 4354,
-      "win_rate": 33.3,
-      "score": 43.4
-    },
-    {
-      "unit": 932,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 248,
-      "avg_games": 5227,
-      "win_rate": 44.4,
-      "score": 43.2
-    },
-    {
-      "unit": 757,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 286,
-      "avg_games": 5530,
-      "win_rate": 33.3,
-      "score": 42.7
-    },
-    {
-      "unit": 916,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 47,
-      "avg_games": 7124,
-      "win_rate": 66.7,
-      "score": 42.4
-    },
-    {
-      "unit": 874,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 98,
-      "avg_games": 6271,
-      "win_rate": 55.6,
-      "score": 41.6
-    },
-    {
-      "unit": 893,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 94,
-      "avg_games": 6468,
-      "win_rate": 55.6,
-      "score": 41.4
-    },
-    {
-      "unit": 818,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 159,
-      "avg_games": 7168,
-      "win_rate": 44.4,
-      "score": 41.3
-    },
-    {
-      "unit": 691,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 267,
-      "avg_games": 4312,
-      "win_rate": 44.4,
-      "score": 41.1
+      "days": 8,
+      "avg_diff": 781,
+      "avg_games": 4925,
+      "win_rate": 25.0,
+      "score": 63.0
     },
     {
       "unit": 643,
       "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 324,
-      "avg_games": 3415,
-      "win_rate": 44.4,
-      "score": 40.9
+      "days": 8,
+      "avg_diff": 737,
+      "avg_games": 3326,
+      "win_rate": 50.0,
+      "score": 62.9
     },
     {
-      "unit": 744,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 399,
-      "avg_games": 4246,
-      "win_rate": 22.2,
-      "score": 40.8
-    },
-    {
-      "unit": 695,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 145,
-      "avg_games": 5887,
-      "win_rate": 44.4,
-      "score": 40.2
-    },
-    {
-      "unit": 700,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": 188,
-      "avg_games": 4239,
-      "win_rate": 55.6,
-      "score": 40.2
-    },
-    {
-      "unit": 754,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 193,
-      "avg_games": 3945,
-      "win_rate": 55.6,
-      "score": 39.5
-    },
-    {
-      "unit": 1110,
-      "machine": "とある魔術の禁書目録2",
-      "days": 9,
-      "avg_diff": 215,
-      "avg_games": 4614,
-      "win_rate": 44.4,
-      "score": 39.5
-    },
-    {
-      "unit": 982,
+      "unit": 986,
       "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 75,
-      "avg_games": 5695,
-      "win_rate": 55.6,
-      "score": 39.4
+      "days": 8,
+      "avg_diff": 556,
+      "avg_games": 6535,
+      "win_rate": 50.0,
+      "score": 62.8
     },
     {
-      "unit": 1063,
-      "machine": "ワールドダイスター",
-      "days": 9,
-      "avg_diff": 216,
-      "avg_games": 4557,
-      "win_rate": 44.4,
-      "score": 39.3
+      "unit": 936,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 486,
+      "avg_games": 5911,
+      "win_rate": 62.5,
+      "score": 62.8
     },
     {
-      "unit": 1035,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 258,
-      "avg_games": 4833,
-      "win_rate": 33.3,
-      "score": 39.0
+      "unit": 1087,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 661,
+      "avg_games": 5176,
+      "win_rate": 37.5,
+      "score": 61.6
     },
     {
-      "unit": 665,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": 187,
-      "avg_games": 3775,
-      "win_rate": 55.6,
-      "score": 38.6
+      "unit": 761,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 693,
+      "avg_games": 4423,
+      "win_rate": 37.5,
+      "score": 60.7
     },
     {
-      "unit": 782,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": 296,
-      "avg_games": 5139,
-      "win_rate": 22.2,
-      "score": 38.6
+      "unit": 821,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 512,
+      "avg_games": 6402,
+      "win_rate": 50.0,
+      "score": 60.6
     },
     {
-      "unit": 978,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 57,
-      "avg_games": 5677,
-      "win_rate": 55.6,
-      "score": 38.5
+      "unit": 929,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 504,
+      "avg_games": 6943,
+      "win_rate": 50.0,
+      "score": 60.2
     },
     {
-      "unit": 795,
-      "machine": "牙狼 闇を照らす者",
-      "days": 9,
-      "avg_diff": 51,
-      "avg_games": 5784,
-      "win_rate": 55.6,
-      "score": 38.5
-    },
-    {
-      "unit": 808,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 100,
-      "avg_games": 6470,
-      "win_rate": 44.4,
-      "score": 38.3
+      "unit": 757,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 604,
+      "avg_games": 5476,
+      "win_rate": 37.5,
+      "score": 59.7
     },
     {
       "unit": 817,
       "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 100,
-      "avg_games": 7259,
-      "win_rate": 44.4,
-      "score": 38.3
+      "days": 8,
+      "avg_diff": 490,
+      "avg_games": 7261,
+      "win_rate": 50.0,
+      "score": 59.5
     },
     {
-      "unit": 1101,
-      "machine": "ラグナドール",
-      "days": 9,
-      "avg_diff": 193,
-      "avg_games": 4602,
-      "win_rate": 44.4,
-      "score": 38.3
+      "unit": 565,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 557,
+      "avg_games": 4948,
+      "win_rate": 50.0,
+      "score": 59.3
     },
     {
-      "unit": 1071,
-      "machine": "とんでもスキルで異世界放浪メシ",
-      "days": 9,
-      "avg_diff": 224,
-      "avg_games": 4078,
-      "win_rate": 44.4,
-      "score": 38.1
+      "unit": 615,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 575,
+      "avg_games": 5792,
+      "win_rate": 37.5,
+      "score": 59.3
+    },
+    {
+      "unit": 960,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 487,
+      "avg_games": 6171,
+      "win_rate": 50.0,
+      "score": 59.3
+    },
+    {
+      "unit": 899,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 482,
+      "avg_games": 6063,
+      "win_rate": 50.0,
+      "score": 59.1
+    },
+    {
+      "unit": 1012,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": 598,
+      "avg_games": 4273,
+      "win_rate": 50.0,
+      "score": 59.1
+    },
+    {
+      "unit": 891,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 402,
+      "avg_games": 6805,
+      "win_rate": 62.5,
+      "score": 58.8
+    },
+    {
+      "unit": 849,
+      "machine": "シャーマンキング",
+      "days": 8,
+      "avg_diff": 590,
+      "avg_games": 4273,
+      "win_rate": 50.0,
+      "score": 58.7
+    },
+    {
+      "unit": 746,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 637,
+      "avg_games": 4641,
+      "win_rate": 37.5,
+      "score": 58.6
+    },
+    {
+      "unit": 590,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 480,
+      "avg_games": 5409,
+      "win_rate": 50.0,
+      "score": 57.0
+    },
+    {
+      "unit": 958,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 501,
+      "avg_games": 6148,
+      "win_rate": 37.5,
+      "score": 56.3
+    },
+    {
+      "unit": 628,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 388,
+      "avg_games": 5375,
+      "win_rate": 62.5,
+      "score": 56.1
+    },
+    {
+      "unit": 631,
+      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "days": 8,
+      "avg_diff": 578,
+      "avg_games": 4797,
+      "win_rate": 37.5,
+      "score": 56.1
+    },
+    {
+      "unit": 1054,
+      "machine": "バーサスリヴァイズ",
+      "days": 8,
+      "avg_diff": 482,
+      "avg_games": 4902,
+      "win_rate": 50.0,
+      "score": 55.4
+    },
+    {
+      "unit": 831,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 442,
+      "avg_games": 5459,
+      "win_rate": 50.0,
+      "score": 55.3
     },
     {
       "unit": 623,
       "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 64,
-      "avg_games": 5309,
-      "win_rate": 55.6,
-      "score": 37.5
+      "days": 8,
+      "avg_diff": 346,
+      "avg_games": 5453,
+      "win_rate": 62.5,
+      "score": 54.3
     },
     {
-      "unit": 998,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 51,
-      "avg_games": 5447,
-      "win_rate": 55.6,
-      "score": 37.4
+      "unit": 1101,
+      "machine": "ラグナドール",
+      "days": 8,
+      "avg_diff": 463,
+      "avg_games": 4739,
+      "win_rate": 50.0,
+      "score": 53.9
     },
     {
-      "unit": 576,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 158,
-      "avg_games": 5690,
-      "win_rate": 33.3,
-      "score": 36.9
-    },
-    {
-      "unit": 975,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 65,
-      "avg_games": 6792,
-      "win_rate": 44.4,
-      "score": 36.6
-    },
-    {
-      "unit": 938,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 94,
+      "unit": 972,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 408,
       "avg_games": 5531,
-      "win_rate": 44.4,
-      "score": 36.5
+      "win_rate": 50.0,
+      "score": 53.8
     },
     {
-      "unit": 809,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -76,
-      "avg_games": 7505,
-      "win_rate": 66.7,
-      "score": 36.2
-    },
-    {
-      "unit": 927,
-      "machine": "ジャグラーガールズSS",
-      "days": 9,
-      "avg_diff": 171,
-      "avg_games": 5284,
-      "win_rate": 33.3,
-      "score": 36.2
-    },
-    {
-      "unit": 572,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 120,
-      "avg_games": 5018,
-      "win_rate": 44.4,
-      "score": 36.0
-    },
-    {
-      "unit": 613,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": 127,
-      "avg_games": 4903,
-      "win_rate": 44.4,
-      "score": 36.0
-    },
-    {
-      "unit": 751,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 195,
-      "avg_games": 4843,
-      "win_rate": 33.3,
-      "score": 35.9
-    },
-    {
-      "unit": 577,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 215,
-      "avg_games": 4537,
-      "win_rate": 33.3,
-      "score": 35.9
-    },
-    {
-      "unit": 957,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 98,
-      "avg_games": 5293,
-      "win_rate": 44.4,
-      "score": 35.9
-    },
-    {
-      "unit": 715,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 50,
-      "avg_games": 3003,
-      "win_rate": 77.8,
-      "score": 35.8
-    },
-    {
-      "unit": 901,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -14,
-      "avg_games": 5818,
-      "win_rate": 55.6,
-      "score": 35.4
-    },
-    {
-      "unit": 1001,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -81,
-      "avg_games": 5815,
-      "win_rate": 66.7,
-      "score": 35.4
-    },
-    {
-      "unit": 961,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 41,
-      "avg_games": 6229,
-      "win_rate": 44.4,
-      "score": 35.4
-    },
-    {
-      "unit": 857,
-      "machine": "戦国コレクション6",
-      "days": 9,
-      "avg_diff": 194,
-      "avg_games": 4703,
-      "win_rate": 33.3,
-      "score": 35.4
-    },
-    {
-      "unit": 1059,
-      "machine": "ハナビ",
-      "days": 9,
-      "avg_diff": 125,
-      "avg_games": 5648,
-      "win_rate": 33.3,
-      "score": 35.1
-    },
-    {
-      "unit": 944,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": 68,
-      "avg_games": 5423,
-      "win_rate": 44.4,
-      "score": 34.8
-    },
-    {
-      "unit": 881,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 129,
-      "avg_games": 5377,
-      "win_rate": 33.3,
-      "score": 34.4
-    },
-    {
-      "unit": 919,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 87,
-      "avg_games": 7333,
-      "win_rate": 33.3,
-      "score": 34.3
-    },
-    {
-      "unit": 907,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 18,
-      "avg_games": 6045,
-      "win_rate": 44.4,
-      "score": 34.2
-    },
-    {
-      "unit": 976,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -5,
-      "avg_games": 5077,
-      "win_rate": 55.6,
-      "score": 33.3
-    },
-    {
-      "unit": 843,
-      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
-      "days": 9,
-      "avg_diff": 229,
-      "avg_games": 4567,
-      "win_rate": 22.2,
-      "score": 33.3
-    },
-    {
-      "unit": 714,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 177,
-      "avg_games": 3304,
-      "win_rate": 44.4,
-      "score": 33.2
-    },
-    {
-      "unit": 689,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 196,
-      "avg_games": 3982,
-      "win_rate": 33.3,
-      "score": 33.1
-    },
-    {
-      "unit": 880,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 114,
-      "avg_games": 5180,
-      "win_rate": 33.3,
-      "score": 33.0
-    },
-    {
-      "unit": 676,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 175,
-      "avg_games": 4281,
-      "win_rate": 33.3,
-      "score": 33.0
-    },
-    {
-      "unit": 979,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 93,
-      "avg_games": 5466,
-      "win_rate": 33.3,
-      "score": 32.9
-    },
-    {
-      "unit": 802,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": 57,
-      "avg_games": 6320,
-      "win_rate": 33.3,
-      "score": 32.8
-    },
-    {
-      "unit": 703,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": -10,
-      "avg_games": 6276,
-      "win_rate": 44.4,
-      "score": 32.8
-    },
-    {
-      "unit": 1049,
-      "machine": "ディスクアップ2",
-      "days": 9,
-      "avg_diff": 12,
-      "avg_games": 4636,
-      "win_rate": 55.6,
-      "score": 32.7
-    },
-    {
-      "unit": 869,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -9,
-      "avg_games": 5852,
-      "win_rate": 44.4,
-      "score": 32.4
-    },
-    {
-      "unit": 778,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 95,
-      "avg_games": 4264,
-      "win_rate": 44.4,
-      "score": 32.3
-    },
-    {
-      "unit": 706,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": 46,
-      "avg_games": 5984,
-      "win_rate": 33.3,
-      "score": 32.2
-    },
-    {
-      "unit": 871,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -26,
-      "avg_games": 5991,
-      "win_rate": 44.4,
-      "score": 32.0
-    },
-    {
-      "unit": 742,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 187,
-      "avg_games": 4753,
-      "win_rate": 22.2,
-      "score": 31.8
-    },
-    {
-      "unit": 603,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": -36,
-      "avg_games": 6271,
-      "win_rate": 44.4,
-      "score": 31.6
-    },
-    {
-      "unit": 1036,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -40,
-      "avg_games": 6032,
-      "win_rate": 44.4,
-      "score": 31.3
-    },
-    {
-      "unit": 1085,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": 32,
-      "avg_games": 5899,
-      "win_rate": 33.3,
-      "score": 31.2
-    },
-    {
-      "unit": 989,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -43,
-      "avg_games": 4966,
-      "win_rate": 55.6,
-      "score": 31.1
-    },
-    {
-      "unit": 931,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -41,
-      "avg_games": 5943,
-      "win_rate": 44.4,
-      "score": 31.1
-    },
-    {
-      "unit": 570,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 8,
-      "avg_games": 5120,
-      "win_rate": 44.4,
-      "score": 30.8
-    },
-    {
-      "unit": 775,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": 199,
-      "avg_games": 4228,
-      "win_rate": 22.2,
-      "score": 30.7
-    },
-    {
-      "unit": 953,
-      "machine": "ミスタージャグラー",
-      "days": 9,
-      "avg_diff": 17,
-      "avg_games": 4758,
-      "win_rate": 44.4,
-      "score": 30.0
-    },
-    {
-      "unit": 1000,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -17,
-      "avg_games": 5219,
-      "win_rate": 44.4,
-      "score": 29.9
-    },
-    {
-      "unit": 890,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -128,
-      "avg_games": 5874,
-      "win_rate": 55.6,
-      "score": 29.8
-    },
-    {
-      "unit": 897,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": 65,
-      "avg_games": 4976,
-      "win_rate": 33.3,
-      "score": 29.8
-    },
-    {
-      "unit": 971,
-      "machine": "ウルトラミラクルジャグラー",
-      "days": 9,
-      "avg_diff": 77,
-      "avg_games": 4778,
-      "win_rate": 33.3,
-      "score": 29.8
-    },
-    {
-      "unit": 566,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": 65,
-      "avg_games": 4927,
-      "win_rate": 33.3,
-      "score": 29.7
-    },
-    {
-      "unit": 973,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 100,
-      "avg_games": 5386,
-      "win_rate": 22.2,
-      "score": 29.6
-    },
-    {
-      "unit": 969,
-      "machine": "ウルトラミラクルジャグラー",
-      "days": 9,
-      "avg_diff": 11,
-      "avg_games": 4725,
-      "win_rate": 44.4,
-      "score": 29.6
-    },
-    {
-      "unit": 1016,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 36,
-      "avg_games": 5298,
-      "win_rate": 33.3,
-      "score": 29.5
-    },
-    {
-      "unit": 963,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": 69,
-      "avg_games": 5807,
-      "win_rate": 22.2,
-      "score": 29.5
-    },
-    {
-      "unit": 967,
-      "machine": "ウルトラミラクルジャグラー",
-      "days": 9,
-      "avg_diff": 78,
-      "avg_games": 4682,
-      "win_rate": 33.3,
-      "score": 29.5
-    },
-    {
-      "unit": 898,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -54,
-      "avg_games": 5622,
-      "win_rate": 44.4,
-      "score": 29.4
-    },
-    {
-      "unit": 921,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -81,
-      "avg_games": 6804,
-      "win_rate": 44.4,
-      "score": 29.3
+      "unit": 950,
+      "machine": "ハッピージャグラーVⅢ",
+      "days": 8,
+      "avg_diff": 330,
+      "avg_games": 5576,
+      "win_rate": 62.5,
+      "score": 53.8
     },
     {
       "unit": 1039,
       "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": 92,
-      "avg_games": 5383,
-      "win_rate": 22.2,
-      "score": 29.2
+      "days": 8,
+      "avg_diff": 555,
+      "avg_games": 5545,
+      "win_rate": 25.0,
+      "score": 53.7
     },
     {
-      "unit": 984,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -15,
-      "avg_games": 6091,
-      "win_rate": 33.3,
-      "score": 29.2
+      "unit": 857,
+      "machine": "戦国コレクション6",
+      "days": 8,
+      "avg_diff": 527,
+      "avg_games": 4777,
+      "win_rate": 37.5,
+      "score": 53.5
     },
     {
-      "unit": 815,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -84,
-      "avg_games": 6101,
-      "win_rate": 44.4,
-      "score": 29.1
+      "unit": 763,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 561,
+      "avg_games": 4238,
+      "win_rate": 37.5,
+      "score": 53.4
     },
     {
-      "unit": 913,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -19,
-      "avg_games": 6704,
-      "win_rate": 33.3,
-      "score": 29.1
+      "unit": 841,
+      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
+      "days": 8,
+      "avg_diff": 610,
+      "avg_games": 3356,
+      "win_rate": 37.5,
+      "score": 53.0
     },
     {
-      "unit": 990,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": 1,
-      "avg_games": 4710,
-      "win_rate": 44.4,
-      "score": 29.1
+      "unit": 1105,
+      "machine": "ラグナドール",
+      "days": 8,
+      "avg_diff": 378,
+      "avg_games": 4468,
+      "win_rate": 62.5,
+      "score": 52.6
     },
     {
-      "unit": 785,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": 14,
-      "avg_games": 5505,
-      "win_rate": 33.3,
-      "score": 29.1
+      "unit": 706,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": 423,
+      "avg_games": 6113,
+      "win_rate": 37.5,
+      "score": 52.4
     },
     {
-      "unit": 970,
-      "machine": "ウルトラミラクルジャグラー",
-      "days": 9,
-      "avg_diff": 92,
-      "avg_games": 4358,
-      "win_rate": 33.3,
-      "score": 29.1
-    },
-    {
-      "unit": 947,
-      "machine": "ハッピージャグラーVⅢ",
-      "days": 9,
-      "avg_diff": -85,
-      "avg_games": 6419,
-      "win_rate": 44.4,
-      "score": 29.1
-    },
-    {
-      "unit": 1069,
-      "machine": "とんでもスキルで異世界放浪メシ",
-      "days": 9,
-      "avg_diff": -4,
-      "avg_games": 3771,
-      "win_rate": 55.6,
-      "score": 29.0
-    },
-    {
-      "unit": 994,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -8,
-      "avg_games": 5799,
-      "win_rate": 33.3,
-      "score": 28.9
-    },
-    {
-      "unit": 908,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -25,
-      "avg_games": 6722,
-      "win_rate": 33.3,
-      "score": 28.8
-    },
-    {
-      "unit": 988,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -20,
-      "avg_games": 5766,
-      "win_rate": 33.3,
-      "score": 28.2
-    },
-    {
-      "unit": 739,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": -37,
-      "avg_games": 6441,
-      "win_rate": 33.3,
-      "score": 28.1
-    },
-    {
-      "unit": 839,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -39,
-      "avg_games": 6069,
-      "win_rate": 33.3,
-      "score": 28.0
-    },
-    {
-      "unit": 995,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -36,
-      "avg_games": 4900,
-      "win_rate": 44.4,
-      "score": 27.9
-    },
-    {
-      "unit": 1053,
-      "machine": "新ハナビ",
-      "days": 9,
-      "avg_diff": 111,
-      "avg_games": 3669,
-      "win_rate": 33.3,
-      "score": 27.8
-    },
-    {
-      "unit": 883,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -93,
-      "avg_games": 5692,
-      "win_rate": 44.4,
-      "score": 27.6
-    },
-    {
-      "unit": 713,
+      "unit": 715,
       "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 54,
-      "avg_games": 3438,
-      "win_rate": 44.4,
-      "score": 27.5
+      "days": 8,
+      "avg_diff": 321,
+      "avg_games": 2912,
+      "win_rate": 87.5,
+      "score": 52.0
     },
     {
-      "unit": 924,
-      "machine": "ジャグラーガールズSS",
-      "days": 9,
-      "avg_diff": -40,
-      "avg_games": 5801,
-      "win_rate": 33.3,
-      "score": 27.3
+      "unit": 1071,
+      "machine": "とんでもスキルで異世界放浪メシ",
+      "days": 8,
+      "avg_diff": 466,
+      "avg_games": 3900,
+      "win_rate": 50.0,
+      "score": 51.3
     },
     {
-      "unit": 683,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 69,
-      "avg_games": 4107,
-      "win_rate": 33.3,
-      "score": 27.2
+      "unit": 572,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 357,
+      "avg_games": 5470,
+      "win_rate": 50.0,
+      "score": 51.1
     },
     {
-      "unit": 937,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -124,
-      "avg_games": 6375,
-      "win_rate": 44.4,
-      "score": 27.2
-    },
-    {
-      "unit": 993,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -22,
-      "avg_games": 5378,
-      "win_rate": 33.3,
-      "score": 26.8
-    },
-    {
-      "unit": 694,
+      "unit": 695,
       "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": -91,
-      "avg_games": 5341,
-      "win_rate": 44.4,
-      "score": 26.6
+      "days": 8,
+      "avg_diff": 324,
+      "avg_games": 5980,
+      "win_rate": 50.0,
+      "score": 51.1
     },
     {
-      "unit": 873,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -100,
-      "avg_games": 5397,
-      "win_rate": 44.4,
-      "score": 26.3
-    },
-    {
-      "unit": 1052,
-      "machine": "新ハナビ",
-      "days": 9,
-      "avg_diff": -108,
-      "avg_games": 4459,
-      "win_rate": 55.6,
-      "score": 26.2
-    },
-    {
-      "unit": 940,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -32,
-      "avg_games": 5314,
-      "win_rate": 33.3,
-      "score": 26.1
-    },
-    {
-      "unit": 902,
+      "unit": 886,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -147,
-      "avg_games": 6659,
-      "win_rate": 44.4,
-      "score": 26.0
+      "days": 8,
+      "avg_diff": 389,
+      "avg_games": 6167,
+      "win_rate": 37.5,
+      "score": 50.7
     },
     {
-      "unit": 591,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -61,
-      "avg_games": 5658,
-      "win_rate": 33.3,
-      "score": 25.8
-    },
-    {
-      "unit": 1111,
-      "machine": "とある魔術の禁書目録2",
-      "days": 9,
-      "avg_diff": 45,
-      "avg_games": 4035,
-      "win_rate": 33.3,
-      "score": 25.7
-    },
-    {
-      "unit": 819,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -76,
-      "avg_games": 5822,
-      "win_rate": 33.3,
-      "score": 25.6
-    },
-    {
-      "unit": 682,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 44,
-      "avg_games": 3955,
-      "win_rate": 33.3,
-      "score": 25.4
-    },
-    {
-      "unit": 587,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -57,
-      "avg_games": 4463,
-      "win_rate": 44.4,
-      "score": 25.3
-    },
-    {
-      "unit": 1083,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -163,
-      "avg_games": 6598,
-      "win_rate": 44.4,
-      "score": 25.2
-    },
-    {
-      "unit": 922,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -29,
-      "avg_games": 7199,
-      "win_rate": 22.2,
-      "score": 25.2
-    },
-    {
-      "unit": 593,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -80,
-      "avg_games": 4536,
-      "win_rate": 44.4,
-      "score": 24.5
-    },
-    {
-      "unit": 888,
+      "unit": 889,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -115,
-      "avg_games": 6138,
-      "win_rate": 33.3,
-      "score": 24.3
+      "days": 8,
+      "avg_diff": 314,
+      "avg_games": 6519,
+      "win_rate": 50.0,
+      "score": 50.7
     },
     {
-      "unit": 955,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -180,
-      "avg_games": 6267,
-      "win_rate": 44.4,
-      "score": 24.3
+      "unit": 1063,
+      "machine": "ワールドダイスター",
+      "days": 8,
+      "avg_diff": 382,
+      "avg_games": 4734,
+      "win_rate": 50.0,
+      "score": 49.9
     },
     {
       "unit": 789,
       "machine": "聖闘士星矢 黄金十二宮",
-      "days": 9,
-      "avg_diff": -113,
-      "avg_games": 6584,
-      "win_rate": 33.3,
-      "score": 24.3
+      "days": 8,
+      "avg_diff": 371,
+      "avg_games": 6381,
+      "win_rate": 37.5,
+      "score": 49.8
     },
     {
-      "unit": 1066,
+      "unit": 691,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 376,
+      "avg_games": 4730,
+      "win_rate": 50.0,
+      "score": 49.6
+    },
+    {
+      "unit": 586,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 386,
+      "avg_games": 4565,
+      "win_rate": 50.0,
+      "score": 49.5
+    },
+    {
+      "unit": 965,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 245,
+      "avg_games": 5547,
+      "win_rate": 62.5,
+      "score": 49.5
+    },
+    {
+      "unit": 1032,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 377,
+      "avg_games": 5707,
+      "win_rate": 37.5,
+      "score": 49.1
+    },
+    {
+      "unit": 818,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 282,
+      "avg_games": 7194,
+      "win_rate": 50.0,
+      "score": 49.1
+    },
+    {
+      "unit": 911,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 203,
+      "avg_games": 7067,
+      "win_rate": 62.5,
+      "score": 48.9
+    },
+    {
+      "unit": 1067,
       "machine": "ゴッドイーター リザレクション",
-      "days": 9,
-      "avg_diff": -49,
-      "avg_games": 3985,
-      "win_rate": 44.4,
-      "score": 24.1
+      "days": 8,
+      "avg_diff": 442,
+      "avg_games": 4654,
+      "win_rate": 37.5,
+      "score": 48.9
     },
     {
-      "unit": 882,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -107,
-      "avg_games": 5805,
-      "win_rate": 33.3,
-      "score": 24.0
-    },
-    {
-      "unit": 952,
-      "machine": "ミスタージャグラー",
-      "days": 9,
-      "avg_diff": -67,
-      "avg_games": 5037,
-      "win_rate": 33.3,
-      "score": 23.4
-    },
-    {
-      "unit": 915,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -204,
-      "avg_games": 6649,
-      "win_rate": 44.4,
-      "score": 23.1
-    },
-    {
-      "unit": 1002,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -94,
-      "avg_games": 5337,
-      "win_rate": 33.3,
-      "score": 23.1
-    },
-    {
-      "unit": 943,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -151,
-      "avg_games": 5195,
-      "win_rate": 44.4,
-      "score": 23.1
-    },
-    {
-      "unit": 648,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 32,
-      "avg_games": 3400,
-      "win_rate": 33.3,
-      "score": 23.0
-    },
-    {
-      "unit": 720,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": 54,
-      "avg_games": 4034,
-      "win_rate": 22.2,
-      "score": 22.8
-    },
-    {
-      "unit": 1050,
-      "machine": "A‐SLOT+ ディスクアップ ULTRAREMIX",
-      "days": 9,
-      "avg_diff": -55,
-      "avg_games": 4639,
-      "win_rate": 33.3,
-      "score": 22.7
-    },
-    {
-      "unit": 803,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -214,
-      "avg_games": 6664,
-      "win_rate": 44.4,
-      "score": 22.6
-    },
-    {
-      "unit": 948,
-      "machine": "ハッピージャグラーVⅢ",
-      "days": 9,
-      "avg_diff": -53,
-      "avg_games": 4528,
-      "win_rate": 33.3,
-      "score": 22.5
-    },
-    {
-      "unit": 1076,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -219,
-      "avg_games": 7400,
-      "win_rate": 44.4,
-      "score": 22.4
-    },
-    {
-      "unit": 814,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -221,
-      "avg_games": 6643,
-      "win_rate": 44.4,
-      "score": 22.3
-    },
-    {
-      "unit": 1026,
+      "unit": 1016,
       "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -23,
-      "avg_games": 3939,
-      "win_rate": 33.3,
-      "score": 22.0
+      "days": 8,
+      "avg_diff": 385,
+      "avg_games": 5497,
+      "win_rate": 37.5,
+      "score": 48.8
     },
     {
-      "unit": 935,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -160,
-      "avg_games": 5962,
-      "win_rate": 33.3,
-      "score": 21.9
-    },
-    {
-      "unit": 945,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -116,
-      "avg_games": 5306,
-      "win_rate": 33.3,
-      "score": 21.9
-    },
-    {
-      "unit": 758,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -69,
-      "avg_games": 4544,
-      "win_rate": 33.3,
-      "score": 21.7
-    },
-    {
-      "unit": 752,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -149,
-      "avg_games": 4718,
-      "win_rate": 44.4,
-      "score": 21.6
-    },
-    {
-      "unit": 690,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": 76,
-      "avg_games": 3252,
-      "win_rate": 22.2,
-      "score": 21.3
-    },
-    {
-      "unit": 805,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -158,
-      "avg_games": 5653,
-      "win_rate": 33.3,
-      "score": 21.0
-    },
-    {
-      "unit": 1057,
-      "machine": "サンダーV",
-      "days": 9,
-      "avg_diff": -117,
-      "avg_games": 3958,
-      "win_rate": 44.4,
-      "score": 20.7
-    },
-    {
-      "unit": 904,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -316,
-      "avg_games": 5912,
-      "win_rate": 55.6,
-      "score": 20.6
-    },
-    {
-      "unit": 718,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -77,
-      "avg_games": 2345,
-      "win_rate": 55.6,
-      "score": 20.6
-    },
-    {
-      "unit": 579,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -223,
-      "avg_games": 5468,
-      "win_rate": 44.4,
-      "score": 20.4
-    },
-    {
-      "unit": 799,
-      "machine": "牙狼 闇を照らす者",
-      "days": 9,
-      "avg_diff": -178,
-      "avg_games": 5805,
-      "win_rate": 33.3,
-      "score": 20.4
-    },
-    {
-      "unit": 1060,
-      "machine": "ハナビ",
-      "days": 9,
-      "avg_diff": -93,
-      "avg_games": 4471,
-      "win_rate": 33.3,
-      "score": 20.3
-    },
-    {
-      "unit": 633,
-      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-      "days": 9,
-      "avg_diff": -236,
-      "avg_games": 5545,
-      "win_rate": 44.4,
-      "score": 20.0
-    },
-    {
-      "unit": 636,
-      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-      "days": 9,
-      "avg_diff": -58,
-      "avg_games": 4867,
-      "win_rate": 22.2,
-      "score": 20.0
-    },
-    {
-      "unit": 829,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -321,
-      "avg_games": 5582,
-      "win_rate": 55.6,
-      "score": 19.2
-    },
-    {
-      "unit": 877,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -238,
-      "avg_games": 5308,
-      "win_rate": 44.4,
-      "score": 19.1
-    },
-    {
-      "unit": 959,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -246,
-      "avg_games": 5361,
-      "win_rate": 44.4,
-      "score": 18.9
-    },
-    {
-      "unit": 787,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": -174,
-      "avg_games": 5212,
-      "win_rate": 33.3,
-      "score": 18.7
-    },
-    {
-      "unit": 1075,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -229,
-      "avg_games": 6088,
-      "win_rate": 33.3,
-      "score": 18.5
-    },
-    {
-      "unit": 745,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -200,
-      "avg_games": 5530,
-      "win_rate": 33.3,
-      "score": 18.5
-    },
-    {
-      "unit": 770,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -182,
-      "avg_games": 4275,
-      "win_rate": 44.4,
-      "score": 18.5
-    },
-    {
-      "unit": 811,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -237,
-      "avg_games": 6963,
-      "win_rate": 33.3,
-      "score": 18.1
-    },
-    {
-      "unit": 777,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -294,
-      "avg_games": 4756,
-      "win_rate": 55.6,
-      "score": 17.8
-    },
-    {
-      "unit": 1015,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -323,
-      "avg_games": 5112,
-      "win_rate": 55.6,
-      "score": 17.6
-    },
-    {
-      "unit": 658,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": -276,
-      "avg_games": 5406,
-      "win_rate": 44.4,
-      "score": 17.5
-    },
-    {
-      "unit": 626,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -273,
-      "avg_games": 5320,
-      "win_rate": 44.4,
-      "score": 17.4
-    },
-    {
-      "unit": 887,
+      "unit": 1006,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -155,
-      "avg_games": 5410,
-      "win_rate": 22.2,
-      "score": 17.0
+      "days": 8,
+      "avg_diff": 270,
+      "avg_games": 6389,
+      "win_rate": 50.0,
+      "score": 48.5
     },
     {
-      "unit": 1048,
-      "machine": "ケロット5BT",
-      "days": 9,
-      "avg_diff": -112,
-      "avg_games": 3762,
-      "win_rate": 33.3,
-      "score": 17.0
-    },
-    {
-      "unit": 918,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -266,
-      "avg_games": 6927,
-      "win_rate": 33.3,
-      "score": 16.7
-    },
-    {
-      "unit": 605,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": -267,
-      "avg_games": 6163,
-      "win_rate": 33.3,
-      "score": 16.6
-    },
-    {
-      "unit": 928,
-      "machine": "ジャグラーガールズSS",
-      "days": 9,
-      "avg_diff": -311,
-      "avg_games": 5522,
-      "win_rate": 44.4,
-      "score": 16.2
-    },
-    {
-      "unit": 1004,
+      "unit": 1001,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -254,
-      "avg_games": 5519,
-      "win_rate": 33.3,
-      "score": 15.7
+      "days": 8,
+      "avg_diff": 114,
+      "avg_games": 6050,
+      "win_rate": 75.0,
+      "score": 48.2
     },
     {
-      "unit": 981,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -231,
-      "avg_games": 5168,
-      "win_rate": 33.3,
-      "score": 15.7
-    },
-    {
-      "unit": 780,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -201,
-      "avg_games": 4705,
-      "win_rate": 33.3,
-      "score": 15.6
-    },
-    {
-      "unit": 583,
+      "unit": 613,
       "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -213,
-      "avg_games": 5834,
-      "win_rate": 22.2,
-      "score": 15.5
-    },
-    {
-      "unit": 1009,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -246,
-      "avg_games": 5245,
-      "win_rate": 33.3,
-      "score": 15.2
-    },
-    {
-      "unit": 925,
-      "machine": "ジャグラーガールズSS",
-      "days": 9,
-      "avg_diff": -261,
-      "avg_games": 5464,
-      "win_rate": 33.3,
-      "score": 15.2
-    },
-    {
-      "unit": 627,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -369,
-      "avg_games": 5059,
-      "win_rate": 55.6,
-      "score": 15.1
-    },
-    {
-      "unit": 585,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -210,
-      "avg_games": 4664,
-      "win_rate": 33.3,
-      "score": 15.0
-    },
-    {
-      "unit": 983,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -329,
-      "avg_games": 5366,
-      "win_rate": 44.4,
-      "score": 14.8
-    },
-    {
-      "unit": 923,
-      "machine": "ジャグラーガールズSS",
-      "days": 9,
-      "avg_diff": -304,
-      "avg_games": 6407,
-      "win_rate": 33.3,
-      "score": 14.8
-    },
-    {
-      "unit": 766,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -305,
-      "avg_games": 4872,
-      "win_rate": 44.4,
-      "score": 14.3
-    },
-    {
-      "unit": 716,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -151,
-      "avg_games": 3520,
-      "win_rate": 33.3,
-      "score": 14.2
-    },
-    {
-      "unit": 1033,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -322,
-      "avg_games": 6167,
-      "win_rate": 33.3,
-      "score": 13.9
-    },
-    {
-      "unit": 762,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -84,
-      "avg_games": 3434,
-      "win_rate": 22.2,
-      "score": 13.9
-    },
-    {
-      "unit": 574,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -297,
-      "avg_games": 5617,
-      "win_rate": 33.3,
-      "score": 13.9
+      "days": 8,
+      "avg_diff": 313,
+      "avg_games": 5022,
+      "win_rate": 50.0,
+      "score": 47.4
     },
     {
       "unit": 865,
       "machine": "Vivy ‐Fluorite Eye's Song‐",
-      "days": 9,
-      "avg_diff": -442,
-      "avg_games": 5759,
-      "win_rate": 55.6,
-      "score": 13.8
+      "days": 8,
+      "avg_diff": 207,
+      "avg_games": 5500,
+      "win_rate": 62.5,
+      "score": 47.4
     },
     {
-      "unit": 592,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -361,
-      "avg_games": 5493,
-      "win_rate": 44.4,
-      "score": 13.6
-    },
-    {
-      "unit": 767,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -152,
-      "avg_games": 4294,
-      "win_rate": 22.2,
-      "score": 13.4
-    },
-    {
-      "unit": 912,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -331,
-      "avg_games": 6538,
-      "win_rate": 33.3,
-      "score": 13.4
-    },
-    {
-      "unit": 710,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": -334,
-      "avg_games": 6550,
-      "win_rate": 33.3,
-      "score": 13.3
-    },
-    {
-      "unit": 711,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -129,
-      "avg_games": 2826,
-      "win_rate": 33.3,
-      "score": 13.0
-    },
-    {
-      "unit": 659,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": -340,
-      "avg_games": 6709,
-      "win_rate": 33.3,
-      "score": 13.0
-    },
-    {
-      "unit": 629,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -217,
-      "avg_games": 5052,
-      "win_rate": 22.2,
-      "score": 12.7
-    },
-    {
-      "unit": 867,
-      "machine": "うみねこのなく頃に2",
-      "days": 9,
-      "avg_diff": -116,
-      "avg_games": 3556,
-      "win_rate": 22.2,
-      "score": 12.7
-    },
-    {
-      "unit": 564,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -323,
-      "avg_games": 4597,
-      "win_rate": 44.4,
-      "score": 12.5
-    },
-    {
-      "unit": 670,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": -296,
-      "avg_games": 4194,
-      "win_rate": 44.4,
-      "score": 12.5
-    },
-    {
-      "unit": 910,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -428,
-      "avg_games": 6844,
-      "win_rate": 44.4,
-      "score": 12.0
-    },
-    {
-      "unit": 914,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -427,
-      "avg_games": 6531,
-      "win_rate": 44.4,
-      "score": 12.0
-    },
-    {
-      "unit": 926,
-      "machine": "ジャグラーガールズSS",
-      "days": 9,
-      "avg_diff": -238,
-      "avg_games": 5119,
-      "win_rate": 22.2,
-      "score": 11.8
-    },
-    {
-      "unit": 685,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": -245,
-      "avg_games": 4121,
-      "win_rate": 33.3,
-      "score": 11.5
-    },
-    {
-      "unit": 582,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -316,
-      "avg_games": 4993,
-      "win_rate": 33.3,
-      "score": 10.9
-    },
-    {
-      "unit": 942,
+      "unit": 938,
       "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -266,
-      "avg_games": 5127,
-      "win_rate": 22.2,
-      "score": 10.5
+      "days": 8,
+      "avg_diff": 260,
+      "avg_games": 5574,
+      "win_rate": 50.0,
+      "score": 46.6
     },
     {
-      "unit": 712,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -256,
-      "avg_games": 3811,
-      "win_rate": 33.3,
-      "score": 9.9
-    },
-    {
-      "unit": 764,
+      "unit": 779,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -320,
-      "avg_games": 4707,
-      "win_rate": 33.3,
-      "score": 9.7
+      "days": 8,
+      "avg_diff": 432,
+      "avg_games": 4069,
+      "win_rate": 37.5,
+      "score": 46.4
     },
     {
-      "unit": 1024,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -282,
-      "avg_games": 5117,
-      "win_rate": 22.2,
-      "score": 9.6
-    },
-    {
-      "unit": 1005,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -381,
-      "avg_games": 5516,
-      "win_rate": 33.3,
-      "score": 9.4
-    },
-    {
-      "unit": 588,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -324,
-      "avg_games": 5619,
-      "win_rate": 22.2,
-      "score": 9.2
-    },
-    {
-      "unit": 578,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -403,
-      "avg_games": 4731,
-      "win_rate": 44.4,
-      "score": 9.0
-    },
-    {
-      "unit": 974,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -328,
-      "avg_games": 5623,
-      "win_rate": 22.2,
-      "score": 9.0
-    },
-    {
-      "unit": 1086,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -547,
-      "avg_games": 5819,
-      "win_rate": 55.6,
-      "score": 8.7
-    },
-    {
-      "unit": 845,
-      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
-      "days": 9,
-      "avg_diff": -193,
-      "avg_games": 3485,
-      "win_rate": 22.2,
-      "score": 8.6
-    },
-    {
-      "unit": 1055,
-      "machine": "アレックス ブライト",
-      "days": 9,
-      "avg_diff": -322,
-      "avg_games": 4405,
-      "win_rate": 33.3,
-      "score": 8.6
-    },
-    {
-      "unit": 812,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -439,
-      "avg_games": 7026,
-      "win_rate": 33.3,
-      "score": 8.0
-    },
-    {
-      "unit": 688,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": -305,
-      "avg_games": 3908,
-      "win_rate": 33.3,
-      "score": 7.8
-    },
-    {
-      "unit": 1084,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -479,
-      "avg_games": 5476,
-      "win_rate": 44.4,
-      "score": 7.6
-    },
-    {
-      "unit": 748,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -308,
-      "avg_games": 4862,
-      "win_rate": 22.2,
-      "score": 7.5
-    },
-    {
-      "unit": 828,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -422,
-      "avg_games": 5418,
-      "win_rate": 33.3,
-      "score": 7.0
-    },
-    {
-      "unit": 894,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -351,
-      "avg_games": 5342,
-      "win_rate": 22.2,
-      "score": 6.9
-    },
-    {
-      "unit": 649,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -193,
-      "avg_games": 2928,
-      "win_rate": 22.2,
-      "score": 6.8
-    },
-    {
-      "unit": 642,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -259,
-      "avg_games": 2864,
-      "win_rate": 33.3,
-      "score": 6.6
-    },
-    {
-      "unit": 796,
-      "machine": "牙狼 闇を照らす者",
-      "days": 9,
-      "avg_diff": -475,
-      "avg_games": 6206,
-      "win_rate": 33.3,
-      "score": 6.3
-    },
-    {
-      "unit": 992,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -255,
-      "avg_games": 4679,
-      "win_rate": 11.1,
-      "score": 6.2
-    },
-    {
-      "unit": 801,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -411,
-      "avg_games": 6717,
-      "win_rate": 22.2,
-      "score": 6.1
-    },
-    {
-      "unit": 878,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -473,
-      "avg_games": 5857,
-      "win_rate": 33.3,
-      "score": 5.9
-    },
-    {
-      "unit": 1058,
-      "machine": "サンダーV",
-      "days": 9,
-      "avg_diff": -345,
-      "avg_games": 3912,
-      "win_rate": 33.3,
-      "score": 5.8
-    },
-    {
-      "unit": 609,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": -557,
-      "avg_games": 6896,
-      "win_rate": 44.4,
-      "score": 5.5
-    },
-    {
-      "unit": 781,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": -375,
-      "avg_games": 5211,
-      "win_rate": 22.2,
-      "score": 5.3
-    },
-    {
-      "unit": 667,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": -320,
-      "avg_games": 3350,
-      "win_rate": 33.3,
-      "score": 5.2
-    },
-    {
-      "unit": 581,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -481,
-      "avg_games": 4725,
-      "win_rate": 44.4,
-      "score": 5.0
-    },
-    {
-      "unit": 622,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -469,
-      "avg_games": 4466,
-      "win_rate": 44.4,
-      "score": 4.8
-    },
-    {
-      "unit": 774,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -401,
-      "avg_games": 4431,
-      "win_rate": 33.3,
-      "score": 4.7
-    },
-    {
-      "unit": 634,
+      "unit": 633,
       "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-      "days": 9,
-      "avg_diff": -410,
-      "avg_games": 4560,
-      "win_rate": 33.3,
-      "score": 4.7
+      "days": 8,
+      "avg_diff": 264,
+      "avg_games": 5421,
+      "win_rate": 50.0,
+      "score": 46.3
     },
     {
-      "unit": 618,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -405,
-      "avg_games": 5382,
-      "win_rate": 22.2,
-      "score": 4.3
+      "unit": 1069,
+      "machine": "とんでもスキルで異世界放浪メシ",
+      "days": 8,
+      "avg_diff": 278,
+      "avg_games": 3984,
+      "win_rate": 62.5,
+      "score": 45.9
     },
     {
-      "unit": 941,
+      "unit": 978,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 142,
+      "avg_games": 5934,
+      "win_rate": 62.5,
+      "score": 45.6
+    },
+    {
+      "unit": 934,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 212,
+      "avg_games": 6013,
+      "win_rate": 50.0,
+      "score": 45.6
+    },
+    {
+      "unit": 693,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 291,
+      "avg_games": 3689,
+      "win_rate": 62.5,
+      "score": 45.6
+    },
+    {
+      "unit": 927,
+      "machine": "ジャグラーガールズSS",
+      "days": 8,
+      "avg_diff": 338,
+      "avg_games": 5172,
+      "win_rate": 37.5,
+      "score": 45.4
+    },
+    {
+      "unit": 869,
       "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -497,
-      "avg_games": 5707,
-      "win_rate": 33.3,
-      "score": 4.2
+      "days": 8,
+      "avg_diff": 194,
+      "avg_games": 6080,
+      "win_rate": 50.0,
+      "score": 44.7
     },
     {
-      "unit": 765,
+      "unit": 753,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -242,
-      "avg_games": 2859,
-      "win_rate": 22.2,
-      "score": 4.1
+      "days": 8,
+      "avg_diff": 337,
+      "avg_games": 3816,
+      "win_rate": 50.0,
+      "score": 44.6
     },
     {
-      "unit": 652,
-      "machine": "真打 吉宗",
-      "days": 9,
-      "avg_diff": -443,
-      "avg_games": 4874,
-      "win_rate": 33.3,
-      "score": 4.1
+      "unit": 949,
+      "machine": "ハッピージャグラーVⅢ",
+      "days": 8,
+      "avg_diff": 195,
+      "avg_games": 5966,
+      "win_rate": 50.0,
+      "score": 44.6
     },
     {
-      "unit": 872,
+      "unit": 587,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 300,
+      "avg_games": 4176,
+      "win_rate": 50.0,
+      "score": 43.9
+    },
+    {
+      "unit": 944,
       "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -433,
-      "avg_games": 5622,
-      "win_rate": 22.2,
-      "score": 3.8
+      "days": 8,
+      "avg_diff": 185,
+      "avg_games": 5780,
+      "win_rate": 50.0,
+      "score": 43.5
     },
     {
-      "unit": 671,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": -481,
-      "avg_games": 5264,
-      "win_rate": 33.3,
-      "score": 3.5
+      "unit": 1061,
+      "machine": "ハナビ",
+      "days": 8,
+      "avg_diff": 219,
+      "avg_games": 5203,
+      "win_rate": 50.0,
+      "score": 43.3
     },
     {
-      "unit": 1027,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -520,
-      "avg_games": 5800,
-      "win_rate": 33.3,
-      "score": 3.3
+      "unit": 782,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": 352,
+      "avg_games": 5387,
+      "win_rate": 25.0,
+      "score": 43.0
     },
     {
-      "unit": 1007,
+      "unit": 961,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 157,
+      "avg_games": 6493,
+      "win_rate": 50.0,
+      "score": 42.9
+    },
+    {
+      "unit": 823,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 257,
+      "avg_games": 5618,
+      "win_rate": 37.5,
+      "score": 42.8
+    },
+    {
+      "unit": 998,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -429,
-      "avg_games": 5367,
-      "win_rate": 22.2,
-      "score": 3.1
+      "days": 8,
+      "avg_diff": 108,
+      "avg_games": 5460,
+      "win_rate": 62.5,
+      "score": 42.4
+    },
+    {
+      "unit": 820,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 136,
+      "avg_games": 7440,
+      "win_rate": 50.0,
+      "score": 41.8
+    },
+    {
+      "unit": 843,
+      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
+      "days": 8,
+      "avg_diff": 349,
+      "avg_games": 5032,
+      "win_rate": 25.0,
+      "score": 41.7
+    },
+    {
+      "unit": 957,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 156,
+      "avg_games": 5574,
+      "win_rate": 50.0,
+      "score": 41.4
+    },
+    {
+      "unit": 785,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": 241,
+      "avg_games": 5426,
+      "win_rate": 37.5,
+      "score": 41.4
+    },
+    {
+      "unit": 859,
+      "machine": "やじきた道中記参る！",
+      "days": 8,
+      "avg_diff": 220,
+      "avg_games": 5697,
+      "win_rate": 37.5,
+      "score": 41.2
+    },
+    {
+      "unit": 901,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 40,
+      "avg_games": 5960,
+      "win_rate": 62.5,
+      "score": 40.6
+    },
+    {
+      "unit": 689,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 298,
+      "avg_games": 4345,
+      "win_rate": 37.5,
+      "score": 40.6
+    },
+    {
+      "unit": 1059,
+      "machine": "ハナビ",
+      "days": 8,
+      "avg_diff": 195,
+      "avg_games": 5869,
+      "win_rate": 37.5,
+      "score": 40.6
+    },
+    {
+      "unit": 773,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 184,
+      "avg_games": 5996,
+      "win_rate": 37.5,
+      "score": 40.4
+    },
+    {
+      "unit": 890,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 29,
+      "avg_games": 6056,
+      "win_rate": 62.5,
+      "score": 40.2
+    },
+    {
+      "unit": 827,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 136,
+      "avg_games": 5297,
+      "win_rate": 50.0,
+      "score": 39.5
+    },
+    {
+      "unit": 881,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 206,
+      "avg_games": 5377,
+      "win_rate": 37.5,
+      "score": 39.5
+    },
+    {
+      "unit": 826,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 162,
+      "avg_games": 6021,
+      "win_rate": 37.5,
+      "score": 39.4
+    },
+    {
+      "unit": 739,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": 161,
+      "avg_games": 6629,
+      "win_rate": 37.5,
+      "score": 39.3
+    },
+    {
+      "unit": 898,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 97,
+      "avg_games": 5808,
+      "win_rate": 50.0,
+      "score": 39.2
+    },
+    {
+      "unit": 742,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 323,
+      "avg_games": 4641,
+      "win_rate": 25.0,
+      "score": 39.1
+    },
+    {
+      "unit": 700,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 193,
+      "avg_games": 4346,
+      "win_rate": 50.0,
+      "score": 39.1
+    },
+    {
+      "unit": 916,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 1,
+      "avg_games": 7040,
+      "win_rate": 62.5,
+      "score": 38.8
+    },
+    {
+      "unit": 979,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 153,
+      "avg_games": 5979,
+      "win_rate": 37.5,
+      "score": 38.8
+    },
+    {
+      "unit": 725,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": 205,
+      "avg_games": 5159,
+      "win_rate": 37.5,
+      "score": 38.7
+    },
+    {
+      "unit": 880,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 179,
+      "avg_games": 5511,
+      "win_rate": 37.5,
+      "score": 38.6
+    },
+    {
+      "unit": 694,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": 130,
+      "avg_games": 5022,
+      "win_rate": 50.0,
+      "score": 38.3
+    },
+    {
+      "unit": 1075,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 138,
+      "avg_games": 5994,
+      "win_rate": 37.5,
+      "score": 38.1
+    },
+    {
+      "unit": 895,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 55,
+      "avg_games": 6621,
+      "win_rate": 50.0,
+      "score": 37.8
+    },
+    {
+      "unit": 931,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 57,
+      "avg_games": 6056,
+      "win_rate": 50.0,
+      "score": 37.8
+    },
+    {
+      "unit": 971,
+      "machine": "ウルトラミラクルジャグラー",
+      "days": 8,
+      "avg_diff": 203,
+      "avg_games": 4911,
+      "win_rate": 37.5,
+      "score": 37.8
+    },
+    {
+      "unit": 980,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 75,
+      "avg_games": 5478,
+      "win_rate": 50.0,
+      "score": 37.0
+    },
+    {
+      "unit": 775,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 307,
+      "avg_games": 4176,
+      "win_rate": 25.0,
+      "score": 36.8
+    },
+    {
+      "unit": 921,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 35,
+      "avg_games": 6840,
+      "win_rate": 50.0,
+      "score": 36.7
+    },
+    {
+      "unit": 676,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 218,
+      "avg_games": 4321,
+      "win_rate": 37.5,
+      "score": 36.6
+    },
+    {
+      "unit": 970,
+      "machine": "ウルトラミラクルジャグラー",
+      "days": 8,
+      "avg_diff": 201,
+      "avg_games": 4601,
+      "win_rate": 37.5,
+      "score": 36.6
+    },
+    {
+      "unit": 624,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 165,
+      "avg_games": 5066,
+      "win_rate": 37.5,
+      "score": 36.4
+    },
+    {
+      "unit": 973,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 195,
+      "avg_games": 5747,
+      "win_rate": 25.0,
+      "score": 36.4
     },
     {
       "unit": 640,
       "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-      "days": 9,
-      "avg_diff": -534,
-      "avg_games": 5811,
-      "win_rate": 33.3,
-      "score": 2.7
+      "days": 8,
+      "avg_diff": 115,
+      "avg_games": 5823,
+      "win_rate": 37.5,
+      "score": 36.4
+    },
+    {
+      "unit": 902,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 26,
+      "avg_games": 6639,
+      "win_rate": 50.0,
+      "score": 36.3
+    },
+    {
+      "unit": 990,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 81,
+      "avg_games": 5153,
+      "win_rate": 50.0,
+      "score": 36.2
+    },
+    {
+      "unit": 636,
+      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "days": 8,
+      "avg_diff": 229,
+      "avg_games": 5143,
+      "win_rate": 25.0,
+      "score": 36.1
+    },
+    {
+      "unit": 988,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 96,
+      "avg_games": 6284,
+      "win_rate": 37.5,
+      "score": 36.0
+    },
+    {
+      "unit": 1080,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": 18,
+      "avg_games": 6444,
+      "win_rate": 50.0,
+      "score": 35.9
+    },
+    {
+      "unit": 913,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 93,
+      "avg_games": 6878,
+      "win_rate": 37.5,
+      "score": 35.9
+    },
+    {
+      "unit": 752,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 102,
+      "avg_games": 4726,
+      "win_rate": 50.0,
+      "score": 35.8
+    },
+    {
+      "unit": 802,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 90,
+      "avg_games": 6101,
+      "win_rate": 37.5,
+      "score": 35.8
+    },
+    {
+      "unit": 1066,
+      "machine": "ゴッドイーター リザレクション",
+      "days": 8,
+      "avg_diff": 132,
+      "avg_games": 4267,
+      "win_rate": 50.0,
+      "score": 35.8
+    },
+    {
+      "unit": 1053,
+      "machine": "新ハナビ",
+      "days": 8,
+      "avg_diff": 236,
+      "avg_games": 3810,
+      "win_rate": 37.5,
+      "score": 35.7
+    },
+    {
+      "unit": 989,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 18,
+      "avg_games": 4779,
+      "win_rate": 62.5,
+      "score": 35.6
+    },
+    {
+      "unit": 682,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 201,
+      "avg_games": 4284,
+      "win_rate": 37.5,
+      "score": 35.6
+    },
+    {
+      "unit": 815,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 10,
+      "avg_games": 6140,
+      "win_rate": 50.0,
+      "score": 35.5
+    },
+    {
+      "unit": 716,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 255,
+      "avg_games": 3448,
+      "win_rate": 37.5,
+      "score": 35.5
+    },
+    {
+      "unit": 651,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": -28,
+      "avg_games": 5390,
+      "win_rate": 62.5,
+      "score": 35.3
+    },
+    {
+      "unit": 993,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 90,
+      "avg_games": 5853,
+      "win_rate": 37.5,
+      "score": 35.2
+    },
+    {
+      "unit": 924,
+      "machine": "ジャグラーガールズSS",
+      "days": 8,
+      "avg_diff": 79,
+      "avg_games": 6346,
+      "win_rate": 37.5,
+      "score": 35.2
+    },
+    {
+      "unit": 566,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 122,
+      "avg_games": 5194,
+      "win_rate": 37.5,
+      "score": 34.7
+    },
+    {
+      "unit": 745,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 121,
+      "avg_games": 5204,
+      "win_rate": 37.5,
+      "score": 34.6
+    },
+    {
+      "unit": 982,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -2,
+      "avg_games": 5781,
+      "win_rate": 50.0,
+      "score": 34.2
+    },
+    {
+      "unit": 908,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 53,
+      "avg_games": 6896,
+      "win_rate": 37.5,
+      "score": 33.9
+    },
+    {
+      "unit": 809,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -99,
+      "avg_games": 7290,
+      "win_rate": 62.5,
+      "score": 33.8
+    },
+    {
+      "unit": 963,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 123,
+      "avg_games": 6264,
+      "win_rate": 25.0,
+      "score": 33.6
+    },
+    {
+      "unit": 784,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": 115,
+      "avg_games": 4964,
+      "win_rate": 37.5,
+      "score": 33.6
+    },
+    {
+      "unit": 819,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 44,
+      "avg_games": 6011,
+      "win_rate": 37.5,
+      "score": 33.5
+    },
+    {
+      "unit": 975,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 45,
+      "avg_games": 7047,
+      "win_rate": 37.5,
+      "score": 33.5
+    },
+    {
+      "unit": 967,
+      "machine": "ウルトラミラクルジャグラー",
+      "days": 8,
+      "avg_diff": 124,
+      "avg_games": 4818,
+      "win_rate": 37.5,
+      "score": 33.5
+    },
+    {
+      "unit": 953,
+      "machine": "ミスタージャグラー",
+      "days": 8,
+      "avg_diff": 44,
+      "avg_games": 4884,
+      "win_rate": 50.0,
+      "score": 33.5
+    },
+    {
+      "unit": 883,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -30,
+      "avg_games": 5845,
+      "win_rate": 50.0,
+      "score": 33.0
+    },
+    {
+      "unit": 713,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 110,
+      "avg_games": 3717,
+      "win_rate": 50.0,
+      "score": 32.9
+    },
+    {
+      "unit": 873,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -37,
+      "avg_games": 5850,
+      "win_rate": 50.0,
+      "score": 32.7
+    },
+    {
+      "unit": 994,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": 41,
+      "avg_games": 5725,
+      "win_rate": 37.5,
+      "score": 32.4
+    },
+    {
+      "unit": 915,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -54,
+      "avg_games": 6880,
+      "win_rate": 50.0,
+      "score": 32.3
+    },
+    {
+      "unit": 579,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -15,
+      "avg_games": 5309,
+      "win_rate": 50.0,
+      "score": 32.0
+    },
+    {
+      "unit": 683,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 110,
+      "avg_games": 4512,
+      "win_rate": 37.5,
+      "score": 31.8
+    },
+    {
+      "unit": 1111,
+      "machine": "とある魔術の禁書目録2",
+      "days": 8,
+      "avg_diff": 145,
+      "avg_games": 3972,
+      "win_rate": 37.5,
+      "score": 31.8
+    },
+    {
+      "unit": 943,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -25,
+      "avg_games": 5374,
+      "win_rate": 50.0,
+      "score": 31.7
+    },
+    {
+      "unit": 937,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -72,
+      "avg_games": 6445,
+      "win_rate": 50.0,
+      "score": 31.4
+    },
+    {
+      "unit": 918,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 2,
+      "avg_games": 7032,
+      "win_rate": 37.5,
+      "score": 31.3
+    },
+    {
+      "unit": 568,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 99,
+      "avg_games": 4529,
+      "win_rate": 37.5,
+      "score": 31.3
+    },
+    {
+      "unit": 922,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": 75,
+      "avg_games": 7461,
+      "win_rate": 25.0,
+      "score": 31.2
+    },
+    {
+      "unit": 597,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": 75,
+      "avg_games": 6286,
+      "win_rate": 25.0,
+      "score": 31.2
+    },
+    {
+      "unit": 932,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": 68,
+      "avg_games": 4860,
+      "win_rate": 37.5,
+      "score": 30.8
+    },
+    {
+      "unit": 874,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -85,
+      "avg_games": 6050,
+      "win_rate": 50.0,
+      "score": 30.8
+    },
+    {
+      "unit": 1076,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -87,
+      "avg_games": 7578,
+      "win_rate": 50.0,
+      "score": 30.7
+    },
+    {
+      "unit": 591,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 30,
+      "avg_games": 5323,
+      "win_rate": 37.5,
+      "score": 30.5
+    },
+    {
+      "unit": 947,
+      "machine": "ハッピージャグラーVⅢ",
+      "days": 8,
+      "avg_diff": -89,
+      "avg_games": 6226,
+      "win_rate": 50.0,
+      "score": 30.5
+    },
+    {
+      "unit": 571,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": 45,
+      "avg_games": 5011,
+      "win_rate": 37.5,
+      "score": 30.2
+    },
+    {
+      "unit": 1048,
+      "machine": "ケロット5BT",
+      "days": 8,
+      "avg_diff": 124,
+      "avg_games": 3834,
+      "win_rate": 37.5,
+      "score": 30.2
+    },
+    {
+      "unit": 771,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 118,
+      "avg_games": 3889,
+      "win_rate": 37.5,
+      "score": 30.1
+    },
+    {
+      "unit": 920,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -22,
+      "avg_games": 7180,
+      "win_rate": 37.5,
+      "score": 30.1
+    },
+    {
+      "unit": 1002,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": 1,
+      "avg_games": 5632,
+      "win_rate": 37.5,
+      "score": 30.1
+    },
+    {
+      "unit": 933,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -76,
+      "avg_games": 5670,
+      "win_rate": 50.0,
+      "score": 30.1
+    },
+    {
+      "unit": 1049,
+      "machine": "ディスクアップ2",
+      "days": 8,
+      "avg_diff": -21,
+      "avg_games": 4777,
+      "win_rate": 50.0,
+      "score": 29.9
+    },
+    {
+      "unit": 822,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -79,
+      "avg_games": 5584,
+      "win_rate": 50.0,
+      "score": 29.6
+    },
+    {
+      "unit": 605,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": -38,
+      "avg_games": 6224,
+      "win_rate": 37.5,
+      "score": 29.4
+    },
+    {
+      "unit": 882,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -63,
+      "avg_games": 6211,
+      "win_rate": 37.5,
+      "score": 28.1
+    },
+    {
+      "unit": 718,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 35,
+      "avg_games": 2139,
+      "win_rate": 62.5,
+      "score": 27.6
+    },
+    {
+      "unit": 766,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -67,
+      "avg_games": 4744,
+      "win_rate": 50.0,
+      "score": 27.5
+    },
+    {
+      "unit": 803,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -150,
+      "avg_games": 6806,
+      "win_rate": 50.0,
+      "score": 27.5
+    },
+    {
+      "unit": 1084,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -126,
+      "avg_games": 5624,
+      "win_rate": 50.0,
+      "score": 27.4
+    },
+    {
+      "unit": 904,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -227,
+      "avg_games": 6246,
+      "win_rate": 62.5,
+      "score": 27.4
+    },
+    {
+      "unit": 948,
+      "machine": "ハッピージャグラーVⅢ",
+      "days": 8,
+      "avg_diff": 18,
+      "avg_games": 4585,
+      "win_rate": 37.5,
+      "score": 27.4
+    },
+    {
+      "unit": 1091,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -7,
+      "avg_games": 6127,
+      "win_rate": 25.0,
+      "score": 27.1
+    },
+    {
+      "unit": 1000,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -47,
+      "avg_games": 5449,
+      "win_rate": 37.5,
+      "score": 27.1
+    },
+    {
+      "unit": 1050,
+      "machine": "A‐SLOT+ ディスクアップ ULTRAREMIX",
+      "days": 8,
+      "avg_diff": 4,
+      "avg_games": 4644,
+      "win_rate": 37.5,
+      "score": 26.9
+    },
+    {
+      "unit": 603,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": -89,
+      "avg_games": 6479,
+      "win_rate": 37.5,
+      "score": 26.8
+    },
+    {
+      "unit": 685,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 28,
+      "avg_games": 4232,
+      "win_rate": 37.5,
+      "score": 26.7
+    },
+    {
+      "unit": 834,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -86,
+      "avg_games": 4779,
+      "win_rate": 50.0,
+      "score": 26.6
+    },
+    {
+      "unit": 888,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -94,
+      "avg_games": 6158,
+      "win_rate": 37.5,
+      "score": 26.6
+    },
+    {
+      "unit": 955,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -167,
+      "avg_games": 6373,
+      "win_rate": 50.0,
+      "score": 26.6
+    },
+    {
+      "unit": 678,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": -17,
+      "avg_games": 3708,
+      "win_rate": 50.0,
+      "score": 26.5
+    },
+    {
+      "unit": 592,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -165,
+      "avg_games": 5838,
+      "win_rate": 50.0,
+      "score": 26.2
+    },
+    {
+      "unit": 618,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": 28,
+      "avg_games": 5169,
+      "win_rate": 25.0,
+      "score": 26.2
+    },
+    {
+      "unit": 564,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -80,
+      "avg_games": 4548,
+      "win_rate": 50.0,
+      "score": 26.1
+    },
+    {
+      "unit": 814,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -182,
+      "avg_games": 6617,
+      "win_rate": 50.0,
+      "score": 25.9
+    },
+    {
+      "unit": 1009,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -84,
+      "avg_games": 5638,
+      "win_rate": 37.5,
+      "score": 25.8
+    },
+    {
+      "unit": 648,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 58,
+      "avg_games": 3496,
+      "win_rate": 37.5,
+      "score": 25.8
+    },
+    {
+      "unit": 658,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": -142,
+      "avg_games": 5345,
+      "win_rate": 50.0,
+      "score": 25.7
+    },
+    {
+      "unit": 626,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -168,
+      "avg_games": 5618,
+      "win_rate": 50.0,
+      "score": 25.3
+    },
+    {
+      "unit": 697,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": -90,
+      "avg_games": 4443,
+      "win_rate": 50.0,
+      "score": 25.3
+    },
+    {
+      "unit": 711,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 99,
+      "avg_games": 2687,
+      "win_rate": 37.5,
+      "score": 25.2
+    },
+    {
+      "unit": 945,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -76,
+      "avg_games": 5331,
+      "win_rate": 37.5,
+      "score": 25.2
+    },
+    {
+      "unit": 877,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -182,
+      "avg_games": 5731,
+      "win_rate": 50.0,
+      "score": 25.0
+    },
+    {
+      "unit": 935,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -128,
+      "avg_games": 6096,
+      "win_rate": 37.5,
+      "score": 24.8
+    },
+    {
+      "unit": 720,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": 88,
+      "avg_games": 3819,
+      "win_rate": 25.0,
+      "score": 24.6
+    },
+    {
+      "unit": 799,
+      "machine": "牙狼 闇を照らす者",
+      "days": 8,
+      "avg_diff": -130,
+      "avg_games": 5809,
+      "win_rate": 37.5,
+      "score": 24.1
+    },
+    {
+      "unit": 690,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": 90,
+      "avg_games": 3579,
+      "win_rate": 25.0,
+      "score": 23.9
+    },
+    {
+      "unit": 887,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -61,
+      "avg_games": 5763,
+      "win_rate": 25.0,
+      "score": 23.7
+    },
+    {
+      "unit": 1015,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -252,
+      "avg_games": 5201,
+      "win_rate": 62.5,
+      "score": 23.5
+    },
+    {
+      "unit": 919,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -86,
+      "avg_games": 7161,
+      "win_rate": 25.0,
+      "score": 23.2
+    },
+    {
+      "unit": 1035,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -3,
+      "avg_games": 4759,
+      "win_rate": 25.0,
+      "score": 23.2
+    },
+    {
+      "unit": 1060,
+      "machine": "ハナビ",
+      "days": 8,
+      "avg_diff": -86,
+      "avg_games": 4874,
+      "win_rate": 37.5,
+      "score": 23.2
+    },
+    {
+      "unit": 1064,
+      "machine": "ワールドダイスター",
+      "days": 8,
+      "avg_diff": -182,
+      "avg_games": 3987,
+      "win_rate": 62.5,
+      "score": 22.9
+    },
+    {
+      "unit": 1024,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -50,
+      "avg_games": 5329,
+      "win_rate": 25.0,
+      "score": 22.8
+    },
+    {
+      "unit": 654,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": -180,
+      "avg_games": 6158,
+      "win_rate": 37.5,
+      "score": 22.2
+    },
+    {
+      "unit": 703,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": -181,
+      "avg_games": 6051,
+      "win_rate": 37.5,
+      "score": 22.2
+    },
+    {
+      "unit": 805,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -158,
+      "avg_games": 5576,
+      "win_rate": 37.5,
+      "score": 21.9
+    },
+    {
+      "unit": 959,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -222,
+      "avg_games": 5351,
+      "win_rate": 50.0,
+      "score": 21.8
+    },
+    {
+      "unit": 585,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -115,
+      "avg_games": 4834,
+      "win_rate": 37.5,
+      "score": 21.6
+    },
+    {
+      "unit": 868,
+      "machine": "喰霊‐零‐Re",
+      "days": 8,
+      "avg_diff": -68,
+      "avg_games": 4048,
+      "win_rate": 37.5,
+      "score": 21.4
+    },
+    {
+      "unit": 1052,
+      "machine": "新ハナビ",
+      "days": 8,
+      "avg_diff": -174,
+      "avg_games": 4465,
+      "win_rate": 50.0,
+      "score": 21.2
+    },
+    {
+      "unit": 575,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -77,
+      "avg_games": 4075,
+      "win_rate": 37.5,
+      "score": 21.0
+    },
+    {
+      "unit": 981,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -160,
+      "avg_games": 5315,
+      "win_rate": 37.5,
+      "score": 21.0
+    },
+    {
+      "unit": 582,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -164,
+      "avg_games": 5376,
+      "win_rate": 37.5,
+      "score": 20.9
+    },
+    {
+      "unit": 774,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -102,
+      "avg_games": 4412,
+      "win_rate": 37.5,
+      "score": 20.8
+    },
+    {
+      "unit": 583,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -106,
+      "avg_games": 5564,
+      "win_rate": 25.0,
+      "score": 20.7
+    },
+    {
+      "unit": 984,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -134,
+      "avg_games": 5980,
+      "win_rate": 25.0,
+      "score": 20.7
+    },
+    {
+      "unit": 762,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": 42,
+      "avg_games": 3234,
+      "win_rate": 25.0,
+      "score": 20.4
+    },
+    {
+      "unit": 867,
+      "machine": "うみねこのなく頃に2",
+      "days": 8,
+      "avg_diff": 12,
+      "avg_games": 3660,
+      "win_rate": 25.0,
+      "score": 20.3
+    },
+    {
+      "unit": 983,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -283,
+      "avg_games": 5686,
+      "win_rate": 50.0,
+      "score": 19.8
+    },
+    {
+      "unit": 1055,
+      "machine": "アレックス ブライト",
+      "days": 8,
+      "avg_diff": -132,
+      "avg_games": 4560,
+      "win_rate": 37.5,
+      "score": 19.8
+    },
+    {
+      "unit": 659,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": -235,
+      "avg_games": 6691,
+      "win_rate": 37.5,
+      "score": 19.5
+    },
+    {
+      "unit": 588,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -117,
+      "avg_games": 5313,
+      "win_rate": 25.0,
+      "score": 19.4
+    },
+    {
+      "unit": 593,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -139,
+      "avg_games": 4456,
+      "win_rate": 37.5,
+      "score": 19.1
+    },
+    {
+      "unit": 709,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": -304,
+      "avg_games": 5801,
+      "win_rate": 50.0,
+      "score": 19.1
+    },
+    {
+      "unit": 667,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -75,
+      "avg_games": 3443,
+      "win_rate": 37.5,
+      "score": 19.0
+    },
+    {
+      "unit": 897,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -85,
+      "avg_games": 4622,
+      "win_rate": 25.0,
+      "score": 18.7
+    },
+    {
+      "unit": 688,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": -117,
+      "avg_games": 3950,
+      "win_rate": 37.5,
+      "score": 18.6
+    },
+    {
+      "unit": 1110,
+      "machine": "とある魔術の禁書目録2",
+      "days": 8,
+      "avg_diff": -157,
+      "avg_games": 4450,
+      "win_rate": 37.5,
+      "score": 18.3
+    },
+    {
+      "unit": 570,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -206,
+      "avg_games": 5180,
+      "win_rate": 37.5,
+      "score": 18.2
+    },
+    {
+      "unit": 748,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -104,
+      "avg_games": 4754,
+      "win_rate": 25.0,
+      "score": 18.1
+    },
+    {
+      "unit": 893,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -338,
+      "avg_games": 6165,
+      "win_rate": 50.0,
+      "score": 18.1
+    },
+    {
+      "unit": 665,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -180,
+      "avg_games": 3604,
+      "win_rate": 50.0,
+      "score": 18.0
+    },
+    {
+      "unit": 914,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -341,
+      "avg_games": 6901,
+      "win_rate": 50.0,
+      "score": 17.9
+    },
+    {
+      "unit": 912,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -269,
+      "avg_games": 6697,
+      "win_rate": 37.5,
+      "score": 17.8
+    },
+    {
+      "unit": 845,
+      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
+      "days": 8,
+      "avg_diff": -43,
+      "avg_games": 3721,
+      "win_rate": 25.0,
+      "score": 17.8
     },
     {
       "unit": 749,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -401,
-      "avg_games": 3787,
-      "win_rate": 33.3,
-      "score": 2.6
+      "days": 8,
+      "avg_diff": -123,
+      "avg_games": 3664,
+      "win_rate": 37.5,
+      "score": 17.3
     },
     {
-      "unit": 772,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -399,
-      "avg_games": 4664,
-      "win_rate": 22.2,
-      "score": 2.3
+      "unit": 1057,
+      "machine": "サンダーV",
+      "days": 8,
+      "avg_diff": -138,
+      "avg_games": 3686,
+      "win_rate": 37.5,
+      "score": 16.6
     },
     {
-      "unit": 632,
-      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
-      "days": 9,
-      "avg_diff": -527,
-      "avg_games": 5475,
-      "win_rate": 33.3,
-      "score": 1.9
+      "unit": 1036,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -277,
+      "avg_games": 5733,
+      "win_rate": 37.5,
+      "score": 16.5
     },
     {
-      "unit": 1030,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -547,
-      "avg_games": 5707,
-      "win_rate": 33.3,
-      "score": 1.7
-    },
-    {
-      "unit": 956,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -500,
-      "avg_games": 4963,
-      "win_rate": 33.3,
-      "score": 1.5
-    },
-    {
-      "unit": 740,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": -505,
-      "avg_games": 6846,
-      "win_rate": 22.2,
-      "score": 1.4
-    },
-    {
-      "unit": 846,
-      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
-      "days": 9,
-      "avg_diff": -406,
-      "avg_games": 3519,
-      "win_rate": 33.3,
-      "score": 1.4
-    },
-    {
-      "unit": 866,
-      "machine": "Vivy ‐Fluorite Eye's Song‐",
-      "days": 9,
-      "avg_diff": -631,
-      "avg_games": 5874,
-      "win_rate": 44.4,
-      "score": 1.4
-    },
-    {
-      "unit": 1047,
-      "machine": "タコスロ",
-      "days": 9,
-      "avg_diff": -454,
-      "avg_games": 4241,
-      "win_rate": 33.3,
-      "score": 1.4
-    },
-    {
-      "unit": 1095,
-      "machine": "攻殻機動隊",
-      "days": 9,
-      "avg_diff": -466,
-      "avg_games": 4372,
-      "win_rate": 33.3,
-      "score": 1.3
-    },
-    {
-      "unit": 930,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -499,
-      "avg_games": 4679,
-      "win_rate": 33.3,
-      "score": 0.7
-    },
-    {
-      "unit": 946,
-      "machine": "ゴーゴージャグラー3",
-      "days": 9,
-      "avg_diff": -469,
-      "avg_games": 5234,
-      "win_rate": 22.2,
-      "score": 0.7
-    },
-    {
-      "unit": 768,
-      "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -606,
-      "avg_games": 4075,
-      "win_rate": 55.6,
-      "score": -0.0
-    },
-    {
-      "unit": 788,
-      "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": -469,
-      "avg_games": 4032,
-      "win_rate": 33.3,
-      "score": 0.0
-    },
-    {
-      "unit": 862,
-      "machine": "魔法少女にあこがれて",
-      "days": 9,
-      "avg_diff": -491,
-      "avg_games": 4362,
-      "win_rate": 33.3,
-      "score": 0.0
-    },
-    {
-      "unit": 810,
+      "unit": 808,
       "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -535,
-      "avg_games": 6004,
-      "win_rate": 22.2,
-      "score": -0.1
+      "days": 8,
+      "avg_diff": -297,
+      "avg_games": 6222,
+      "win_rate": 37.5,
+      "score": 16.4
     },
     {
-      "unit": 708,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": -537,
-      "avg_games": 6399,
-      "win_rate": 22.2,
-      "score": -0.2
-    },
-    {
-      "unit": 968,
-      "machine": "ウルトラミラクルジャグラー",
-      "days": 9,
-      "avg_diff": -412,
-      "avg_games": 4049,
-      "win_rate": 22.2,
-      "score": -0.4
-    },
-    {
-      "unit": 769,
+      "unit": 754,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -504,
-      "avg_games": 4387,
-      "win_rate": 33.3,
-      "score": -0.6
-    },
-    {
-      "unit": 1077,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -585,
-      "avg_games": 5478,
-      "win_rate": 33.3,
-      "score": -1.0
-    },
-    {
-      "unit": 561,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -718,
-      "avg_games": 5358,
-      "win_rate": 55.6,
-      "score": -1.4
-    },
-    {
-      "unit": 721,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -581,
-      "avg_games": 4039,
-      "win_rate": 44.4,
-      "score": -2.3
+      "days": 8,
+      "avg_diff": -201,
+      "avg_games": 3390,
+      "win_rate": 50.0,
+      "score": 16.2
     },
     {
       "unit": 836,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -698,
-      "avg_games": 5520,
-      "win_rate": 44.4,
-      "score": -3.2
+      "days": 8,
+      "avg_diff": -351,
+      "avg_games": 5491,
+      "win_rate": 50.0,
+      "score": 15.8
     },
     {
-      "unit": 917,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -678,
-      "avg_games": 7237,
-      "win_rate": 33.3,
-      "score": -3.9
-    },
-    {
-      "unit": 1014,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -683,
-      "avg_games": 5804,
-      "win_rate": 33.3,
-      "score": -4.8
-    },
-    {
-      "unit": 813,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -657,
-      "avg_games": 6385,
-      "win_rate": 22.2,
-      "score": -6.2
-    },
-    {
-      "unit": 964,
-      "machine": "ネオアイムジャグラーEX",
-      "days": 9,
-      "avg_diff": -681,
-      "avg_games": 6186,
-      "win_rate": 22.2,
-      "score": -7.4
-    },
-    {
-      "unit": 687,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": -575,
-      "avg_games": 4278,
-      "win_rate": 22.2,
-      "score": -7.8
-    },
-    {
-      "unit": 806,
-      "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -691,
-      "avg_games": 6277,
-      "win_rate": 22.2,
-      "score": -7.9
-    },
-    {
-      "unit": 661,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": -662,
-      "avg_games": 4445,
-      "win_rate": 33.3,
-      "score": -8.3
-    },
-    {
-      "unit": 598,
-      "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": -768,
-      "avg_games": 6358,
-      "win_rate": 33.3,
-      "score": -8.4
-    },
-    {
-      "unit": 892,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -703,
-      "avg_games": 5986,
-      "win_rate": 22.2,
-      "score": -8.5
-    },
-    {
-      "unit": 896,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -584,
-      "avg_games": 5184,
-      "win_rate": 11.1,
-      "score": -8.6
-    },
-    {
-      "unit": 614,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -628,
-      "avg_games": 4732,
-      "win_rate": 22.2,
-      "score": -9.0
-    },
-    {
-      "unit": 966,
-      "machine": "ウルトラミラクルジャグラー",
-      "days": 9,
-      "avg_diff": -614,
-      "avg_games": 4495,
-      "win_rate": 22.2,
-      "score": -9.1
-    },
-    {
-      "unit": 750,
+      "unit": 751,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -617,
-      "avg_games": 4338,
-      "win_rate": 22.2,
-      "score": -9.7
+      "days": 8,
+      "avg_diff": -156,
+      "avg_games": 4812,
+      "win_rate": 25.0,
+      "score": 15.8
     },
     {
-      "unit": 903,
+      "unit": 907,
       "machine": "マイジャグラーVI",
-      "days": 9,
-      "avg_diff": -733,
-      "avg_games": 6384,
-      "win_rate": 22.2,
-      "score": -10.0
+      "days": 8,
+      "avg_diff": -304,
+      "avg_games": 5930,
+      "win_rate": 37.5,
+      "score": 15.8
     },
     {
-      "unit": 562,
+      "unit": 642,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -108,
+      "avg_games": 2953,
+      "win_rate": 37.5,
+      "score": 15.7
+    },
+    {
+      "unit": 969,
+      "machine": "ウルトラミラクルジャグラー",
+      "days": 8,
+      "avg_diff": -198,
+      "avg_games": 4311,
+      "win_rate": 37.5,
+      "score": 15.7
+    },
+    {
+      "unit": 995,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -214,
+      "avg_games": 4506,
+      "win_rate": 37.5,
+      "score": 15.5
+    },
+    {
+      "unit": 926,
+      "machine": "ジャグラーガールズSS",
+      "days": 8,
+      "avg_diff": -194,
+      "avg_games": 5157,
+      "win_rate": 25.0,
+      "score": 15.0
+    },
+    {
+      "unit": 574,
       "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -587,
-      "avg_games": 3818,
-      "win_rate": 22.2,
-      "score": -10.0
+      "days": 8,
+      "avg_diff": -310,
+      "avg_games": 5741,
+      "win_rate": 37.5,
+      "score": 14.9
+    },
+    {
+      "unit": 1033,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -330,
+      "avg_games": 6076,
+      "win_rate": 37.5,
+      "score": 14.7
+    },
+    {
+      "unit": 1042,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -318,
+      "avg_games": 4631,
+      "win_rate": 50.0,
+      "score": 14.6
+    },
+    {
+      "unit": 923,
+      "machine": "ジャグラーガールズSS",
+      "days": 8,
+      "avg_diff": -337,
+      "avg_games": 6113,
+      "win_rate": 37.5,
+      "score": 14.4
+    },
+    {
+      "unit": 952,
+      "machine": "ミスタージャグラー",
+      "days": 8,
+      "avg_diff": -204,
+      "avg_games": 5135,
+      "win_rate": 25.0,
+      "score": 14.4
+    },
+    {
+      "unit": 871,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -334,
+      "avg_games": 5926,
+      "win_rate": 37.5,
+      "score": 14.3
+    },
+    {
+      "unit": 652,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": -272,
+      "avg_games": 4968,
+      "win_rate": 37.5,
+      "score": 14.2
+    },
+    {
+      "unit": 578,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -299,
+      "avg_games": 4205,
+      "win_rate": 50.0,
+      "score": 14.1
+    },
+    {
+      "unit": 778,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -200,
+      "avg_games": 3811,
+      "win_rate": 37.5,
+      "score": 14.0
+    },
+    {
+      "unit": 942,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -234,
+      "avg_games": 5370,
+      "win_rate": 25.0,
+      "score": 13.7
+    },
+    {
+      "unit": 974,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -264,
+      "avg_games": 5778,
+      "win_rate": 25.0,
+      "score": 13.6
+    },
+    {
+      "unit": 769,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -254,
+      "avg_games": 4450,
+      "win_rate": 37.5,
+      "score": 13.4
+    },
+    {
+      "unit": 976,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -353,
+      "avg_games": 4805,
+      "win_rate": 50.0,
+      "score": 13.4
+    },
+    {
+      "unit": 1026,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -149,
+      "avg_games": 3971,
+      "win_rate": 25.0,
+      "score": 13.3
+    },
+    {
+      "unit": 940,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -231,
+      "avg_games": 5123,
+      "win_rate": 25.0,
+      "score": 13.0
     },
     {
       "unit": 1109,
       "machine": "とある魔術の禁書目録2",
-      "days": 9,
-      "avg_diff": -668,
-      "avg_games": 3963,
-      "win_rate": 33.3,
-      "score": -10.2
+      "days": 8,
+      "avg_diff": -240,
+      "avg_games": 3984,
+      "win_rate": 37.5,
+      "score": 12.5
     },
     {
-      "unit": 1028,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -776,
-      "avg_games": 5506,
-      "win_rate": 33.3,
-      "score": -10.4
+      "unit": 781,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": -255,
+      "avg_games": 5292,
+      "win_rate": 25.0,
+      "score": 12.4
     },
     {
-      "unit": 951,
-      "machine": "ミスタージャグラー",
-      "days": 9,
-      "avg_diff": -647,
-      "avg_games": 4545,
-      "win_rate": 22.2,
-      "score": -10.5
+      "unit": 649,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -87,
+      "avg_games": 2658,
+      "win_rate": 25.0,
+      "score": 12.0
     },
     {
-      "unit": 1106,
-      "machine": "とある魔術の禁書目録2",
-      "days": 9,
-      "avg_diff": -752,
-      "avg_games": 5030,
-      "win_rate": 33.3,
-      "score": -10.8
-    },
-    {
-      "unit": 854,
-      "machine": "戦国コレクション6",
-      "days": 9,
-      "avg_diff": -611,
-      "avg_games": 3835,
-      "win_rate": 22.2,
-      "score": -11.1
-    },
-    {
-      "unit": 1017,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -636,
-      "avg_games": 5182,
-      "win_rate": 11.1,
-      "score": -11.2
-    },
-    {
-      "unit": 727,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -686,
-      "avg_games": 4570,
-      "win_rate": 22.2,
-      "score": -12.4
-    },
-    {
-      "unit": 1051,
-      "machine": "不二子BT",
-      "days": 9,
-      "avg_diff": -710,
-      "avg_games": 3467,
-      "win_rate": 33.3,
-      "score": -13.9
-    },
-    {
-      "unit": 996,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -761,
-      "avg_games": 5176,
-      "win_rate": 22.2,
-      "score": -14.1
-    },
-    {
-      "unit": 1096,
-      "machine": "攻殻機動隊",
-      "days": 9,
-      "avg_diff": -748,
-      "avg_games": 4795,
-      "win_rate": 22.2,
-      "score": -14.8
-    },
-    {
-      "unit": 639,
-      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-      "days": 9,
-      "avg_diff": -761,
-      "avg_games": 4959,
-      "win_rate": 22.2,
-      "score": -14.9
-    },
-    {
-      "unit": 567,
+      "unit": 577,
       "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -822,
-      "avg_games": 4720,
-      "win_rate": 33.3,
-      "score": -15.4
+      "days": 8,
+      "avg_diff": -198,
+      "avg_games": 4211,
+      "win_rate": 25.0,
+      "score": 11.6
     },
     {
-      "unit": 719,
+      "unit": 708,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": -319,
+      "avg_games": 6612,
+      "win_rate": 25.0,
+      "score": 11.6
+    },
+    {
+      "unit": 866,
+      "machine": "Vivy ‐Fluorite Eye's Song‐",
+      "days": 8,
+      "avg_diff": -463,
+      "avg_games": 5919,
+      "win_rate": 50.0,
+      "score": 11.6
+    },
+    {
+      "unit": 801,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -325,
+      "avg_games": 6694,
+      "win_rate": 25.0,
+      "score": 11.2
+    },
+    {
+      "unit": 910,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -478,
+      "avg_games": 6940,
+      "win_rate": 50.0,
+      "score": 11.1
+    },
+    {
+      "unit": 850,
+      "machine": "モグモグ風林火山 大海戦の巻",
+      "days": 8,
+      "avg_diff": -262,
+      "avg_games": 3792,
+      "win_rate": 37.5,
+      "score": 10.8
+    },
+    {
+      "unit": 765,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -133,
+      "avg_games": 2953,
+      "win_rate": 25.0,
+      "score": 10.7
+    },
+    {
+      "unit": 714,
       "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -712,
-      "avg_games": 3074,
-      "win_rate": 33.3,
-      "score": -15.4
+      "days": 8,
+      "avg_diff": -229,
+      "avg_games": 3265,
+      "win_rate": 37.5,
+      "score": 10.7
     },
     {
-      "unit": 844,
+      "unit": 758,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -228,
+      "avg_games": 4297,
+      "win_rate": 25.0,
+      "score": 10.4
+    },
+    {
+      "unit": 811,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -349,
+      "avg_games": 6734,
+      "win_rate": 25.0,
+      "score": 10.1
+    },
+    {
+      "unit": 928,
+      "machine": "ジャグラーガールズSS",
+      "days": 8,
+      "avg_diff": -401,
+      "avg_games": 5581,
+      "win_rate": 37.5,
+      "score": 9.8
+    },
+    {
+      "unit": 673,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": -265,
+      "avg_games": 4633,
+      "win_rate": 25.0,
+      "score": 9.7
+    },
+    {
+      "unit": 862,
+      "machine": "魔法少女にあこがれて",
+      "days": 8,
+      "avg_diff": -338,
+      "avg_games": 4433,
+      "win_rate": 37.5,
+      "score": 9.1
+    },
+    {
+      "unit": 740,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": -371,
+      "avg_games": 6847,
+      "win_rate": 25.0,
+      "score": 9.0
+    },
+    {
+      "unit": 925,
+      "machine": "ジャグラーガールズSS",
+      "days": 8,
+      "avg_diff": -330,
+      "avg_games": 5324,
+      "win_rate": 25.0,
+      "score": 8.8
+    },
+    {
+      "unit": 764,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -346,
+      "avg_games": 4311,
+      "win_rate": 37.5,
+      "score": 8.3
+    },
+    {
+      "unit": 872,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -389,
+      "avg_games": 6135,
+      "win_rate": 25.0,
+      "score": 8.1
+    },
+    {
+      "unit": 956,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -414,
+      "avg_games": 5121,
+      "win_rate": 37.5,
+      "score": 7.6
+    },
+    {
+      "unit": 829,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -513,
+      "avg_games": 5453,
+      "win_rate": 50.0,
+      "score": 7.5
+    },
+    {
+      "unit": 1085,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -373,
+      "avg_games": 5529,
+      "win_rate": 25.0,
+      "score": 7.3
+    },
+    {
+      "unit": 846,
       "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
-      "days": 9,
-      "avg_diff": -740,
-      "avg_games": 3419,
-      "win_rate": 33.3,
-      "score": -15.6
+      "days": 8,
+      "avg_diff": -325,
+      "avg_games": 3676,
+      "win_rate": 37.5,
+      "score": 7.2
     },
     {
-      "unit": 1078,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -1080,
-      "avg_games": 6019,
-      "win_rate": 44.4,
-      "score": -16.7
+      "unit": 946,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -387,
+      "avg_games": 5650,
+      "win_rate": 25.0,
+      "score": 7.0
     },
     {
-      "unit": 611,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -794,
-      "avg_games": 3882,
-      "win_rate": 33.3,
-      "score": -16.8
+      "unit": 710,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": -411,
+      "avg_games": 6705,
+      "win_rate": 25.0,
+      "score": 7.0
     },
     {
-      "unit": 987,
-      "machine": "ファンキージャグラー2",
-      "days": 9,
-      "avg_diff": -707,
-      "avg_games": 3501,
-      "win_rate": 22.2,
-      "score": -17.0
+      "unit": 576,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -370,
+      "avg_games": 5372,
+      "win_rate": 25.0,
+      "score": 6.9
     },
     {
-      "unit": 879,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -739,
-      "avg_games": 4964,
-      "win_rate": 11.1,
-      "score": -17.1
+      "unit": 810,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -419,
+      "avg_games": 6280,
+      "win_rate": 25.0,
+      "score": 6.6
     },
     {
-      "unit": 617,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -805,
-      "avg_games": 4904,
-      "win_rate": 22.2,
-      "score": -17.3
+      "unit": 777,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -491,
+      "avg_games": 4770,
+      "win_rate": 50.0,
+      "score": 6.4
     },
     {
-      "unit": 717,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -799,
-      "avg_games": 3804,
-      "win_rate": 33.3,
-      "score": -17.3
-    },
-    {
-      "unit": 1079,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -976,
-      "avg_games": 6077,
-      "win_rate": 33.3,
-      "score": -18.8
-    },
-    {
-      "unit": 666,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": -781,
-      "avg_games": 3948,
-      "win_rate": 22.2,
-      "score": -19.2
+      "unit": 655,
+      "machine": "真打 吉宗",
+      "days": 8,
+      "avg_diff": -491,
+      "avg_games": 5820,
+      "win_rate": 37.5,
+      "score": 6.1
     },
     {
       "unit": 1094,
       "machine": "攻殻機動隊",
-      "days": 9,
-      "avg_diff": -910,
-      "avg_games": 4719,
-      "win_rate": 33.3,
-      "score": -19.8
+      "days": 8,
+      "avg_diff": -384,
+      "avg_games": 4143,
+      "win_rate": 37.5,
+      "score": 5.9
     },
     {
-      "unit": 737,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": -1421,
-      "avg_games": 6591,
-      "win_rate": 33.3,
-      "score": -20.0
+      "unit": 767,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -254,
+      "avg_games": 4356,
+      "win_rate": 12.5,
+      "score": 5.6
     },
     {
-      "unit": 594,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -1041,
-      "avg_games": 5922,
-      "win_rate": 33.3,
-      "score": -20.3
+      "unit": 780,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -330,
+      "avg_games": 4396,
+      "win_rate": 25.0,
+      "score": 5.6
     },
     {
-      "unit": 1104,
-      "machine": "ラグナドール",
-      "days": 9,
-      "avg_diff": -704,
-      "avg_games": 3418,
-      "win_rate": 11.1,
-      "score": -20.5
+      "unit": 788,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": -396,
+      "avg_games": 4219,
+      "win_rate": 37.5,
+      "score": 5.5
     },
     {
-      "unit": 669,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": -863,
-      "avg_games": 3582,
-      "win_rate": 33.3,
-      "score": -21.2
+      "unit": 727,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": -370,
+      "avg_games": 4868,
+      "win_rate": 25.0,
+      "score": 5.2
     },
     {
-      "unit": 1029,
+      "unit": 878,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -522,
+      "avg_games": 6079,
+      "win_rate": 37.5,
+      "score": 5.1
+    },
+    {
+      "unit": 1031,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -2114,
-      "avg_games": 5362,
-      "win_rate": 33.3,
-      "score": -22.1
+      "days": 8,
+      "avg_diff": -297,
+      "avg_games": 4814,
+      "win_rate": 12.5,
+      "score": 5.0
     },
     {
-      "unit": 1100,
-      "machine": "ラグナドール",
-      "days": 9,
-      "avg_diff": -973,
-      "avg_games": 4957,
-      "win_rate": 33.3,
-      "score": -22.1
+      "unit": 930,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -456,
+      "avg_games": 4907,
+      "win_rate": 37.5,
+      "score": 4.8
     },
     {
-      "unit": 885,
+      "unit": 627,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -543,
+      "avg_games": 4871,
+      "win_rate": 50.0,
+      "score": 4.1
+    },
+    {
+      "unit": 1005,
       "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -799,
-      "avg_games": 5308,
-      "win_rate": 0.0,
-      "score": -22.3
+      "days": 8,
+      "avg_diff": -429,
+      "avg_games": 5292,
+      "win_rate": 25.0,
+      "score": 3.7
     },
     {
-      "unit": 832,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -1078,
-      "avg_games": 5073,
-      "win_rate": 33.3,
-      "score": -23.1
+      "unit": 632,
+      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "days": 8,
+      "avg_diff": -522,
+      "avg_games": 5558,
+      "win_rate": 37.5,
+      "score": 3.7
     },
     {
-      "unit": 798,
-      "machine": "牙狼 闇を照らす者",
-      "days": 9,
-      "avg_diff": -982,
-      "avg_games": 5799,
-      "win_rate": 22.2,
-      "score": -23.1
+      "unit": 772,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -376,
+      "avg_games": 4182,
+      "win_rate": 25.0,
+      "score": 2.6
     },
     {
-      "unit": 1072,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -2166,
-      "avg_games": 6524,
-      "win_rate": 22.2,
-      "score": -23.3
-    },
-    {
-      "unit": 601,
+      "unit": 598,
       "machine": "ソードアート・オンラインⅡ",
-      "days": 9,
-      "avg_diff": -1618,
-      "avg_games": 6534,
-      "win_rate": 22.2,
-      "score": -23.3
+      "days": 8,
+      "avg_diff": -576,
+      "avg_games": 6245,
+      "win_rate": 37.5,
+      "score": 2.5
     },
     {
-      "unit": 702,
-      "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": -1685,
-      "avg_games": 6842,
-      "win_rate": 22.2,
-      "score": -23.3
+      "unit": 941,
+      "machine": "ゴーゴージャグラー3",
+      "days": 8,
+      "avg_diff": -548,
+      "avg_games": 5540,
+      "win_rate": 37.5,
+      "score": 2.3
     },
     {
-      "unit": 794,
-      "machine": "聖闘士星矢 黄金十二宮",
-      "days": 9,
-      "avg_diff": -1207,
-      "avg_games": 6587,
-      "win_rate": 22.2,
-      "score": -23.3
+      "unit": 812,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -511,
+      "avg_games": 7129,
+      "win_rate": 25.0,
+      "score": 1.9
     },
     {
-      "unit": 1089,
+      "unit": 1086,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -1291,
-      "avg_games": 5890,
-      "win_rate": 22.2,
-      "score": -23.7
+      "days": 8,
+      "avg_diff": -629,
+      "avg_games": 5410,
+      "win_rate": 50.0,
+      "score": 1.6
     },
     {
-      "unit": 732,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": -1173,
-      "avg_games": 5851,
-      "win_rate": 22.2,
-      "score": -23.8
+      "unit": 839,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -520,
+      "avg_games": 6098,
+      "win_rate": 25.0,
+      "score": 1.5
     },
     {
-      "unit": 1023,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -1175,
-      "avg_games": 5749,
-      "win_rate": 22.2,
-      "score": -24.2
+      "unit": 968,
+      "machine": "ウルトラミラクルジャグラー",
+      "days": 8,
+      "avg_diff": -402,
+      "avg_games": 4061,
+      "win_rate": 25.0,
+      "score": 0.9
     },
     {
-      "unit": 619,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -898,
-      "avg_games": 4112,
-      "win_rate": 22.2,
-      "score": -24.5
+      "unit": 1083,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -611,
+      "avg_games": 6591,
+      "win_rate": 37.5,
+      "score": 0.7
     },
     {
-      "unit": 793,
-      "machine": "聖闘士星矢 黄金十二宮",
-      "days": 9,
-      "avg_diff": -1499,
-      "avg_games": 5603,
-      "win_rate": 22.2,
-      "score": -24.7
+      "unit": 1077,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -581,
+      "avg_games": 5477,
+      "win_rate": 37.5,
+      "score": 0.5
     },
     {
-      "unit": 853,
+      "unit": 1004,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -491,
+      "avg_games": 5265,
+      "win_rate": 25.0,
+      "score": 0.5
+    },
+    {
+      "unit": 787,
+      "machine": "炎炎ノ消防隊2",
+      "days": 8,
+      "avg_diff": -479,
+      "avg_games": 5066,
+      "win_rate": 25.0,
+      "score": 0.4
+    },
+    {
+      "unit": 795,
+      "machine": "牙狼 闇を照らす者",
+      "days": 8,
+      "avg_diff": -660,
+      "avg_games": 5521,
+      "win_rate": 50.0,
+      "score": 0.4
+    },
+    {
+      "unit": 712,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -394,
+      "avg_games": 3654,
+      "win_rate": 25.0,
+      "score": 0.0
+    },
+    {
+      "unit": 744,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -349,
+      "avg_games": 3730,
+      "win_rate": 12.5,
+      "score": -1.3
+    },
+    {
+      "unit": 750,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -483,
+      "avg_games": 4578,
+      "win_rate": 25.0,
+      "score": -1.4
+    },
+    {
+      "unit": 1028,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -642,
+      "avg_games": 5687,
+      "win_rate": 37.5,
+      "score": -1.9
+    },
+    {
+      "unit": 813,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -588,
+      "avg_games": 6648,
+      "win_rate": 25.0,
+      "score": -1.9
+    },
+    {
+      "unit": 964,
+      "machine": "ネオアイムジャグラーEX",
+      "days": 8,
+      "avg_diff": -588,
+      "avg_games": 6418,
+      "win_rate": 25.0,
+      "score": -1.9
+    },
+    {
+      "unit": 917,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -664,
+      "avg_games": 7206,
+      "win_rate": 37.5,
+      "score": -2.0
+    },
+    {
+      "unit": 951,
+      "machine": "ミスタージャグラー",
+      "days": 8,
+      "avg_diff": -534,
+      "avg_games": 4869,
+      "win_rate": 25.0,
+      "score": -3.0
+    },
+    {
+      "unit": 671,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": -561,
+      "avg_games": 5185,
+      "win_rate": 25.0,
+      "score": -3.3
+    },
+    {
+      "unit": 854,
       "machine": "戦国コレクション6",
-      "days": 9,
-      "avg_diff": -789,
-      "avg_games": 3403,
-      "win_rate": 11.1,
-      "score": -24.8
+      "days": 8,
+      "avg_diff": -484,
+      "avg_games": 4003,
+      "win_rate": 25.0,
+      "score": -3.4
     },
     {
-      "unit": 637,
-      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-      "days": 9,
-      "avg_diff": -1176,
-      "avg_games": 4503,
-      "win_rate": 33.3,
-      "score": -25.0
+      "unit": 1007,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -519,
+      "avg_games": 5509,
+      "win_rate": 12.5,
+      "score": -3.9
+    },
+    {
+      "unit": 1106,
+      "machine": "とある魔術の禁書目録2",
+      "days": 8,
+      "avg_diff": -658,
+      "avg_games": 5324,
+      "win_rate": 37.5,
+      "score": -3.9
+    },
+    {
+      "unit": 806,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -632,
+      "avg_games": 6575,
+      "win_rate": 25.0,
+      "score": -4.1
+    },
+    {
+      "unit": 1017,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -522,
+      "avg_games": 5206,
+      "win_rate": 12.5,
+      "score": -5.0
+    },
+    {
+      "unit": 562,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -534,
+      "avg_games": 4187,
+      "win_rate": 25.0,
+      "score": -5.2
+    },
+    {
+      "unit": 894,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -506,
+      "avg_games": 4853,
+      "win_rate": 12.5,
+      "score": -5.4
+    },
+    {
+      "unit": 1078,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -806,
+      "avg_games": 5932,
+      "win_rate": 50.0,
+      "score": -5.5
+    },
+    {
+      "unit": 1014,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -738,
+      "avg_games": 6038,
+      "win_rate": 37.5,
+      "score": -5.6
+    },
+    {
+      "unit": 719,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -568,
+      "avg_games": 3160,
+      "win_rate": 37.5,
+      "score": -6.6
+    },
+    {
+      "unit": 1058,
+      "machine": "サンダーV",
+      "days": 8,
+      "avg_diff": -521,
+      "avg_games": 3486,
+      "win_rate": 25.0,
+      "score": -6.9
+    },
+    {
+      "unit": 611,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -646,
+      "avg_games": 4158,
+      "win_rate": 37.5,
+      "score": -7.2
+    },
+    {
+      "unit": 903,
+      "machine": "マイジャグラーVI",
+      "days": 8,
+      "avg_diff": -696,
+      "avg_games": 6587,
+      "win_rate": 25.0,
+      "score": -7.3
+    },
+    {
+      "unit": 796,
+      "machine": "牙狼 闇を照らす者",
+      "days": 8,
+      "avg_diff": -696,
+      "avg_games": 6266,
+      "win_rate": 25.0,
+      "score": -7.3
+    },
+    {
+      "unit": 721,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": -661,
+      "avg_games": 4197,
+      "win_rate": 37.5,
+      "score": -7.8
     },
     {
       "unit": 1098,
       "machine": "無職転生 ～異世界行ったら本気だす～",
-      "days": 9,
-      "avg_diff": -1045,
-      "avg_games": 4467,
-      "win_rate": 33.3,
-      "score": -25.1
+      "days": 8,
+      "avg_diff": -689,
+      "avg_games": 4555,
+      "win_rate": 37.5,
+      "score": -8.0
     },
     {
-      "unit": 616,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -995,
-      "avg_games": 4358,
-      "win_rate": 33.3,
-      "score": -25.2
+      "unit": 896,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -599,
+      "avg_games": 5411,
+      "win_rate": 12.5,
+      "score": -8.2
     },
     {
-      "unit": 864,
-      "machine": "Vivy ‐Fluorite Eye's Song‐",
-      "days": 9,
-      "avg_diff": -1121,
-      "avg_games": 4401,
-      "win_rate": 33.3,
-      "score": -25.3
+      "unit": 828,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -715,
+      "avg_games": 5564,
+      "win_rate": 25.0,
+      "score": -9.7
     },
     {
-      "unit": 1046,
-      "machine": "タコスロ",
-      "days": 9,
-      "avg_diff": -854,
-      "avg_games": 4225,
-      "win_rate": 11.1,
-      "score": -25.3
+      "unit": 634,
+      "machine": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+      "days": 8,
+      "avg_diff": -630,
+      "avg_games": 4236,
+      "win_rate": 25.0,
+      "score": -9.9
     },
     {
-      "unit": 696,
-      "machine": "モンスターハンターライズ",
-      "days": 9,
-      "avg_diff": -899,
-      "avg_games": 3707,
-      "win_rate": 22.2,
-      "score": -25.9
-    },
-    {
-      "unit": 728,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -2091,
-      "avg_games": 5226,
-      "win_rate": 22.2,
-      "score": -25.9
-    },
-    {
-      "unit": 730,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -1319,
-      "avg_games": 5239,
-      "win_rate": 22.2,
-      "score": -25.9
-    },
-    {
-      "unit": 595,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -885,
-      "avg_games": 4305,
-      "win_rate": 11.1,
-      "score": -26.6
-    },
-    {
-      "unit": 755,
+      "unit": 770,
       "machine": "リコリス・リコイル",
-      "days": 9,
-      "avg_diff": -1637,
-      "avg_games": 6271,
-      "win_rate": 11.1,
-      "score": -26.7
+      "days": 8,
+      "avg_diff": -683,
+      "avg_games": 3713,
+      "win_rate": 37.5,
+      "score": -10.5
     },
     {
-      "unit": 731,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": -1664,
-      "avg_games": 6446,
-      "win_rate": 11.1,
-      "score": -26.7
+      "unit": 561,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -859,
+      "avg_games": 5242,
+      "win_rate": 50.0,
+      "score": -10.5
     },
     {
-      "unit": 734,
-      "machine": "獣王",
-      "days": 9,
-      "avg_diff": -2429,
-      "avg_games": 6369,
-      "win_rate": 11.1,
-      "score": -26.7
+      "unit": 987,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -602,
+      "avg_games": 3616,
+      "win_rate": 25.0,
+      "score": -10.5
+    },
+    {
+      "unit": 844,
+      "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
+      "days": 8,
+      "avg_diff": -688,
+      "avg_games": 3645,
+      "win_rate": 37.5,
+      "score": -11.0
+    },
+    {
+      "unit": 1104,
+      "machine": "ラグナドール",
+      "days": 8,
+      "avg_diff": -544,
+      "avg_games": 3650,
+      "win_rate": 12.5,
+      "score": -11.3
+    },
+    {
+      "unit": 892,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -778,
+      "avg_games": 5977,
+      "win_rate": 25.0,
+      "score": -11.5
+    },
+    {
+      "unit": 768,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -811,
+      "avg_games": 3948,
+      "win_rate": 50.0,
+      "score": -12.4
+    },
+    {
+      "unit": 832,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -825,
+      "avg_games": 5096,
+      "win_rate": 37.5,
+      "score": -13.0
+    },
+    {
+      "unit": 666,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -680,
+      "avg_games": 3887,
+      "win_rate": 25.0,
+      "score": -13.6
     },
     {
       "unit": 786,
       "machine": "炎炎ノ消防隊2",
-      "days": 9,
-      "avg_diff": -1140,
-      "avg_games": 5000,
-      "win_rate": 22.2,
-      "score": -26.7
+      "days": 8,
+      "avg_diff": -756,
+      "avg_games": 5015,
+      "win_rate": 25.0,
+      "score": -13.6
     },
     {
-      "unit": 800,
-      "machine": "牙狼 闇を照らす者",
-      "days": 9,
-      "avg_diff": -1398,
-      "avg_games": 6235,
-      "win_rate": 11.1,
-      "score": -26.7
+      "unit": 1096,
+      "machine": "攻殻機動隊",
+      "days": 8,
+      "avg_diff": -718,
+      "avg_games": 4358,
+      "win_rate": 25.0,
+      "score": -13.9
     },
     {
-      "unit": 584,
-      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
-      "days": 9,
-      "avg_diff": -1452,
-      "avg_games": 4923,
-      "win_rate": 22.2,
-      "score": -26.9
+      "unit": 1079,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -930,
+      "avg_games": 6147,
+      "win_rate": 37.5,
+      "score": -15.2
     },
     {
-      "unit": 1062,
-      "machine": "ワールドダイスター",
-      "days": 9,
-      "avg_diff": -995,
-      "avg_games": 4843,
-      "win_rate": 22.2,
-      "score": -26.9
-    },
-    {
-      "unit": 1043,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -1871,
-      "avg_games": 4860,
-      "win_rate": 22.2,
-      "score": -27.1
-    },
-    {
-      "unit": 855,
-      "machine": "戦国コレクション6",
-      "days": 9,
-      "avg_diff": -925,
-      "avg_games": 3753,
-      "win_rate": 22.2,
-      "score": -27.1
-    },
-    {
-      "unit": 856,
-      "machine": "戦国コレクション6",
-      "days": 9,
-      "avg_diff": -882,
-      "avg_games": 4079,
-      "win_rate": 11.1,
-      "score": -27.2
-    },
-    {
-      "unit": 630,
+      "unit": 629,
       "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -1367,
-      "avg_games": 4690,
-      "win_rate": 22.2,
-      "score": -27.7
+      "days": 8,
+      "avg_diff": -685,
+      "avg_games": 4581,
+      "win_rate": 12.5,
+      "score": -15.2
+    },
+    {
+      "unit": 687,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": -688,
+      "avg_games": 4528,
+      "win_rate": 12.5,
+      "score": -15.6
+    },
+    {
+      "unit": 1095,
+      "machine": "攻殻機動隊",
+      "days": 8,
+      "avg_diff": -733,
+      "avg_games": 3940,
+      "win_rate": 25.0,
+      "score": -16.0
+    },
+    {
+      "unit": 581,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -834,
+      "avg_games": 4167,
+      "win_rate": 37.5,
+      "score": -16.5
+    },
+    {
+      "unit": 639,
+      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "days": 8,
+      "avg_diff": -796,
+      "avg_games": 4731,
+      "win_rate": 25.0,
+      "score": -16.5
+    },
+    {
+      "unit": 616,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -863,
+      "avg_games": 4524,
+      "win_rate": 37.5,
+      "score": -16.8
+    },
+    {
+      "unit": 717,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -835,
+      "avg_games": 3942,
+      "win_rate": 37.5,
+      "score": -17.3
+    },
+    {
+      "unit": 798,
+      "machine": "牙狼 闇を照らす者",
+      "days": 8,
+      "avg_diff": -858,
+      "avg_games": 5407,
+      "win_rate": 25.0,
+      "score": -17.4
+    },
+    {
+      "unit": 622,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -852,
+      "avg_games": 4080,
+      "win_rate": 37.5,
+      "score": -17.7
+    },
+    {
+      "unit": 617,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -836,
+      "avg_games": 4963,
+      "win_rate": 25.0,
+      "score": -17.8
+    },
+    {
+      "unit": 1030,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -866,
+      "avg_games": 5244,
+      "win_rate": 25.0,
+      "score": -18.3
+    },
+    {
+      "unit": 992,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -661,
+      "avg_games": 4328,
+      "win_rate": 0.0,
+      "score": -18.6
+    },
+    {
+      "unit": 637,
+      "machine": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "days": 8,
+      "avg_diff": -887,
+      "avg_games": 4343,
+      "win_rate": 37.5,
+      "score": -18.6
+    },
+    {
+      "unit": 609,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": -1165,
+      "avg_games": 6911,
+      "win_rate": 37.5,
+      "score": -18.8
+    },
+    {
+      "unit": 737,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": -1212,
+      "avg_games": 6959,
+      "win_rate": 37.5,
+      "score": -18.8
+    },
+    {
+      "unit": 885,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -756,
+      "avg_games": 5518,
+      "win_rate": 0.0,
+      "score": -19.4
+    },
+    {
+      "unit": 1046,
+      "machine": "タコスロ",
+      "days": 8,
+      "avg_diff": -744,
+      "avg_games": 4116,
+      "win_rate": 12.5,
+      "score": -19.7
+    },
+    {
+      "unit": 594,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -1035,
+      "avg_games": 5663,
+      "win_rate": 37.5,
+      "score": -19.9
+    },
+    {
+      "unit": 966,
+      "machine": "ウルトラミラクルジャグラー",
+      "days": 8,
+      "avg_diff": -797,
+      "avg_games": 4353,
+      "win_rate": 12.5,
+      "score": -21.6
+    },
+    {
+      "unit": 1072,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -2405,
+      "avg_games": 6569,
+      "win_rate": 25.0,
+      "score": -22.5
+    },
+    {
+      "unit": 601,
+      "machine": "ソードアート・オンラインⅡ",
+      "days": 8,
+      "avg_diff": -1692,
+      "avg_games": 6540,
+      "win_rate": 25.0,
+      "score": -22.5
+    },
+    {
+      "unit": 702,
+      "machine": "ゴジラ対エヴァンゲリオン",
+      "days": 8,
+      "avg_diff": -1657,
+      "avg_games": 6645,
+      "win_rate": 25.0,
+      "score": -22.5
+    },
+    {
+      "unit": 595,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -836,
+      "avg_games": 4645,
+      "win_rate": 12.5,
+      "score": -22.6
+    },
+    {
+      "unit": 567,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -925,
+      "avg_games": 4793,
+      "win_rate": 25.0,
+      "score": -22.8
+    },
+    {
+      "unit": 696,
+      "machine": "モンスターハンターライズ",
+      "days": 8,
+      "avg_diff": -873,
+      "avg_games": 3974,
+      "win_rate": 25.0,
+      "score": -22.9
+    },
+    {
+      "unit": 864,
+      "machine": "Vivy ‐Fluorite Eye's Song‐",
+      "days": 8,
+      "avg_diff": -989,
+      "avg_games": 4520,
+      "win_rate": 37.5,
+      "score": -23.1
+    },
+    {
+      "unit": 1023,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -1255,
+      "avg_games": 5746,
+      "win_rate": 25.0,
+      "score": -23.3
+    },
+    {
+      "unit": 614,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -849,
+      "avg_games": 4411,
+      "win_rate": 12.5,
+      "score": -24.0
     },
     {
       "unit": 1107,
       "machine": "とある魔術の禁書目録2",
-      "days": 9,
-      "avg_diff": -1164,
-      "avg_games": 3682,
-      "win_rate": 33.3,
-      "score": -27.7
+      "days": 8,
+      "avg_diff": -956,
+      "avg_games": 3740,
+      "win_rate": 37.5,
+      "score": -24.1
     },
     {
-      "unit": 1056,
-      "machine": "サンダーV",
-      "days": 9,
-      "avg_diff": -986,
-      "avg_games": 4423,
-      "win_rate": 22.2,
-      "score": -27.9
+      "unit": 670,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -1960,
+      "avg_games": 4278,
+      "win_rate": 37.5,
+      "score": -24.5
+    },
+    {
+      "unit": 1027,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -1064,
+      "avg_games": 5343,
+      "win_rate": 25.0,
+      "score": -24.7
+    },
+    {
+      "unit": 584,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -1403,
+      "avg_games": 5299,
+      "win_rate": 25.0,
+      "score": -24.8
+    },
+    {
+      "unit": 1029,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -2381,
+      "avg_games": 5222,
+      "win_rate": 25.0,
+      "score": -25.1
+    },
+    {
+      "unit": 1043,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -1921,
+      "avg_games": 5118,
+      "win_rate": 25.0,
+      "score": -25.4
+    },
+    {
+      "unit": 630,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -1400,
+      "avg_games": 5091,
+      "win_rate": 25.0,
+      "score": -25.5
+    },
+    {
+      "unit": 1100,
+      "machine": "ラグナドール",
+      "days": 8,
+      "avg_diff": -1198,
+      "avg_games": 4990,
+      "win_rate": 25.0,
+      "score": -25.9
+    },
+    {
+      "unit": 755,
+      "machine": "リコリス・リコイル",
+      "days": 8,
+      "avg_diff": -1413,
+      "avg_games": 6522,
+      "win_rate": 12.5,
+      "score": -26.2
+    },
+    {
+      "unit": 731,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": -1603,
+      "avg_games": 6676,
+      "win_rate": 12.5,
+      "score": -26.2
+    },
+    {
+      "unit": 732,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": -1325,
+      "avg_games": 6052,
+      "win_rate": 12.5,
+      "score": -26.2
+    },
+    {
+      "unit": 734,
+      "machine": "獣王",
+      "days": 8,
+      "avg_diff": -2418,
+      "avg_games": 6608,
+      "win_rate": 12.5,
+      "score": -26.2
+    },
+    {
+      "unit": 794,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "days": 8,
+      "avg_diff": -1844,
+      "avg_games": 6427,
+      "win_rate": 12.5,
+      "score": -26.2
+    },
+    {
+      "unit": 800,
+      "machine": "牙狼 闇を照らす者",
+      "days": 8,
+      "avg_diff": -1375,
+      "avg_games": 6014,
+      "win_rate": 12.5,
+      "score": -26.2
     },
     {
       "unit": 723,
       "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -1517,
-      "avg_games": 4608,
-      "win_rate": 22.2,
-      "score": -28.0
+      "days": 8,
+      "avg_diff": -1292,
+      "avg_games": 4864,
+      "win_rate": 25.0,
+      "score": -26.3
     },
     {
-      "unit": 790,
-      "machine": "聖闘士星矢 黄金十二宮",
-      "days": 9,
-      "avg_diff": -1696,
-      "avg_games": 5546,
-      "win_rate": 11.1,
-      "score": -28.2
+      "unit": 646,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -882,
+      "avg_games": 3051,
+      "win_rate": 25.0,
+      "score": -26.4
+    },
+    {
+      "unit": 730,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": -1412,
+      "avg_games": 4828,
+      "win_rate": 25.0,
+      "score": -26.4
     },
     {
       "unit": 729,
       "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -1754,
-      "avg_games": 5355,
-      "win_rate": 11.1,
-      "score": -28.8
+      "days": 8,
+      "avg_diff": -1791,
+      "avg_games": 5820,
+      "win_rate": 12.5,
+      "score": -26.8
+    },
+    {
+      "unit": 589,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -1116,
+      "avg_games": 4672,
+      "win_rate": 25.0,
+      "score": -26.9
+    },
+    {
+      "unit": 1051,
+      "machine": "不二子BT",
+      "days": 8,
+      "avg_diff": -907,
+      "avg_games": 3259,
+      "win_rate": 25.0,
+      "score": -27.0
+    },
+    {
+      "unit": 855,
+      "machine": "戦国コレクション6",
+      "days": 8,
+      "avg_diff": -963,
+      "avg_games": 4061,
+      "win_rate": 25.0,
+      "score": -27.1
+    },
+    {
+      "unit": 1062,
+      "machine": "ワールドダイスター",
+      "days": 8,
+      "avg_diff": -1062,
+      "avg_games": 4623,
+      "win_rate": 25.0,
+      "score": -27.1
+    },
+    {
+      "unit": 1056,
+      "machine": "サンダーV",
+      "days": 8,
+      "avg_diff": -1019,
+      "avg_games": 4542,
+      "win_rate": 25.0,
+      "score": -27.4
+    },
+    {
+      "unit": 1089,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -1576,
+      "avg_games": 5636,
+      "win_rate": 12.5,
+      "score": -27.5
+    },
+    {
+      "unit": 728,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": -2366,
+      "avg_games": 5566,
+      "win_rate": 12.5,
+      "score": -27.7
+    },
+    {
+      "unit": 661,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -1345,
+      "avg_games": 4421,
+      "win_rate": 25.0,
+      "score": -27.8
+    },
+    {
+      "unit": 879,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -875,
+      "avg_games": 4748,
+      "win_rate": 0.0,
+      "score": -27.9
+    },
+    {
+      "unit": 680,
+      "machine": "モンキーターンV",
+      "days": 8,
+      "avg_diff": -969,
+      "avg_games": 3867,
+      "win_rate": 25.0,
+      "score": -28.1
     },
     {
       "unit": 681,
       "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": -1087,
-      "avg_games": 4322,
-      "win_rate": 22.2,
-      "score": -28.9
+      "days": 8,
+      "avg_diff": -1016,
+      "avg_games": 4270,
+      "win_rate": 25.0,
+      "score": -28.3
     },
     {
-      "unit": 1040,
-      "machine": "ミリオンゴッド‐神々の軌跡‐",
-      "days": 9,
-      "avg_diff": -1271,
-      "avg_games": 5257,
-      "win_rate": 11.1,
+      "unit": 853,
+      "machine": "戦国コレクション6",
+      "days": 8,
+      "avg_diff": -861,
+      "avg_games": 3304,
+      "win_rate": 12.5,
+      "score": -28.3
+    },
+    {
+      "unit": 996,
+      "machine": "ファンキージャグラー2",
+      "days": 8,
+      "avg_diff": -971,
+      "avg_games": 4935,
+      "win_rate": 12.5,
+      "score": -28.4
+    },
+    {
+      "unit": 790,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "days": 8,
+      "avg_diff": -1739,
+      "avg_games": 5310,
+      "win_rate": 12.5,
+      "score": -28.6
+    },
+    {
+      "unit": 793,
+      "machine": "聖闘士星矢 黄金十二宮",
+      "days": 8,
+      "avg_diff": -1892,
+      "avg_games": 5275,
+      "win_rate": 12.5,
+      "score": -28.7
+    },
+    {
+      "unit": 1074,
+      "machine": "東京喰種",
+      "days": 8,
+      "avg_diff": -1786,
+      "avg_games": 5163,
+      "win_rate": 12.5,
+      "score": -29.0
+    },
+    {
+      "unit": 724,
+      "machine": "革命機ヴァルヴレイヴ2",
+      "days": 8,
+      "avg_diff": -1636,
+      "avg_games": 5140,
+      "win_rate": 12.5,
       "score": -29.1
+    },
+    {
+      "unit": 662,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -1039,
+      "avg_games": 3987,
+      "win_rate": 25.0,
+      "score": -29.2
+    },
+    {
+      "unit": 856,
+      "machine": "戦国コレクション6",
+      "days": 8,
+      "avg_diff": -965,
+      "avg_games": 4517,
+      "win_rate": 12.5,
+      "score": -29.4
+    },
+    {
+      "unit": 1047,
+      "machine": "タコスロ",
+      "days": 8,
+      "avg_diff": -1009,
+      "avg_games": 3804,
+      "win_rate": 25.0,
+      "score": -29.8
     },
     {
       "unit": 701,
       "machine": "ゴジラ対エヴァンゲリオン",
-      "days": 9,
-      "avg_diff": -2715,
-      "avg_games": 7231,
+      "days": 8,
+      "avg_diff": -2904,
+      "avg_games": 7284,
       "win_rate": 0.0,
       "score": -30.0
     },
     {
       "unit": 797,
       "machine": "牙狼 闇を照らす者",
-      "days": 9,
-      "avg_diff": -2054,
-      "avg_games": 6583,
+      "days": 8,
+      "avg_diff": -2121,
+      "avg_games": 6440,
       "win_rate": 0.0,
       "score": -30.0
     },
     {
-      "unit": 1074,
-      "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -1962,
-      "avg_games": 4968,
-      "win_rate": 11.1,
-      "score": -30.1
-    },
-    {
-      "unit": 662,
-      "machine": "モンスターハンターライズ:サンブレイク",
-      "days": 9,
-      "avg_diff": -1067,
-      "avg_games": 3931,
-      "win_rate": 22.2,
-      "score": -30.2
-    },
-    {
-      "unit": 680,
-      "machine": "モンキーターンV",
-      "days": 9,
-      "avg_diff": -1127,
-      "avg_games": 3884,
-      "win_rate": 22.2,
-      "score": -30.4
-    },
-    {
-      "unit": 1093,
-      "machine": "攻殻機動隊",
-      "days": 9,
-      "avg_diff": -1207,
-      "avg_games": 3732,
-      "win_rate": 22.2,
-      "score": -30.9
-    },
-    {
       "unit": 1081,
       "machine": "東京喰種",
-      "days": 9,
-      "avg_diff": -1636,
-      "avg_games": 4715,
-      "win_rate": 11.1,
-      "score": -31.0
-    },
-    {
-      "unit": 724,
-      "machine": "革命機ヴァルヴレイヴ2",
-      "days": 9,
-      "avg_diff": -1570,
-      "avg_games": 4695,
-      "win_rate": 11.1,
-      "score": -31.0
-    },
-    {
-      "unit": 580,
-      "machine": "甲鉄城のカバネリ 海門決戦",
-      "days": 9,
-      "avg_diff": -1987,
-      "avg_games": 4555,
-      "win_rate": 11.1,
-      "score": -31.5
-    },
-    {
-      "unit": 1092,
-      "machine": "攻殻機動隊",
-      "days": 9,
-      "avg_diff": -1671,
-      "avg_games": 4509,
-      "win_rate": 11.1,
-      "score": -31.6
+      "days": 8,
+      "avg_diff": -1532,
+      "avg_games": 4819,
+      "win_rate": 12.5,
+      "score": -30.2
     },
     {
       "unit": 863,
       "machine": "魔法少女にあこがれて",
-      "days": 9,
-      "avg_diff": -1331,
-      "avg_games": 4524,
-      "win_rate": 11.1,
-      "score": -31.6
+      "days": 8,
+      "avg_diff": -1371,
+      "avg_games": 4800,
+      "win_rate": 12.5,
+      "score": -30.2
     },
     {
-      "unit": 646,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -967,
-      "avg_games": 2972,
-      "win_rate": 22.2,
-      "score": -31.8
+      "unit": 669,
+      "machine": "モンスターハンターライズ:サンブレイク",
+      "days": 8,
+      "avg_diff": -1264,
+      "avg_games": 3653,
+      "win_rate": 25.0,
+      "score": -30.3
     },
     {
-      "unit": 851,
-      "machine": "モグモグ風林火山 大海戦の巻",
-      "days": 9,
-      "avg_diff": -1451,
-      "avg_games": 4141,
-      "win_rate": 11.1,
-      "score": -32.9
-    },
-    {
-      "unit": 884,
-      "machine": "マイジャグラーV",
-      "days": 9,
-      "avg_diff": -972,
-      "avg_games": 4565,
-      "win_rate": 0.0,
-      "score": -33.4
-    },
-    {
-      "unit": 1097,
+      "unit": 1092,
       "machine": "攻殻機動隊",
-      "days": 9,
-      "avg_diff": -1178,
-      "avg_games": 3772,
-      "win_rate": 11.1,
-      "score": -34.1
-    },
-    {
-      "unit": 954,
-      "machine": "ミスタージャグラー",
-      "days": 9,
-      "avg_diff": -1025,
-      "avg_games": 4672,
-      "win_rate": 0.0,
-      "score": -34.4
-    },
-    {
-      "unit": 647,
-      "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -1207,
-      "avg_games": 3607,
-      "win_rate": 11.1,
-      "score": -34.6
+      "days": 8,
+      "avg_diff": -1594,
+      "avg_games": 4548,
+      "win_rate": 12.5,
+      "score": -31.1
     },
     {
       "unit": 842,
       "machine": "マギアレコード 魔法少女まどか☆マギカ外伝",
-      "days": 9,
-      "avg_diff": -962,
-      "avg_games": 3014,
-      "win_rate": 11.1,
-      "score": -34.7
+      "days": 8,
+      "avg_diff": -896,
+      "avg_games": 2956,
+      "win_rate": 12.5,
+      "score": -31.2
+    },
+    {
+      "unit": 580,
+      "machine": "甲鉄城のカバネリ 海門決戦",
+      "days": 8,
+      "avg_diff": -2069,
+      "avg_games": 4139,
+      "win_rate": 12.5,
+      "score": -32.5
+    },
+    {
+      "unit": 619,
+      "machine": "戦国乙女5 業火を穿つ宿焔の双刃",
+      "days": 8,
+      "avg_diff": -1048,
+      "avg_games": 4013,
+      "win_rate": 12.5,
+      "score": -32.9
+    },
+    {
+      "unit": 954,
+      "machine": "ミスタージャグラー",
+      "days": 8,
+      "avg_diff": -987,
+      "avg_games": 4943,
+      "win_rate": 0.0,
+      "score": -32.9
+    },
+    {
+      "unit": 1040,
+      "machine": "ミリオンゴッド‐神々の軌跡‐",
+      "days": 8,
+      "avg_diff": -2276,
+      "avg_games": 5001,
+      "win_rate": 0.0,
+      "score": -33.3
+    },
+    {
+      "unit": 1093,
+      "machine": "攻殻機動隊",
+      "days": 8,
+      "avg_diff": -1403,
+      "avg_games": 3888,
+      "win_rate": 12.5,
+      "score": -33.3
+    },
+    {
+      "unit": 1097,
+      "machine": "攻殻機動隊",
+      "days": 8,
+      "avg_diff": -1138,
+      "avg_games": 3723,
+      "win_rate": 12.5,
+      "score": -33.8
+    },
+    {
+      "unit": 647,
+      "machine": "北斗の拳",
+      "days": 8,
+      "avg_diff": -1202,
+      "avg_games": 3664,
+      "win_rate": 12.5,
+      "score": -34.0
+    },
+    {
+      "unit": 884,
+      "machine": "マイジャグラーV",
+      "days": 8,
+      "avg_diff": -1050,
+      "avg_games": 4630,
+      "win_rate": 0.0,
+      "score": -34.6
     },
     {
       "unit": 644,
       "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -1261,
-      "avg_games": 3246,
-      "win_rate": 11.1,
-      "score": -35.8
+      "days": 8,
+      "avg_diff": -1310,
+      "avg_games": 2920,
+      "win_rate": 12.5,
+      "score": -36.5
+    },
+    {
+      "unit": 851,
+      "machine": "モグモグ風林火山 大海戦の巻",
+      "days": 8,
+      "avg_diff": -1673,
+      "avg_games": 3975,
+      "win_rate": 0.0,
+      "score": -36.8
     },
     {
       "unit": 645,
       "machine": "北斗の拳",
-      "days": 9,
-      "avg_diff": -946,
-      "avg_games": 2993,
+      "days": 8,
+      "avg_diff": -1016,
+      "avg_games": 2599,
       "win_rate": 0.0,
-      "score": -37.3
+      "score": -41.3
     }
   ]
 }
